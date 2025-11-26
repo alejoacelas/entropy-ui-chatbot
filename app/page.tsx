@@ -128,6 +128,7 @@ const ChatBotDemo = () => {
   const [model, setModel] = useState<string>(models[0].value);
   const [webSearch, setWebSearch] = useState(true);
   const [logConversations, setLogConversations] = useState(true);
+  const [prompt, setPrompt] = useState<'default' | 'experimental'>('default');
   const [showEditModal, setShowEditModal] = useState(false);
   const [editAnswers, setEditAnswers] = useState<{
     location?: string;
@@ -246,6 +247,7 @@ const ChatBotDemo = () => {
         body: {
           model: model,
           webSearch: webSearch,
+          prompt: prompt,
           ...(isFirstMessage && questionnaireAnswers?.answers
             ? { contextMessages: questionnaireAnswers.answers }
             : {}),
@@ -658,6 +660,13 @@ const ChatBotDemo = () => {
                         {modelOption.name}
                       </DropdownMenuRadioItem>
                     ))}
+                  </DropdownMenuRadioGroup>
+                  <DropdownMenuSeparator />
+                  <DropdownMenuLabel>Prompt</DropdownMenuLabel>
+                  <DropdownMenuSeparator />
+                  <DropdownMenuRadioGroup value={prompt} onValueChange={(value) => setPrompt(value as 'default' | 'experimental')}>
+                    <DropdownMenuRadioItem value="default">Default</DropdownMenuRadioItem>
+                    <DropdownMenuRadioItem value="experimental">Experimental</DropdownMenuRadioItem>
                   </DropdownMenuRadioGroup>
                   <DropdownMenuSeparator />
                   <Tooltip>
