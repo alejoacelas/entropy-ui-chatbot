@@ -28,10 +28,10 @@ export function PrivacyNotice({ onAccept }: PrivacyNoticeProps) {
           <CardHeader className="space-y-4 pb-6 text-center">
             <CardTitle className="text-3xl font-semibold">Welcome to Aerin</CardTitle>
             <CardDescription className="text-lg leading-relaxed pt-4">
-              Logging conversations means they'll be stored unencrypted, and we might manually review them to improve Aerin.
+              Conversation logging is turned on by default, and we might manually review them to improve Aerin.
             </CardDescription>
             <CardDescription className="text-lg leading-relaxed pt-2">
-              You can disable conversation logging using the <strong>Config dropdown</strong> and delete previous conversations on the sidebar.
+              You can disable conversation logging using the <strong>Config dropdown</strong>. Conversations that occur after you disable logging will be deleted as soon as you close the page (as well as conversations you delete from the sidebar).
             </CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col gap-4 pb-8">
