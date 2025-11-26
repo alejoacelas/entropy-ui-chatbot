@@ -38,10 +38,6 @@ localPort = 22793
 externalPort = 3000
 exposeLocalhost = true
 
-[[ports]]
-localPort = 36599
-externalPort = 3001
-
 [deployment]
 deploymentTarget = "autoscale"
 run = ["npm", "run", "start"]

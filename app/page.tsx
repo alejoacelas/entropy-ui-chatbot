@@ -665,8 +665,26 @@ const ChatBotDemo = () => {
                   <DropdownMenuLabel>Prompt</DropdownMenuLabel>
                   <DropdownMenuSeparator />
                   <DropdownMenuRadioGroup value={prompt} onValueChange={(value) => setPrompt(value as 'default' | 'experimental')}>
-                    <DropdownMenuRadioItem value="default">Default</DropdownMenuRadioItem>
-                    <DropdownMenuRadioItem value="experimental">Experimental</DropdownMenuRadioItem>
+                    <Tooltip>
+                      <TooltipTrigger asChild>
+                        <div>
+                          <DropdownMenuRadioItem value="default">Default</DropdownMenuRadioItem>
+                        </div>
+                      </TooltipTrigger>
+                      <TooltipContent side="right">
+                        <p>Prompt subjected to systematic evaluation</p>
+                      </TooltipContent>
+                    </Tooltip>
+                    <Tooltip>
+                      <TooltipTrigger asChild>
+                        <div>
+                          <DropdownMenuRadioItem value="experimental">Experimental</DropdownMenuRadioItem>
+                        </div>
+                      </TooltipTrigger>
+                      <TooltipContent side="right">
+                        <p>Latest prompt version</p>
+                      </TooltipContent>
+                    </Tooltip>
                   </DropdownMenuRadioGroup>
                   <DropdownMenuSeparator />
                   <Tooltip>
