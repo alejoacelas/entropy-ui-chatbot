@@ -23,7 +23,8 @@ import {
   PromptInputTools,
 } from '@/components/ai-elements/prompt-input';
 import { Action, Actions } from '@/components/ai-elements/actions';
-import { Fragment, useState, useEffect, useRef } from 'react';
+import { Suggestion, Suggestions } from '@/components/ai-elements/suggestion';
+import { Fragment, useState, useEffect, useRef, useMemo } from 'react';
 import { useChat } from '@ai-sdk/react';
 import { Response } from '@/components/ai-elements/response';
 import { CopyIcon, GlobeIcon, RefreshCcwIcon, ClipboardListIcon, ThumbsUpIcon, ThumbsDownIcon, SettingsIcon } from 'lucide-react';
@@ -141,6 +142,32 @@ const ChatBotDemo = () => {
 
   // Use ref to avoid stale closure in onFinish callback
   const conversationIdRef = useRef<string | null>(null);
+
+  // Randomize suggestions on component mount
+  const randomizedSuggestions = useMemo(() => {
+    const allSuggestions = [
+      'What are the key metrics we should track to measure organizational impact?',
+      'How can we build a sustainable funding model for the long term?',
+      'What are the best practices for volunteer management and retention?',
+      'How should we approach strategic planning for the next 3-5 years?',
+      'What are effective ways to measure community engagement and satisfaction?',
+      'How can we improve our internal operations and workflows?',
+      'What are strategies for building strong partnerships and collaborations?',
+      'How do we create an inclusive and equitable organizational culture?',
+      'What are the most important qualities to look for when hiring new staff?',
+      'How can we better communicate our mission and impact to stakeholders?',
+      'What are the challenges and solutions for scaling our organization?',
+      'How do we stay current with emerging trends and best practices in our field?',
+    ];
+
+    // Shuffle array using Fisher-Yates algorithm
+    const shuffled = [...allSuggestions];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+  }, []);
 
   const { messages, sendMessage, status, regenerate, setMessages } = useChat({
     onFinish: async (event) => {
@@ -611,6 +638,21 @@ const ChatBotDemo = () => {
           </ConversationContent>
           <ConversationScrollButton />
         </Conversation>
+
+        {messages.length === 0 && (
+          <Suggestions className="mb-4">
+            {randomizedSuggestions.map((suggestion) => (
+              <Suggestion
+                key={suggestion}
+                suggestion={suggestion}
+                onClick={() => {
+                  sendMessage({ text: suggestion });
+                  setInput('');
+                }}
+              />
+            ))}
+          </Suggestions>
+        )}
 
         <PromptInput onSubmit={handleSubmit} className="mt-4" globalDrop multiple>
           <PromptInputBody>
