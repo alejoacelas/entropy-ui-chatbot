@@ -128,7 +128,7 @@ const ChatBotDemo = () => {
   const [model, setModel] = useState<string>(models[0].value);
   const [webSearch, setWebSearch] = useState(true);
   const [logConversations, setLogConversations] = useState(true);
-  const [prompt, setPrompt] = useState<'default' | 'experimental'>('default');
+  const [prompt, setPrompt] = useState<'default' | 'experimental'>('experimental');
   const [showEditModal, setShowEditModal] = useState(false);
   const [editAnswers, setEditAnswers] = useState<{
     location?: string;
