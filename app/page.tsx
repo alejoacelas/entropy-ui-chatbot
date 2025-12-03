@@ -89,7 +89,7 @@ const models = [
   },
 ];
 
-const PRIVACY_NOTICE_STORAGE_KEY = 'privacy_notice_accepted';
+const PRIVACY_NOTICE_STORAGE_KEY = 'privacy_notice_accepted_v2';
 const QUESTIONNAIRE_STORAGE_KEY = 'questionnaire_completed';
 const QUESTIONNAIRE_ANSWERS_KEY = 'questionnaire_answers';
 
