@@ -64,7 +64,7 @@ import {
 } from '@/components/ai-elements/reasoning';
 import { Loader } from '@/components/ai-elements/loader';
 import { Questionnaire, type QuestionnaireAnswers, type QuestionnaireAnswer } from '@/components/questionnaire';
-import { PrivacyNotice } from '@/components/privacy-notice';
+import { LandingMessage } from '@/components/landing-message';
 import {
   InlineCitation,
   InlineCitationCard,
@@ -431,7 +431,7 @@ const ChatBotDemo = () => {
 
   // Show privacy notice first if not accepted
   if (showPrivacyNotice) {
-    return <PrivacyNotice onAccept={handlePrivacyNoticeAccept} />;
+    return <LandingMessage onAccept={handlePrivacyNoticeAccept} />;
   }
 
   // Show questionnaire if not completed
@@ -640,14 +640,14 @@ const ChatBotDemo = () => {
         </Conversation>
 
         {messages.length === 0 && (
-          <Suggestions className="mb-4">
+          <Suggestions className="mb-0">
             {randomizedSuggestions.map((suggestion) => (
               <Suggestion
                 key={suggestion}
                 suggestion={suggestion}
                 onClick={() => {
-                  sendMessage({ text: suggestion });
-                  setInput('');
+                  setInput(suggestion);
+                  handleSubmit({ text: suggestion });
                 }}
               />
             ))}

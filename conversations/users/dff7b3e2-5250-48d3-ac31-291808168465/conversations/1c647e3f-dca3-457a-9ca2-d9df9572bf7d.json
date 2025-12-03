@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "1c647e3f-dca3-457a-9ca2-d9df9572bf7d",
+    "userId": "dff7b3e2-5250-48d3-ac31-291808168465",
+    "title": "How do we create an inclusive and equitable organi...",
+    "createdAt": 1764720951750,
+    "updatedAt": 1764720951750,
+    "messageCount": 1,
+    "previewText": "How do we create an inclusive and equitable organizational culture?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "How do we create an inclusive and equitable organizational culture?"
+        }
+      ],
+      "id": "wz6uC6TRBwA3c79Y",
+      "role": "user"
+    }
+  ]
+}

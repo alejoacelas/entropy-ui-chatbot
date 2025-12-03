@@ -160,7 +160,7 @@ export function Questionnaire({ onComplete, onSkip }: QuestionnaireProps) {
         {screen === 'landing' && (
           <div className="animate-in fade-in duration-300">
             <CardHeader className="text-center space-y-4 pb-8">
-              <CardTitle className="text-3xl font-semibold">Tell the AI about your org</CardTitle>
+              <CardTitle className="text-3xl font-semibold">Tell Aerin about your org</CardTitle>
               <CardDescription className="text-lg">
                 Answer 3 quick questions to get more specific guidance
               </CardDescription>
