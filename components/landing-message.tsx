@@ -29,7 +29,7 @@ export function LandingMessage({ onAccept }: LandingMessageProps) {
             <CardTitle className="text-3xl font-semibold">Ops help without the fluff.</CardTitle>
             <CardDescription className="text-lg leading-relaxed pt-4 text-foreground">
               Built to answer operational questions for small nonprofits:
-              <div className="flex justify-center pt-0 pb-2">
+              <div className="flex justify-center pt-2 pb-2">
                 <div className="space-y-2 text-left">
                   <div className="text-lg leading-relaxed">• Straight answers, minimal preamble</div>
                   <div className="text-lg leading-relaxed">• Grounded in Resource Portal guides and templates</div>

@@ -139,34 +139,27 @@ const ChatBotDemo = () => {
   const [currentConversationId, setCurrentConversationId] = useState<string | null>(null);
   const [isLoadingConversation, setIsLoadingConversation] = useState(false);
   const [sidebarRefreshKey, setSidebarRefreshKey] = useState(0);
+  const [messageFeedback, setMessageFeedback] = useState<Record<string, 'up' | 'down'>>({});
 
   // Use ref to avoid stale closure in onFinish callback
   const conversationIdRef = useRef<string | null>(null);
 
-  // Randomize suggestions on component mount
-  const randomizedSuggestions = useMemo(() => {
-    const allSuggestions = [
-      'What are the key metrics we should track to measure organizational impact?',
-      'How can we build a sustainable funding model for the long term?',
-      'What are the best practices for volunteer management and retention?',
-      'How should we approach strategic planning for the next 3-5 years?',
-      'What are effective ways to measure community engagement and satisfaction?',
-      'How can we improve our internal operations and workflows?',
-      'What are strategies for building strong partnerships and collaborations?',
-      'How do we create an inclusive and equitable organizational culture?',
-      'What are the most important qualities to look for when hiring new staff?',
-      'How can we better communicate our mission and impact to stakeholders?',
-      'What are the challenges and solutions for scaling our organization?',
-      'How do we stay current with emerging trends and best practices in our field?',
-    ];
+  // Load and randomize suggestions
+  const [randomizedSuggestions, setRandomizedSuggestions] = useState<string[]>([]);
 
-    // Shuffle array using Fisher-Yates algorithm
-    const shuffled = [...allSuggestions];
-    for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
-    }
-    return shuffled;
+  useEffect(() => {
+    fetch('/api/suggestions')
+      .then((res) => res.json())
+      .then((suggestions: string[]) => {
+        // Shuffle array using Fisher-Yates algorithm
+        const shuffled = [...suggestions];
+        for (let i = shuffled.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        }
+        setRandomizedSuggestions(shuffled);
+      })
+      .catch(console.error);
   }, []);
 
   const { messages, sendMessage, status, regenerate, setMessages } = useChat({
@@ -356,6 +349,7 @@ const ChatBotDemo = () => {
       setCurrentConversationId(id);
       setMessages(conversation.messages);
       setInput('');
+      setMessageFeedback({});
     } catch (error) {
       console.error('Failed to load conversation:', error);
     } finally {
@@ -368,6 +362,7 @@ const ChatBotDemo = () => {
     setCurrentConversationId(null);
     setMessages([]);
     setInput('');
+    setMessageFeedback({});
   }
 
   async function deleteConversation(id: string) {
@@ -421,6 +416,42 @@ const ChatBotDemo = () => {
       startNewConversation();
     } catch (error) {
       console.error('Failed to clear conversations:', error);
+    }
+  }
+
+  async function submitFeedback(messageId: string, rating: 'up' | 'down') {
+    try {
+      const userId = getUserId();
+      if (!userId) {
+        console.log('No user ID, skipping feedback');
+        return;
+      }
+
+      // Update local state immediately for visual feedback
+      setMessageFeedback(prev => ({ ...prev, [messageId]: rating }));
+
+      const response = await fetch('/api/conversations/feedback', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          conversationId: conversationIdRef.current || 'unsaved',
+          messageId,
+          userId,
+          rating,
+        }),
+      });
+
+      if (!response.ok) {
+        console.error('Failed to submit feedback');
+        // Revert on error
+        setMessageFeedback(prev => {
+          const updated = { ...prev };
+          delete updated[messageId];
+          return updated;
+        });
+      }
+    } catch (error) {
+      console.error('Failed to submit feedback:', error);
     }
   }
 
@@ -595,18 +626,16 @@ const ChatBotDemo = () => {
                                   <CopyIcon className="size-3" />
                                 </Action>
                                 <Action
-                                  onClick={() => {
-                                    // TODO: Implement thumbs up functionality
-                                  }}
+                                  onClick={() => submitFeedback(message.id, 'up')}
                                   label="Thumbs up"
+                                  className={messageFeedback[message.id] === 'up' ? 'bg-green-100 text-green-700' : ''}
                                 >
                                   <ThumbsUpIcon className="size-3" />
                                 </Action>
                                 <Action
-                                  onClick={() => {
-                                    // TODO: Implement thumbs down functionality
-                                  }}
+                                  onClick={() => submitFeedback(message.id, 'down')}
                                   label="Thumbs down"
+                                  className={messageFeedback[message.id] === 'down' ? 'bg-red-100 text-red-700' : ''}
                                 >
                                   <ThumbsDownIcon className="size-3" />
                                 </Action>

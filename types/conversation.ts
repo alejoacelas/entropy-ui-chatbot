@@ -21,3 +21,12 @@ export interface UserConversationIndex {
   conversations: ConversationMetadata[];  // Sorted by updatedAt DESC
   lastModified: number;
 }
+
+export interface MessageFeedback {
+  id: string;                 // UUID for this feedback entry
+  conversationId: string;     // The conversation this feedback belongs to
+  messageId: string;          // The message ID being rated
+  userId: string;             // Who submitted the feedback
+  rating: 'up' | 'down';      // Thumbs up or down
+  createdAt: number;          // Timestamp (ms)
+}

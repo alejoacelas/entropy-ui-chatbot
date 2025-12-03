@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "f61bf97b-0901-43c2-8cdd-1bc42cc54487",
+    "userId": "dff7b3e2-5250-48d3-ac31-291808168465",
+    "title": "How do I handle a departing employee's inbox?",
+    "createdAt": 1764722155998,
+    "updatedAt": 1764722155998,
+    "messageCount": 2,
+    "previewText": "How do I handle a departing employee's inbox?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "How do I handle a departing employee's inbox?"
+        }
+      ],
+      "id": "umfzdUOyR4XGTwIg",
+      "role": "user"
+    },
+    {
+      "id": "UwC4ObBTK1khQjIN",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about handling a departing employee's inbox. This is a practical operational question about email management during employee transitions. \n\nLet me think about what they likely need:\n1. Whether to keep the email active or deactivate it\n2. How to ensure continuity (responding to important emails, client communications)\n3. Technical options for access/forwarding\n4. Record retention considerations\n5. Privacy/security considerations\n\nThis is a straightforward operational question that I can answer from my knowledge base. I don't need to search the Resource Portal specifically unless there's a relevant article. Let me check - there's a \"Staff Handover Process\" article (slug: staff-handover-process) that might be relevant to mention as additional context.\n\nThe user wants to reach an outcome quickly - they need to know what to do with the inbox. I should give them clear options and a recommended approach.\n\nI should:\n1. Lead with a direct answer\n2. Present the main options (forwarding, auto-reply, delegation, conversion to shared mailbox)\n3. Give practical recommendations\n4. Keep it concise and actionable\n5. Link to the Staff Handover Process article for broader context\n\nI don't need web search for this - it's stable operational knowledge.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EpMLCkYIChgCKkAK/j7IVwA12wLwW3LekXyFK182hicJRTCbGrCVB23u/VgGeHlXcQXi5VAR8GnJCKDuB5WpW21YPxxm1KLTPx8eEgxW+uGadQk/tte3N7waDNN+4PVU5oir1KCk/iIwIRaK/3JekS/GW9pfJEx4cneGsiHcnGyTNeHFSJZtNRjM41UykCEH3EpXyuV8kJw6KvoJNLi+tD/pG+WIg3/1lS2cPhxve+yPgfI11ZXFnWK0n7j54TCwlZH+TOwggOvh6l173oRGPeu/xXh53XF2WEioO7XKx37w1x8o4d/IQ3pXO3vqoXNrfaYWtTk/glGp3osPCuaf9RBi4t/PX1rLXvVvr9aXD7ZsXrlz4DQ6r5utXrsVBs2zd+/woUcGtgCiDDVpiZyaF58hhDNPebak3V7ho/+07PPncTm5a2RW+ide2z7UddxqtZtOzAdqELMR+44AxNK1v1TAd7wqwOsaZyLAmTBBRKJqTMTW3SRu+lNw/ezTBCgPCgpk3rbUkqs/HmZhJbWazwY25dyrxtm0MKheVmwdmZeEgxGvap17goz4b+pyjz+ZxnUGa8nO71OoX1z0+Rt7eYQ65kHQDcUtVGr320hZrKs0xXZZtfbzsidDpS+Xl7vl4K+RcXkYY72eERC6HmF+9i52VyK9P/d+Qdy/XJVMHaO90IAMEATuYfgv7R3VQPNPfBAKOxgjmTldvPCSbR9ntg8gomKpmA71PCimvLG14bva8hjWULBZgRAUqdAdxt+KwnCHYe+3GILsXwV0whweSsqoZnjHBKALbdeExnWq75b/x3hXuoALhiwuHoviZ+oGJgftcaRpiF140Sb1LeWDZgknB0sg2yN4cKvXA0m/Y03eSb+vNr/3u83B+uVqLGwoKEsuDh015FZVU9HRVSlxQoniiOYxDmPzm98XQQW3AtkG7u4B8MFzwAlFXQh0F1ny6IWn2NSLmTmCZ3Wx9DlISuTTKbnx3nDezfmZerFrKl4Cga/nQqaJRNMRQwu/uY73eKJdfTyQdXqvu7Ikd4OlUpy/UB6e2t3/ari1AL08h5h2BJ+rvLUzdrBn3ngpCxOG44UcPpVYkHK3HFR1HMvkVUK32WilnPCXbfnUkMTiirc3Ln/mo//9TBXH2SrdSoRlhAX6Tb6hGMHSDrFltw35MOkVEPMozi637uf8UCNqdQ+uqdbIihwlSwZkJemOH7DOoIgEaAXVkIbnZdYBfEQEhlUV/6quzaxa5bR2WCsrLAxMFWdDcXkmK8ybT6ovASw85Gy0Zj9YW31TlJVX97EbjV+UO5XoGesbY3jFIqjUWICWbcu6KUpeBesuCQI0scRFr0WdvWCsAY+QNFRR5lbjSk5ARv8mw57UK9ab4J/TmEjMZX3fQn224Jkz+8ksqJcUtiLt6355MBMgjpCKI3BSyPxwg6btfIdEpxCba2HK+h79sGoA1W663R76PeG4qAoMiURNvK00FUg/h2A+F1oA4Xt6Xyt806XgoyShCfY02m06To9g+txcDQeo0AiPestYX+5HC+RKAJYsB/fgICH6r+a0Asi7HiKi0nhUxft6WYjCf/d6F9SxKqOgbvT+FJcc5JlOL5vQnsUjR6iyPdx1F4FrwTWL1S9lzeZdSBCD+oxP1+IWA1aduwOzRJt3MlY/JFcBlostHfCfX0Jg6iW9zmKNnvT37CmciQ/EH0CrNcIV4Id/gmrPOniZq8NDY/1q3lJwdhgTVF7jU6l47JR/GxpAtrRsWFeo54XZEedD6e20ILWWBCxmD+aGk1IYfC0GXUaOjSoOtuB1Wiyv5oVut7Yd0lbdvhglhLySvQ3JsqihdpDrK4QWpo2mx9Ku2wsLBOXkXPWlmOHtNCygbV6y29USrampWWDQ7/lNfX+kzReNJpJlo8QYAQ=="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** Set up email forwarding to their manager or a team member, activate an auto-reply with the new contact, and maintain access for 30-90 days before archiving or converting to a shared mailbox.\n\n## Recommended Approach\n\n**Before departure:**\n1. **Identify a successor** for the inbox (usually their manager or a team member)\n2. **Set up forwarding** to that person's email\n3. **Create an auto-reply** stating the employee has left and directing people to the new contact\n4. **Grant delegate access** to 1-2 people who may need to search for specific information\n\n**After departure:**\n- Keep the inbox active for 30-90 days (depending on their role and communication volume)\n- After this period, either:\n  - **Convert to a shared mailbox** if it's a role-based address (like info@, support@)\n  - **Archive and deactivate** if it's a personal address\n  - **Export critical emails** to a secure location for record retention\n\n## Key Considerations\n\n**Legal/compliance:** Check if you have record retention requirements for employee communications (common for grants, contracts, or regulated activities). Some organizations need to retain emails for 3-7 years.\n\n**Security:** Immediately revoke access to all systems and reset passwords, even if keeping the inbox active for forwarding.\n\n**Client relationships:** For client-facing roles, personally notify key contacts about the transition rather than relying solely on auto-replies.\n\nFor broader employee transition planning, see the [Staff Handover Process](https://resourceportal.antientropy.org/staff-handover-process) guide.\n\n**Do you need help with any specific aspect of this, like drafting the auto-reply message or setting up technical forwarding?**",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}
