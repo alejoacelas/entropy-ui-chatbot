@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "800ad0a5-f0c6-4a18-b80e-b74a73f96e63",
+    "userId": "276a7c22-9b68-49d3-9edd-7cd3618566c1",
+    "title": "Where do I need to register for charitable solicit...",
+    "createdAt": 1765735665174,
+    "updatedAt": 1765735665175,
+    "messageCount": 2,
+    "previewText": "Where do I need to register for charitable solicitation?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Where do I need to register for charitable solicitation?"
+        }
+      ],
+      "id": "6wjoo9nQ7IeDgeUZ",
+      "role": "user"
+    },
+    {
+      "id": "mCzi9KzuKgVJdlnQ",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about charitable solicitation registration requirements. They are:\n- Registered in Delaware\n- Have employees in California and New York\n- 2-5 people\n- US 501(c)(3) charity\n\nCharitable solicitation registration is required when nonprofits/charities ask for donations from residents of particular states. The requirements vary by state, and many states require registration before soliciting donations from their residents.\n\nKey points:\n1. They're registered in Delaware - Delaware may have requirements\n2. They have employees in CA and NY - these states likely have requirements\n3. But solicitation registration is based on WHERE YOU SOLICIT (ask for donations), not just where you have employees\n4. Many states have registration requirements\n5. Some states have exemptions based on revenue thresholds\n\nI should:\n1. Give a direct answer about the general rules\n2. Clarify that it depends on where they're soliciting donations (not just where they're registered or have staff)\n3. Point them to state-specific requirements for DE, CA, and NY since those are relevant\n4. Mention that there are ~40 states with requirements\n5. Note common exemptions\n6. Suggest practical next steps\n\nI have knowledge about charitable solicitation registration requirements. This is stable information that doesn't change frequently, so I don't need web search. I can answer from my knowledge base.\n\nLet me check if there are relevant Resource Portal articles:\n- \"California Nonprofit, Charity, and Legal Entity Setup\" - might mention registration\n- \"New York Nonprofit, Charity, and Legal Entity Setup\" - might mention registration\n- State-specific compliance checklists might be helpful\n\nI should be concise and action-oriented per the guidance.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** You need to register in any state where you solicit donations from residents, not just where you're registered or have employees. This typically includes California and New York given your staff presence, plus any other states where you actively fundraise.\n\n## Key Registration Triggers\n\nYou must register for charitable solicitation when you:\n- Ask for donations from residents of a state (including online appeals, direct mail, email campaigns, events)\n- Receive donations above certain thresholds in some states\n- Have physical presence or employees in a state (which triggers requirements in CA and NY)\n\n## Your Specific Situation\n\n**California:** Required since you have employees there. CA requires Form CT-1 registration with the Attorney General's Registry of Charitable Trusts before soliciting. See the [California compliance checklist](https://resourceportal.antientropy.org/california-nonprofit-charity-compliance-checklist).\n\n**New York:** Required since you have employees there. NY requires Form CHAR410 registration with the Charities Bureau before soliciting. See the [New York compliance checklist](https://resourceportal.antientropy.org/new-york-nonprofit-and-charity-compliance-checklist).\n\n**Delaware:** No charitable solicitation registration requirement.\n\n**Other states:** Register in any state where you conduct fundraising activities, even if it's just your website donation button being accessible to residents there.\n\n## Common Exemptions\nMany states exempt charities that:\n- Raise less than $25,000-$50,000 annually (thresholds vary)\n- Don't use professional fundraisers\n- Only receive unsolicited donations\n\n## Next Steps\n1. List all states where you currently or plan to solicit donations\n2. Check requirements for each state through the [Charitable Registration State Requirements tool](https://www.harborcompliance.com/information/charitable-solicitation-registration-requirements-by-state)\n3. Consider using a registration service (like Harbor Compliance) if registering in multiple states—manual registration can be time-intensive\n\n**Clarifying question:** Are you currently conducting online fundraising or email campaigns? If yes, you may need to register in many more states beyond CA and NY.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

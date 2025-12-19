@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "7e71e9e4-b244-4aaa-9da1-b3a1f7e3d938",
+    "userId": "417c95ad-04eb-486f-a96d-5e7edb65896a",
+    "title": "Hola",
+    "createdAt": 1764723399898,
+    "updatedAt": 1764723399898,
+    "messageCount": 2,
+    "previewText": "Hola"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Hola"
+        }
+      ],
+      "id": "doDUuJjQ8EigweWl",
+      "role": "user"
+    },
+    {
+      "id": "xan5j9fJujmnWgSz",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user just said \"Hola\" (Hello in Spanish). This is a greeting, not a specific question about operations. I should respond warmly and briefly welcome them, then ask how I can help them with their operational needs.\n\nFrom the user context, I can see:\n- Their organization is registered in \"M\" (unclear what this means - could be incomplete)\n- It's just them (1 person)\n- They're a US nonprofit\n\nI should acknowledge their greeting and invite them to ask their operational question.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EoUFCkYIChgCKkBivgIL9Q3TXobP6Gf3f+DvOOQNi47hMaXftkIv7ZcG77AEVNxklKda22RmGAj8EtxezBX7x4pS51ryxQSxfFP3EgxCzy0RrxlL9SlH+vAaDEK8bp4AF9j34vKsfSIwnyirGFOLZZuLAjON+lTY2ehGipouHxnwO//TtV9IjpxYh2KMeLNEg3qSam8QC6weKuwDLAplxR8uTMsIg6EQLCfIAgJNj4GoposUNXT6rQQI2XuPxck5ZdvLPLUW2m9nFzZU5rxLHnmMtcxSk8BZxWGtFK5TLDdq/RDjW+XPcn/kif4G4hkaQQUazVfHx+v+1SnX66CvmMjVkJf6a735Gr2dqrjt042Be1l9eBMsmddWQb02LrgheYWHXhsoWgpplWunk548TGH0M6dno0Qo2yXLVPLKKUhwjAk7wxdRD27l2SqfMkaYrqggg5ZJ0yUjy21BzPIZ3/xnLvCdND4cuZx7JbtfvBMJZuNC+0VDjHyc/4noKtVFGvdtFLtlcOQr7ppwebw/leQ0PqiB6i5SfyeXiZ5iezySZieyGw1ISTtnmbTnPVrNpA26TqAYWw8MAc/AG+/zFY4tIJv6CsPsbyc6f81kj4EWH2ufNGmm3ehMbc+Al/7EBEME7HNRm5k2ZHtbJJQrCcKWDoNceJhbRWfhwj9NaLdKUIaPsuYVoT+rlgwkKTeomGKvc8FAO1CtQCWmtMLF/9f7aKYsd8OWogj5M2O8XfdQwR2g5teIk76XUKHTOJcQEWshTCtovITJHNrBmQ+J5qV4vh/D3Yqegk10oDbH6Z8R6cZ3eqXl3olnWG9r06DrS78AfHsIpLplQ+R4AI8hw4qMIxbhJaVuGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Hello! Welcome! 👋\n\nI'm here to help you with operational questions for your nonprofit. Whether you need guidance on compliance, HR, fundraising, policies, or any other operational challenge, feel free to ask.\n\nWhat can I help you with today?",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

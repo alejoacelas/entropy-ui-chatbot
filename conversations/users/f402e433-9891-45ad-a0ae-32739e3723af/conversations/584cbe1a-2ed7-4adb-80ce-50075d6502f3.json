@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "584cbe1a-2ed7-4adb-80ce-50075d6502f3",
+    "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+    "title": "If a cofounder is submitting an invoice do they ne...",
+    "createdAt": 1765411909665,
+    "updatedAt": 1765411909665,
+    "messageCount": 2,
+    "previewText": "If a cofounder is submitting an invoice do they need to cc their other cofounder"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "If a cofounder is submitting an invoice do they need to cc their other cofounder"
+        }
+      ],
+      "id": "7lKVKZKyqlkbTUb6",
+      "role": "user"
+    },
+    {
+      "id": "fsmkbliPalSr1DRr",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about invoice submission procedures between cofounders. This seems to be a straightforward operational/administrative question about internal approval processes.\n\nLet me think about what they're asking:\n- Should one cofounder cc the other cofounder when submitting invoices?\n- This likely relates to either reimbursement or payment processes\n\nTo answer this well, I need to understand the context:\n1. Are they SparkWell participants? (possible given they're asking me)\n2. What kind of invoice - contractor payment, reimbursement, or something else?\n3. What's the underlying decision/action they need help with?\n\nThe underlying motive seems to be: understanding what the proper invoice submission procedure is, and whether cofounders need to keep each other informed or get approval from each other.\n\nSince this depends on:\n- Whether they're in SparkWell or independent\n- Their internal approval policies\n- The type of invoice\n\nI should ask for clarification about the context while providing what guidance I can.\n\nHowever, I can provide some general guidance:\n- From a best practice perspective, transparency between cofounders is usually good\n- If they're SparkWell participants, I should check the Key Information for SparkWell Contractors article\n- Internal approval policies matter here\n\nLet me check if there's relevant info in the Resource Portal about SparkWell invoice procedures or payment approval policies.\n\nLooking at the portal articles:\n- \"Key Information for SparkWell Contractors\" (slug: key-information-for-sparkwell-contractors) - covers invoice submission, payment processing\n- \"Basic Payment Approval Policy Template\" (slug: basic-payment-approval-policy) - covers approval tiers and authorization\n- \"SparkWell Expense Policy\" (slug: sparkwell-expense-policy) - covers approval thresholds\n\nThe question is specific enough that I should ask for clarification about:\n1. Are they SparkWell participants?\n2. What type of invoice (contractor payment to themselves, reimbursement, vendor payment)?\n\nBut I can also give general guidance that would apply in most cases.\n \nThe most likely scenario involves cofounders navigating invoice submission within their organization. Transparency is key, with specific procedures varying based on their internal policies and potential fiscal sponsorship arrangements. Clarifying the exact context will help provide precise guidance on whether one cofounder needs to cc the other during invoice submission.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "This depends on your organization's payment approval policy and structure, but I'd recommend yes for transparency and good governance practices.\n\n**Clarifying questions:**\n- Are you a SparkWell participant or an independent organization?\n- Is this invoice for contractor compensation to yourself, or for reimbursing expenses?\n\n**General guidance:**\n\nFor **cofounders submitting invoices for their own compensation or expenses**, having the other cofounder cc'd (or in the approval chain) is a best practice because:\n- It creates transparency in financial decisions\n- It prevents conflicts of interest (you shouldn't be the sole approver of your own payments)\n- It maintains an audit trail\n\nFor **SparkWell participants**: Review the [Key Information for SparkWell Contractors](https://resourceportal.antientropy.org/key-information-for-sparkwell-contractors) for invoice submission procedures. The SparkWell team typically needs to approve invoices, but keeping your cofounder informed is still good practice.\n\nFor **independent organizations**: Your [payment approval policy](https://resourceportal.antientropy.org/basic-payment-approval-policy) should define who approves what. Most organizations require someone other than the payee to approve invoices to maintain financial controls.\n\n**Bottom line**: Unless you have a documented policy stating otherwise, cc'ing your cofounder promotes good governance and should be standard practice.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

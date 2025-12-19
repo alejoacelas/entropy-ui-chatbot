@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "635f39ae-e59e-4a75-bebb-ae30f3ad8fa3",
+    "userId": "d5806ab0-4dbd-47a3-bdda-c635b1054845",
+    "title": "I am a grantee of OpenPhil and I have a check-in w...",
+    "createdAt": 1765560606187,
+    "updatedAt": 1765560606187,
+    "messageCount": 2,
+    "previewText": "I am a grantee of OpenPhil and I have a check-in with my point person in January. I run a coworking hub which focuses on those working in AI safety and other high impact projects. I would like to create case studies that demonstrate counterfactual impact. Do you have any guidance on this? "
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "I am a grantee of OpenPhil and I have a check-in with my point person in January. I run a coworking hub which focuses on those working in AI safety and other high impact projects. I would like to create case studies that demonstrate counterfactual impact. Do you have any guidance on this? "
+        }
+      ],
+      "id": "0FXEmTqXikIuN59s",
+      "role": "user"
+    },
+    {
+      "id": "9kOQ53U00M5e3gCl",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking for guidance on creating case studies that demonstrate counterfactual impact for their coworking hub focused on AI safety and other high-impact projects. They have a check-in with their OpenPhil point person in January.\n\nLet me break down what they're asking for:\n1. They want to create case studies\n2. Specifically to demonstrate counterfactual impact (i.e., what changed/happened because of their coworking hub that wouldn't have happened otherwise)\n3. This is in the context of being an OpenPhil grantee\n\nThis is about impact evaluation and monitoring & evaluation (M&E). Let me check the Resource Portal for relevant articles:\n\n- \"Monitoring and Evaluation (M&E) Guidance\" - This seems very relevant as it covers measuring organizational impact\n- \"Monthly check-in 2: Mission, theory of change & impact evaluation\" - Also relevant for impact evaluation frameworks\n- \"Monthly check-in 11: Revisited: Mission, theory of change & impact evaluation\" - About refining impact evaluation\n\nI should also think about what counterfactual impact means in their context - they need to show what wouldn't have happened without the coworking hub. This could include:\n- Collaborations that formed\n- Projects that launched or accelerated\n- People who changed career paths\n- Connections made that led to outcomes\n\nI should provide practical guidance on:\n1. What to measure/document for counterfactual impact\n2. How to structure case studies\n3. Data collection methods\n4. How to demonstrate causality vs correlation\n\nThis is a complex M&E question. I don't need to search the web for this - I can provide solid guidance from my knowledge base about impact evaluation and case study development. The Resource Portal M&E article would be helpful to reference.\n\nLet me craft a concise, action-oriented response that helps them prepare for their January check-in.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** Build case studies around specific individuals or projects where you can trace a clear causal chain from your hub's intervention to a concrete outcome, using a mix of structured interviews, surveys, and documentation that captures what wouldn't have happened otherwise.\n\n## Framework for Counterfactual Case Studies\n\nFocus your case studies on answering: \"What specific outcome occurred *because* of this coworking hub that likely wouldn't have happened otherwise?\"\n\n**Strongest evidence types:**\n- **Direct attribution**: Hub member explicitly states they wouldn't have [outcome] without the hub (e.g., \"I only met my co-founder through the hub's community\")\n- **Comparison evidence**: Before/after data or comparisons to similar individuals not in the hub\n- **Mechanism evidence**: Clear chain showing hub → intermediate change → final outcome\n\n## Data Collection Approach\n\n**For each case study, gather:**\n1. **Baseline**: What was the person/project's situation before joining?\n2. **Hub activities**: What specific hub resources did they use? (space, introductions, events, advice)\n3. **Intermediate outcomes**: What changed during their time at the hub? (new connections, pivots, learning)\n4. **Final outcomes**: What concrete results occurred? (funding raised, collaboration formed, career change, project launch)\n5. **Counterfactual question**: Directly ask: \"Would this have happened without the hub? Why/why not?\"\n\n**Collection methods:**\n- Structured exit interviews when members leave\n- Quarterly surveys tracking progress on goals they set when joining\n- Real-time documentation when you observe key moments (introductions you facilitate, advice that changes direction)\n- 6-month follow-ups for outcome tracking\n\n## Case Study Structure\n\nKeep each case study to 1-2 pages:\n- **Context** (2-3 sentences): Who they are, their situation before the hub\n- **Hub intervention** (1 paragraph): Specific ways they engaged with the hub\n- **Outcome** (1 paragraph): Concrete result with timeline\n- **Counterfactual evidence** (2-4 sentences): Why this likely wouldn't have happened otherwise, in their own words or with supporting logic\n- **Metrics** (if applicable): Quantify when possible ($ raised, people reached, time accelerated)\n\n**Consider the [Monitoring and Evaluation (M&E) Guidance](https://resourceportal.antientropy.org/monitoring-and-evaluation-me-guidance) for a broader framework on measuring organizational impact.**\n\n## Tips for Your January Check-In\n\n- Start with 2-3 strong case studies rather than many weak ones\n- Be honest about attribution uncertainty where it exists\n- Complement case studies with aggregate metrics (# introductions facilitated, % of members who report the hub as critical to their work)\n- Ask your OpenPhil contact what types of evidence they find most compelling for similar programs\n\n**Would you like help developing a specific data collection template or refining your theory of change for the hub?**",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

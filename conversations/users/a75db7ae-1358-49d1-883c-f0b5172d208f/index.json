@@ -1,0 +1,60 @@
+{
+  "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+  "conversations": [
+    {
+      "id": "e8fedef6-d181-427b-a292-88a0b6d52ed6",
+      "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+      "title": "Does the IRS have requirements for a 501c3 on how ...",
+      "createdAt": 1765463726229,
+      "updatedAt": 1765463726229,
+      "messageCount": 2,
+      "previewText": "Does the IRS have requirements for a 501c3 on how often board meetings are held?"
+    },
+    {
+      "id": "cf810450-309f-4ab5-8870-362ea7f30ae7",
+      "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+      "title": "What is a good compensation level for a chief of s...",
+      "createdAt": 1765383547741,
+      "updatedAt": 1765383547741,
+      "messageCount": 2,
+      "previewText": "What is a good compensation level for a chief of staff for a AI saftey org in Brazil?"
+    },
+    {
+      "id": "4d28ed2b-9a32-44c5-974e-b2233d0795c4",
+      "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+      "title": "What are the rules around keeping sales tax exempt...",
+      "createdAt": 1764948209574,
+      "updatedAt": 1764957048110,
+      "messageCount": 6,
+      "previewText": "What are the rules around keeping sales tax exemption documentation in NY? How long do I need to keep it? Is a digital copy ok?"
+    },
+    {
+      "id": "74eaa60b-6d62-45c8-8434-1978434d5457",
+      "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+      "title": "Help me think about the type of board I should set...",
+      "createdAt": 1764801571856,
+      "updatedAt": 1764801963366,
+      "messageCount": 4,
+      "previewText": "Help me think about the type of board I should set up? "
+    },
+    {
+      "id": "4645d09d-8c9d-40cc-90c0-c1c7d9f5292d",
+      "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+      "title": "What should I know ahead of submitting expenses?",
+      "createdAt": 1764772143597,
+      "updatedAt": 1764801381561,
+      "messageCount": 4,
+      "previewText": "What should I know ahead of submitting expenses?"
+    },
+    {
+      "id": "bcfc882d-7058-4939-af6b-5b78c612290e",
+      "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+      "title": "I lost my reciept what do I do?",
+      "createdAt": 1764346713315,
+      "updatedAt": 1764347270189,
+      "messageCount": 6,
+      "previewText": "I lost my reciept what do I do?"
+    }
+  ],
+  "lastModified": 1765463726619
+}

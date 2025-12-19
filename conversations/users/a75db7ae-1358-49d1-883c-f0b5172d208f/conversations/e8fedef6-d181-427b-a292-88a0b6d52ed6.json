@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "e8fedef6-d181-427b-a292-88a0b6d52ed6",
+    "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+    "title": "Does the IRS have requirements for a 501c3 on how ...",
+    "createdAt": 1765463726229,
+    "updatedAt": 1765463726229,
+    "messageCount": 2,
+    "previewText": "Does the IRS have requirements for a 501c3 on how often board meetings are held?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Does the IRS have requirements for a 501c3 on how often board meetings are held?"
+        }
+      ],
+      "id": "9By3e0pcn4RJunNz",
+      "role": "user"
+    },
+    {
+      "id": "sir0q90T14We35T7",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about IRS requirements for how often board meetings must be held for a 501(c)(3) charity. They're based in Texas, have 2-5 people, and are a US 501(c)(3) charity.\n\nThis is a straightforward question about IRS requirements. I should know this from my general knowledge:\n\nThe IRS does not specify how often board meetings must be held for 501(c)(3) organizations. However:\n1. The IRS requires that nonprofits are actually governed by their board\n2. State law and the organization's own bylaws typically set meeting requirements\n3. Most organizations hold at least an annual meeting\n4. The Form 990 asks about governance practices\n\nI should check the Resource Portal for relevant articles. Looking at the list:\n- \"US Nonprofit Board Meeting Requirements\" (us-nonprofit-board-meeting-requirements) - This seems very relevant!\n- \"US Corporate Bylaws\" (us-corporate-bylaws) - Also relevant\n- \"Board Member Requirements\" (board-member-requirements) - Could be relevant\n- \"Board Member Responsibilities\" (board-member-responsibilities) - Could be relevant\n\nI should be able to answer this from my knowledge base without web search, as this is stable information about IRS requirements. The user wants a direct, actionable answer.\n\nLet me structure this:\n1. Bottom line: No, the IRS doesn't mandate specific frequency\n2. Where requirements come from: state law and bylaws\n3. Best practices\n4. What the IRS does care about (governance actually happening)\n5. Link to relevant Resource Portal articles",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** The IRS does not mandate a specific frequency for board meetings. However, your organization's bylaws and Texas state law determine meeting requirements, and you must demonstrate active governance.\n\n## Where Meeting Requirements Come From\n\n**Your bylaws** will typically specify how often your board must meet (commonly annually, quarterly, or monthly). The IRS requires that you follow your own bylaws, but doesn't dictate what those bylaws should say about meeting frequency.\n\n**Texas law** requires at least one annual meeting for nonprofit corporations, where directors are elected and other required business is conducted.\n\n## What the IRS Does Care About\n\nWhile the IRS doesn't set meeting frequency, they do expect:\n- **Active governance**: Your board must actually govern the organization, not exist only on paper\n- **Documentation**: Keep meeting minutes as part of your corporate records\n- **Form 990 reporting**: The Form 990 asks about governance practices, including whether you document board meetings\n\n## Best Practices\n\nFor a small organization like yours (2-5 people):\n- **Minimum**: Hold at least one annual meeting to satisfy Texas requirements\n- **Recommended**: Quarterly meetings are common for small nonprofits to maintain oversight without being burdensome\n- **Document everything**: Even informal decisions should be ratified in formal minutes\n\n## Helpful Resources\n\n- [US Nonprofit Board Meeting Requirements](https://resourceportal.antientropy.org/us-nonprofit-board-meeting-requirements) - outlines required agenda items and compliance standards\n- [US Corporate Bylaws](https://resourceportal.antientropy.org/us-corporate-bylaws) - guidance on establishing board meeting procedures in your bylaws\n\n**Action item:** Review your bylaws to confirm your stated meeting frequency, and ensure you're following it consistently with documented minutes.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

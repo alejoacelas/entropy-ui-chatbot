@@ -1,0 +1,33 @@
+{
+  "userId": "b4f9f62d-2e1a-4426-a90d-e437ebf08f5b",
+  "conversations": [
+    {
+      "id": "28a5969e-fadc-4db5-98c4-27e777fac2a4",
+      "userId": "b4f9f62d-2e1a-4426-a90d-e437ebf08f5b",
+      "title": "Help me fill out our Delaware Renewal Filing: host...",
+      "createdAt": 1765465883771,
+      "updatedAt": 1765466297317,
+      "messageCount": 6,
+      "previewText": "Help me fill out our Delaware Renewal Filing: host-website-logo\nDelaware Renewal Filing: Annual Franchise Tax Report\nDetails\nCompany\nScrewworm Free Future, Inc.\nType\nfiling\nJurisdiction\nDelaware\nEst. Completion\n-\nStatus\nAwaiting Client Input\nFill out the form\nDelaware Code Title 8, Section 502 prohibits corporations from using the principal address of their registered agent as their principal place of business. Please do not use 8 The Green or any variations of our address for this report. PO Boxes are also prohibited. If our address is entered as a director or officer we will default to using the principal address entered.\nNature of Business Codes\nEnter Nature of Business\nNon Profit\nPhone Number\nIssued Shares\n0\nGross Assets\nPresident\nPresident\nFirst Name\nLast Name\nAddress\nLine 1\nLine 2\nCity\nState/Province/Region\nZip/Postal Code\nCountry\nDirector\nDirector\nFirst Name\nMathias\nLast Name\nBonde\nAddress\nLine 1\n1763 Columbia Rd Nw\nLine 2\nCity\nWashington\nState/Province/Region\nZip/Postal Code\n20009\nCountry\nDirector\nDirector\nFirst Name\nDiego\nLast Name\nExpósito Teixeira\nAddress\nLine 1\n1763 Columbia Rd Nw\nLine 2\nCity\nWashington\nState/Province/Region\nZip/Postal Code\n20009\nCountry\nDirector\nDirector\nFirst Name\nDaniela\nLast Name\nWaldhorn\nAddress\nLine 1\n1763 Columbia Rd Nw\nLine 2\nCity\nWashington\nState/Province/Region\nZip/Postal Code\n20009\nCountry\nDirector\nDirector\nFirst Name\nEric\nLast Name\nZhang\nAddress\nLine 1\n1763 Columbia Rd Nw\nLine 2\nCity\nWashington\nState/Province/Region\nZip/Postal Code\n20009\nCountry\nCompany Principal Address\nLine 1\n1763 Columbia Rd Nw\nLine 2\nCity\nWashington\nCounty\nState/Province/Region\nZip/Postal Code\n20009\nCountry\nYou have unsaved changes\nTerms of Service"
+    },
+    {
+      "id": "a823b382-e9d4-4ef1-8f09-c9e86a85ac8e",
+      "userId": "b4f9f62d-2e1a-4426-a90d-e437ebf08f5b",
+      "title": "Budget template for year one",
+      "createdAt": 1765375040654,
+      "updatedAt": 1765375040654,
+      "messageCount": 2,
+      "previewText": "Budget template for year one"
+    },
+    {
+      "id": "7e796cd4-da64-42b6-899c-819c57804d29",
+      "userId": "b4f9f62d-2e1a-4426-a90d-e437ebf08f5b",
+      "title": "How should I think through the risk of hiring an i...",
+      "createdAt": 1764843181712,
+      "updatedAt": 1764843181712,
+      "messageCount": 2,
+      "previewText": "How should I think through the risk of hiring an international contractor based in Bolivia to work ~32 hours / week?"
+    }
+  ],
+  "lastModified": 1765466297590
+}

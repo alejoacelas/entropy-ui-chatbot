@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "id": "cf476faf-6038-482c-922a-2a7e17144bbf",
+    "userId": "d5806ab0-4dbd-47a3-bdda-c635b1054845",
+    "title": "Can I sponsor a worker visa?",
+    "createdAt": 1764876787223,
+    "updatedAt": 1764876905240,
+    "messageCount": 4,
+    "previewText": "Can I sponsor a worker visa?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Can I sponsor a worker visa?"
+        }
+      ],
+      "id": "IlsvhFFnEohtqRLs",
+      "role": "user"
+    },
+    {
+      "id": "VI3vMHIXnfQ7T20w",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking if they can sponsor a worker visa. Let me gather the key facts from the user context:\n- Organization is registered in New York\n- They have one contractor in London\n- They have 2-5 people\n- They are a fiscally sponsored project\n\nThis is an important question because their status as a fiscally sponsored project affects their ability to sponsor visas.\n\nThe key issue here is that fiscally sponsored projects typically cannot sponsor visas directly because they are not independent legal entities - they operate under the legal structure of their fiscal sponsor. In this case, since they're asking about a worker in London, they're likely asking about either:\n1. Sponsoring a UK visa (bringing someone to the UK)\n2. Sponsoring a US visa (bringing someone from the UK to the US)\n\nGiven their contractor is in London and they're based in NY, I suspect they may be asking about sponsoring someone for a US visa, or possibly about their London contractor's visa status.\n\nLet me provide a direct answer about whether fiscally sponsored projects can sponsor visas, then explain the options available to them.\n\nFrom my knowledge:\n- Fiscally sponsored projects under Model A (like SparkWell) are programs OF the fiscal sponsor, not independent legal entities\n- Only the fiscal sponsor (Anti Entropy in this case) would have the legal standing to be an employer and sponsor visas\n- The project would need to work through their fiscal sponsor\n\nI should clarify which visa they're asking about (US or UK) and explain that as a fiscally sponsored project, they cannot directly sponsor visas but may be able to work with their fiscal sponsor or use alternatives.\n\nLet me check if I need to search for anything. I have good knowledge about fiscal sponsorship limitations and visa sponsorship requirements. I should provide a clear answer based on my knowledge without needing to search.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** As a fiscally sponsored project, you cannot directly sponsor worker visas. You are not an independent legal entity—you operate as a program of your fiscal sponsor (Anti Entropy). Only your fiscal sponsor has the legal standing to sponsor visas, and this would require their involvement and approval.\n\n## Clarification needed:\nAre you asking about sponsoring someone for:\n- A **US work visa** (bringing your London contractor or someone else to the US)?\n- A **UK visa** (sponsoring someone to work in the UK where your contractor is located)?\n\n---\n\n## Your options:\n\n**1. Work through your fiscal sponsor**\nContact Anti Entropy to see if they're willing to sponsor a visa on your project's behalf. This would mean:\n- Anti Entropy becomes the legal employer/sponsor\n- They handle all compliance and liability\n- This is uncommon and many fiscal sponsors decline due to complexity and risk\n\n**2. Use an Employer of Record (EOR)**\nAn EOR can hire and sponsor workers on your behalf in either the US or UK. The EOR becomes the legal employer while you direct the work. See the Resource Portal's guidance on [Alternatives to Hiring an Independent Contractor](https://resourceportal.antientropy.org/alternatives-to-hiring-an-independent-contractor) and [UK Employer Visa Guide](https://resourceportal.antientropy.org/uk-visa-guide).\n\n**3. Hire through other visa pathways**\nSome visas don't require employer sponsorship:\n- **UK**: [Global Talent Visa](https://resourceportal.antientropy.org/uk-immigration-visas)\n- **US**: Check if the person qualifies for visas not requiring sponsorship\n\n**4. Spin out as independent nonprofit**\nIncorporate as your own 501(c)(3) to become a legal entity that can sponsor visas directly—but this takes time (typically 6-12+ months).\n\nWhich visa type applies to your situation, and would you like more detail on any of these options?",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "What kind of benefits are offered through Deel"
+        }
+      ],
+      "id": "OpPvkxPXSqjCHCau",
+      "role": "user"
+    },
+    {
+      "id": "KM0NstIMIQtfeRuW",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about benefits offered through Deel. This is likely a SparkWell participant since SparkWell uses Deel as their Employer of Record (EOR). Let me search the Resource Portal for information about Deel benefits.\n\nI can see there's a specific article: \"SparkWell Healthcare & Retirement Benefits Policy\" which mentions \"Deel benefits portal\" and \"401(k) vesting schedule\". Let me provide information about what's covered in that policy.\n\nThis is a straightforward question about SparkWell program benefits administered through Deel. I should be able to answer this from the Resource Portal content without needing web search, as this is specific to Anti Entropy's SparkWell program operations.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EugGCkYIChgCKkAk9t8IQ4feOIaNWwU/l/VM0BrxOqdKHaFHnNoDPA7NPx0i5J+hMj5I4dnDDruAlcoT7UHpc7oJ05ss2dr+Fn64EgwzuMzox5pLrcvTG1oaDEB6cma6W9vbnfWxFyIwTgRS52SwQIunyK1KgVfJF+xdBaH055JygrzzVaSZyJykkaJFApT6pUJPOQxZdr+xKs8FxkGsiYdL+oY7U1/pb92J35ErP5qwuJMbyHw+e+uUodj/Jwu3mGorkB+1ET9SGjY2F8aZ30g+yKgFCaFdlDvfF395uk8LOjawKcg5GGbnQ9lMlzNUn81vUd1tx2qjSznCcsDpG7IIJF2C9pem11asQOPpZnqlMl1B2AzzQNCcFVBk1rjzzRQxzWL5oZR4vPLXTF1LCnkeYL28ePfjS1Njes/1mZV+HJZtpWMYFehiH3gBXULhCtG1790dKP/nyfxO8fIwcX/mm7ON9Hka4UCbJOrxDTg8dfTQ2D9mWhsmzalV1tbwOQFFCkLHTjJzUs9VFOiqDU9Jyi7ePRas18ON9XiZuP+a3qUOx0Pl7DSPjXYfrp2gtekbemJP3SrO9awLYG00APBT16OOuAJCBOwrmMxc9AOdH0ZIVYPaT7s3aVTW1dUvkKXt28FhMc4TYVv84bXz83IX+tn/H0BccBE0yQJ3zpIZYXWYSZO/arwbbX7zFho/rN8iexlTcWIYrfwcwofdX/DET2AXpIHxpeuY7GBgHVqfgvKVZeV4gX6ApE2NGwCnno5zhbJU9dJ7mO/CBml0GgRCpHR65KXsATRVznNb96VEybPQ8PiAgk9zmHG4I5lWw9c0v8Hj5Ai+lPEXKTK6I3+tovA+gYpCZz2tMBHA54MuF/xxh/j8s8IptxqmSb0Um0YXvyGyq2WK+bGc/rXI0l6txUAiLAzVbsa9+UxVocvrVDiKiZR5WL3oVYGAyRX93JEpjdEaDqcXBzPYJbDrtAI7l9ZD1yzXn7sYdffvW4XW8V8xs3lEKO8Jt93iOFreePjNbp9hDlrx7Of+mUBRQwhMAmrViGmzNYkbRv8pvDNg46IYMQ90iWVTCmxEtHpnY3dhCvM9JnieosPfRDsiK1zYxWP+mB45wranBv/6KWPRkTpI9MVVmWFD/bP1Nziwc4uNZ0UJeW11ZSoYAQ=="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** SparkWell offers healthcare (medical, dental, vision) and 401(k) retirement benefits to eligible US-based employees through Deel. Benefits availability varies by location and employment status.\n\n## Healthcare Benefits\nFor US-based employees, Deel provides:\n- **Medical insurance**\n- **Dental insurance**  \n- **Vision insurance**\n\n**Enrollment windows:**\n- New hires have 30 days from start date to enroll\n- Outside this window, you can only enroll during qualifying life events (marriage, birth, loss of other coverage, etc.)\n\n## Retirement Benefits\n**401(k) retirement plan** for US-based employees:\n- Employee contributions allowed\n- Anti Entropy may offer employer matching (check your specific project's policy)\n- Vesting schedules apply to employer contributions\n\n## Important notes:\n\n**Eligibility varies by:**\n- Your employment location (US vs international)\n- Your employment classification (employee vs contractor)\n- Your specific SparkWell project's policies\n\n**COBRA continuation:** If you leave employment, you may be eligible for COBRA to continue healthcare coverage at your own expense.\n\nFor complete details on eligibility, enrollment procedures, and your specific benefits package, see the [SparkWell Healthcare & Retirement Benefits Policy](https://resourceportal.antientropy.org/sparkwell-healthcare-retirement-benefits-policy).\n\n**Next step:** Log into your Deel portal to view your specific benefits options and enrollment status, or contact your Project Lead if you have questions about your eligibility.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

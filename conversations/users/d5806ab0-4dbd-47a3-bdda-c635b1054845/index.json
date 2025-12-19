@@ -1,0 +1,24 @@
+{
+  "userId": "d5806ab0-4dbd-47a3-bdda-c635b1054845",
+  "conversations": [
+    {
+      "id": "635f39ae-e59e-4a75-bebb-ae30f3ad8fa3",
+      "userId": "d5806ab0-4dbd-47a3-bdda-c635b1054845",
+      "title": "I am a grantee of OpenPhil and I have a check-in w...",
+      "createdAt": 1765560606187,
+      "updatedAt": 1765560606187,
+      "messageCount": 2,
+      "previewText": "I am a grantee of OpenPhil and I have a check-in with my point person in January. I run a coworking hub which focuses on those working in AI safety and other high impact projects. I would like to create case studies that demonstrate counterfactual impact. Do you have any guidance on this? "
+    },
+    {
+      "id": "cf476faf-6038-482c-922a-2a7e17144bbf",
+      "userId": "d5806ab0-4dbd-47a3-bdda-c635b1054845",
+      "title": "Can I sponsor a worker visa?",
+      "createdAt": 1764876787223,
+      "updatedAt": 1764876905240,
+      "messageCount": 4,
+      "previewText": "Can I sponsor a worker visa?"
+    }
+  ],
+  "lastModified": 1765560606463
+}

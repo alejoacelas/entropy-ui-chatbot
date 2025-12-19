@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "a823b382-e9d4-4ef1-8f09-c9e86a85ac8e",
+    "userId": "b4f9f62d-2e1a-4426-a90d-e437ebf08f5b",
+    "title": "Budget template for year one",
+    "createdAt": 1765375040654,
+    "updatedAt": 1765375040654,
+    "messageCount": 2,
+    "previewText": "Budget template for year one"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Budget template for year one"
+        }
+      ],
+      "id": "zd9ztb0AOKm4DzHB",
+      "role": "user"
+    },
+    {
+      "id": "1TkB3CHgThhk9njM",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking for a budget template for year one. According to my guidance:\n\n1. I should first offer detailed guidance and ask clarifying questions before making a full budget\n2. \"Opt first for offering detailed guidance and asking clarifying questions before making a full budget or policy yourself. Only create a budget or policy after being explicitly requested by the user.\"\n3. \"If asked for templates or documents, link to an external template when available.\"\n4. \"For tangible resources like policies and budgets, give a template or example, then ask the user if you can assist them in building the resource.\"\n\nThe user context shows:\n- SparkWell participant\n- Nonprofit (US)\n- Fiscally sponsored project\n- Incorporated in Delaware\n- One full-time employee on an EOR in Austria\n- 2-5 people total\n\nI should:\n1. Lead with a bottom-line answer\n2. Point them to any relevant Resource Portal articles (I see there's \"Monthly check-in 1\" which mentions \"2-year budget\" and \"Financial Tracker Template\")\n3. Offer guidance on what should be included in a year one budget\n4. Ask if they want help building it, and if so, ask clarifying questions\n\nLet me check the Resource Portal for relevant articles:\n- \"Financial Tracker Template\" (slug: financial-tracker-template) - This is very relevant!\n- \"Monthly check-in 1\" (slug: monthly-check-in-1) - About financial management & budgeting for SparkWell\n- \"Staff Resource and Allocation Management\" might be tangentially relevant\n\nI should not create the budget yet - I should offer guidance and ask if they want help building it.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EsINCkYIChgCKkDIeEb+MreaVUSHRq/90vNyvWSBQs19CQBQZd02vU8dmkP0eILHNw4n4ZhwCusg+UDReqX29oButYn0iJ04u+3jEgyksZ+Qm1PyZXl+bIsaDCUzMtg1VmCPeJxoVSIw9vswhthfIK6TmdmO1KO8PKwW9eQuN2YeWhs1Dr8uv0wOGw/k6t5CUMj1RGn/qQQVKqkMS3Ky5yyv0N4bXHWtbphzbmX5m9yT9sDffKdAWkspY8ZgtNev2O7D1WYuyfETejym/9EkI/2wvlUlPRVW+KEs6tEHpJCi/DjAvocEmn1uqU7FL44EVAI3douco3ezIreXiYhRot0KJg9NqwNnZHxKMVjCoITH4m71gFFh28GV1ft+o5vgMTRck1hEt2DR2YOcK+IvL9Bvm+E0d3HUHIa4CvznpYXZpvV4Udt+/XGm7QD0IPbRKT64gSf4nOG7LBgh5k4ag8HoD3FMpO01gPzyITAwZVOp0/hGfq8MsL4paUiaU4FsLTqnn/jY6FLqZXyO9d4w/7t9gU1E8Uk4CCOIdxcl/8uiOiYRUT5oUS0d3crQ/Gwrgp3cMPsYq2rsursEQ5ExCxdDvMifmrz5EtOpBcTlmDuaatfL/yl+c5RBBwYHFzdRIgQEOcHt1d8MGs+kGywDjwaSjE0KcjCdYdvcp3L1Z8p33jUpwB6SXUAxAGtMm5tvf34SNQDFPWklh+DrUaDmQrEfklK/7+0tZnAB0LJo/2LsJHbouBAKij70hlWnhy/OtLYuY8DwOeHArEoJqZrEHt/BWTE4fqsEk1K6GsN6G0JLubGF8/CNJdtbKBph37OkSjEChbde2D5JcY6cLKyc3d5lML/7hW/Ah4k9bbprt8lElZBagxdC6HB7t7MFdku74W/ZYvFAlgdGPQ14CdG6/TVSi0MU1qeNvcDwSGXkQNBZXMgVzcsRCDi5nL9oL0KVSmrg8ZIUzXVdjBby66ese30ZN29lDDxfaF/IeGvW4EKdDZKu+Wb5GzXtZWuSQhxHliPccLKyu+AW+c5QhC+MWwQJJB2uC5lSeu98lCIWe9PqFnH3GNWep/LiVaUX+/tFe/z24VFZKN+rn0daicidmyefwq4IVxpJQ0O1ybUvH/wxI+1O1DhP6mBvP9jLaLUeJfAB8xSWCaDAOpy/ssUCpgjDewIvZxo4C8Ni3656gLgo+IdMhxyCGP/u8RRmQ79M5Gj6jMSm11ia7eMxu+OHIBzhEb1OYLIf4D5k7FQxHk9YfmyzyGCNVVUf169FMg0FaMr20ra9I04xw60QtSUuitMCtQJvJ/vwIAYvtvipMfu8ZTLEo8pca90Phx2QiScwZOMazH3iuZSv9YP6whzAvvCN80v8oJqtVWmwmBb4mu9foqeXRaFegao+36Ok8H48CbfK8D+7UUkEkc0JN4Zf7fww5rofLKDUjQW16+QHG6c8WhI1CbOTAy2N5g6dP9qpiUHQdvrsqBuGJPGfD0P1kvEnblZT9qnpH5mzngxwpFw033m58KVAwdFlqE8bSVR1h2deBIoNErEIWQ40cX+Bi5VrWasd9HT69/ug4pzb4DR/rutw2Jscy60XFAU5+9xMlYmGkF4fwcBE0gx+xQDPBWEuo62bWtKr0e+IbhGyxT/KEDMDZ6lsjil8OrXVZxOTO6GU4+bQ47eZejXijiTYFCLj1yeJNfO6TxAoi/N0BAu4soPxhQ2tTv9u2605mXffBDJ045g65JkdnmwXD3i29fOpoQEIaq2G242P2CtADSp7GYy4neKB0YUHr1tL8ZahSxvZwhHT+arK4XKGwkNEJD1/vlLyN321ohlp5UfmWZ5KPZr8CZgytAnwoXBI/18+3hT47Ova/nIVR/ex9HnSp90z4wRqaz5GLL7PMM4BlHQELHsK0Syra8jN1QyyM1jpY7UcRy1PheH89B6VfoZh+NlhlNJEsos2x3xgTT11fJDrmhbwoDVchLy+e7er6haxL3o9p9TSZSx9HunP4oblaIJLTtm6t0lfB+jDddymI+bLEEEqcrb9eePvXurUktpUEFugYNgTD6fOGZ+80MTRg97q8rEzRW2AAByNqzKWpGEt2gpC9B5hpltObPGKWPftbJtUBR02Jaw68dmE3Yo0N8MDhvgl2rM7cDzQa00QXrrp/d5ayaWvva6eqo/eIDaKDWbfdStVRl+9SOTZ9m3G87xm/+XqUKZiAeCLZiWAZxXtwsMTMzMkagHq6NDCca9YBzVyTmfCcDFdHYuZKCbM76iE0Rq2zHcS4Ky02y8wFT6GxGcQkWQUOxe8YRAeZZcs/qf6mowYAQ=="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "I can help you create a year-one budget. As a SparkWell participant, you'll want a budget that tracks both income and expenses with enough detail for financial controls and grant reporting.\n\n## What to Include in Your Year One Budget\n\nA basic year-one budget should cover:\n\n**Revenue:**\n- Grants (by funder if known)\n- Individual donations\n- Other income sources\n\n**Expenses:**\n- Personnel costs (salaries, EOR fees, benefits, payroll taxes)\n- Professional services (contractors, consultants)\n- Program expenses (specific to your activities)\n- Operating expenses (software, office supplies, insurance)\n- Travel and events\n- Overhead/administrative costs\n\n**For your situation specifically**, you'll want to account for:\n- Your Austria-based EOR employee costs (salary + EOR fees, which typically run 15-25% on top of salary)\n- Any contractor payments for the other 1-4 team members\n- SparkWell's fiscal sponsorship fee if applicable to your arrangement\n\n## Resources\n\nI recommend starting with the [Financial Tracker Template](https://resourceportal.antientropy.org/financial-tracker-template) on the Resource Portal, which includes tabs for tracking income, expenses, and automated reporting dashboards.\n\nSparkWell's [Monthly check-in 4 on Financial Management & Budgeting](https://resourceportal.antientropy.org/monthly-check-in-1) also has budgeting guidance specific to fiscally sponsored projects.\n\n---\n\n**Would you like me to help you build a customized budget?** If so, I'll need a few details:\n- What's your expected revenue for year one (even a rough range)?\n- Do you know your Austria employee's annual salary?\n- Are your other 1-4 team members contractors or employees?\n- Do you want a basic or comprehensive budget?",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

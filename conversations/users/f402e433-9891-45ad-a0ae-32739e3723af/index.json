@@ -1,0 +1,42 @@
+{
+  "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+  "conversations": [
+    {
+      "id": "6eb5f1e0-28b1-4c97-a64a-43ab3da23dfc",
+      "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+      "title": "I'm going to register with the ODPC in Kenya - doe...",
+      "createdAt": 1765502431060,
+      "updatedAt": 1765502470716,
+      "messageCount": 4,
+      "previewText": "I'm going to register with the ODPC in Kenya - does SparkWell have any resources on data policies I can use as a template? For things like data storage, data retention, systems"
+    },
+    {
+      "id": "1297da7d-f321-43ab-a44d-f044ee68d8c9",
+      "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+      "title": "\"Mercury will request bank info & W-8BEN\"\n\nwill th...",
+      "createdAt": 1765411993735,
+      "updatedAt": 1765411993735,
+      "messageCount": 2,
+      "previewText": "\"Mercury will request bank info & W-8BEN\"\n\nwill this only occur the first time a contractor submits an invoice"
+    },
+    {
+      "id": "584cbe1a-2ed7-4adb-80ce-50075d6502f3",
+      "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+      "title": "If a cofounder is submitting an invoice do they ne...",
+      "createdAt": 1765411909665,
+      "updatedAt": 1765411909665,
+      "messageCount": 2,
+      "previewText": "If a cofounder is submitting an invoice do they need to cc their other cofounder"
+    },
+    {
+      "id": "10455f1a-f1ea-4c5a-b5b0-08018207a445",
+      "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+      "title": "what disclaimer do I need to post on my website if...",
+      "createdAt": 1764804745082,
+      "updatedAt": 1764804745082,
+      "messageCount": 2,
+      "previewText": "what disclaimer do I need to post on my website if im under sparkwell's fiscal sponsorship"
+    }
+  ],
+  "lastModified": 1765502470984
+}

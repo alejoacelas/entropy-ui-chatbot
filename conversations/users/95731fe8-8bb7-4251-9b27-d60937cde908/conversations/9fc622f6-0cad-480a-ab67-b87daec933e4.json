@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "id": "9fc622f6-0cad-480a-ab67-b87daec933e4",
+    "userId": "95731fe8-8bb7-4251-9b27-d60937cde908",
+    "title": "Nonprofit vs charity—what's the difference?",
+    "createdAt": 1764852912559,
+    "updatedAt": 1764853081346,
+    "messageCount": 6,
+    "previewText": "Nonprofit vs charity—what's the difference?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Nonprofit vs charity—what's the difference?"
+        }
+      ],
+      "id": "xn1Y28ZyLFlHVBYy",
+      "role": "user"
+    },
+    {
+      "id": "30o6VJ9xPTGBWWSg",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about the difference between a nonprofit and a charity. They've indicated they are:\n- Based in Texas\n- 1-5 people\n- Fiscally sponsored project\n- SparkWell participant\n- Nonprofit (US)\n- US 501(c)(3) charity\n\nThis is a great clarification question since I was given guidance that says: \"Clarify whether, when users use the word \"nonprofit,\" they mean a nonprofit or a charity. Do not use the words interchangeably and use the correct term when applicable.\"\n\nThere's a Resource Portal article specifically on this: \"US Nonprofit vs Charity\" (slug: us-nonprofit-vs-charity).\n\nLet me provide a direct answer about the distinction, then link to the Resource Portal article for more detail.\n\nThe key distinction:\n- **Nonprofit** = any organization incorporated as a nonprofit under state law (can have various purposes)\n- **Charity** = a specific type of nonprofit that has obtained 501(c)(3) tax-exempt status from the IRS (must serve charitable purposes)\n\nAll charities are nonprofits, but not all nonprofits are charities.\n\nSince the user is a SparkWell participant with 501(c)(3) status (through fiscal sponsorship), they are technically operating as a charity right now, even though they might become an independent nonprofit entity that then applies for charitable status later.\n\nI should be concise and action-oriented, leading with the answer.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** A **nonprofit** is any organization incorporated under state law for non-commercial purposes. A **charity** is a specific type of nonprofit that has obtained 501(c)(3) tax-exempt status from the IRS—meaning it serves charitable purposes and donations to it are tax-deductible.\n\n## Key Differences\n\n- **Nonprofits** are state-level entities that can exist for many purposes (social clubs, trade associations, advocacy groups). They file state incorporation documents but aren't automatically tax-exempt.\n\n- **Charities** must:\n  - First be incorporated as a nonprofit\n  - Then apply for and receive IRS 501(c)(3) status\n  - Serve one of the [IRS-defined charitable purposes](https://resourceportal.antientropy.org/charitable-purpose)\n  - Offer tax-deductible donations to donors\n\n**All charities are nonprofits, but not all nonprofits are charities.**\n\n## What This Means for You\n\nAs a SparkWell participant, you currently operate under Anti Entropy's 501(c)(3) status, so you're functioning as a **charity** (donations to your project are tax-deductible). \n\nWhen you eventually spin out, you'll need to:\n1. Incorporate as a **nonprofit** in Texas\n2. Apply separately for **charity** (501(c)(3)) status from the IRS\n\nFor complete details on the legal and tax distinctions, see the Resource Portal article: [US Nonprofit vs Charity](https://resourceportal.antientropy.org/us-nonprofit-vs-charity).",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "create me a budget template for 2026/26"
+        }
+      ],
+      "id": "ZUgp71H0YpQejtXI",
+      "role": "user"
+    },
+    {
+      "id": "24g9x0euWXcCYkGS",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking for a budget template for 2026/26 (I assume they mean 2025/2026 or just 2026). \n\nAccording to the guidance, I should:\n1. \"Opt first for offering detailed guidance and asking clarifying questions before making a full budget or policy yourself. Only create a budget or policy after being explicitly requested by the user.\"\n\nIn this case, they ARE explicitly requesting a template, so I can proceed. However, I should:\n- Ask clarifying questions about their organization first (location, size, type, etc.)\n- Ask if they want it basic or comprehensive\n- Follow the Resource Portal style (short and to the point)\n\nLet me offer to help but first gather information to make it relevant to their needs.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EukGCkYIChgCKkCH/T5JP9zRzuB4H2hgKTtEWK2HSs8DF8EKtzPhImYBSKq0MDpBsW3bLRXmSOxnw0IqF6WEh6ekVmjIqOtkENzPEgw9zWWmQZ4Wn9hq9J0aDDOB5GepOIiE3hHt8CIwzqoT0NqlTs6ng+jS54ezSFpuDPzuwWalYbL6tFxARM5MzNXLF3PS+f9A//NKNmUXKtAF94SHj4QNPE0F00s7lj66ee+BiNPycMKAfOtXiSJTTxYDdxnawEC1QFT4zO5wIv6IZQ4k0dVFM3l3kj3W7x7zNaIAHpn1C5xwkbBO75g4yC4UloKB6pzJdZiAkiSVALW6pQQUFOFwemy3Pd7U0DF1I/f6BG9Kq8skEh+Jqw8z4n5Ac3H6j68Yi1nQlocsQ6wqjkej4glGlEY/Cxtq1Swet3jO8OSQqTeFD3UrFa7G+5lBFsiSc+tSrn2HVMDVZ9xP3yCt4YU/XbEF/NQzDQGcnSW4JYDqJ/829aNyo7aKFbknRxY7tlslc1XyC6SQLuY+nykTb8A6SFt/vIKAPlMdy/SX6ZYd2gr30PclT37QFpRPuU0oKiqzg39k4E9wJTe9C/pId0NU+pCdi5zvAx29rTox9lIadUU7pNkJrFXZgvmy1NEqMthL2vGmXY4G5u9qtkYO5UaAXMP5d0hb9HuW6R3F3j1XgtswBaJ2vD0uZgmGzReYM2cOFYTbBNQOHVx0juzAKEVO5tRJwPWjnA0fPWajNXDijRMldjkvtbILYgVw2lajvPxHrM1CrjRlhrVr9supnEcpQSeDXAvri7peQDBDrAa3R3zzAsEgowSi6hC2eqFFC/B9zJ1RFpe5fKEtmaJCN9EbQTx7JiEqjwXXu7wCypp8nAIGTCIkaW123pLU3dStBA44eSLD23Xkg5gDuQDYDemVyBma+tcbyfqWwIN38j86H7Np9U3ltL3pv3FkcbX3s2mg+FWo5zJBdhFUWquXT9l/R+obXRrqWCaI+MMymblOPZ7v53kbmWCiShHyYEXQZIXJ3oMSlWbSWi6cHaED1308VaqFt908zxDYvelKvo0m+zeRlJATBSbGNh4O0aUpP5KAak9YxS/8z0DRaN/9ZSGNaEQsgiRX+BYNLA/TAchUdg/KyIUSPEiMhKO9emVPxeajKmGktRqTc8A3GAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "I'd be happy to help you create a budget template! Before I build one tailored to your needs, let me ask a few clarifying questions:\n\n1. **What's your organization's current status?** \n   - Are you a SparkWell project, independent nonprofit, or planning to launch?\n\n2. **What's your expected budget size?** \n   - Under $50k, $50k-$250k, $250k-$1M, or over $1M?\n\n3. **How detailed do you need it?**\n   - **Basic**: Main expense categories (personnel, programs, operations) with quarterly breakdown\n   - **Comprehensive**: Detailed line items, multiple funding sources, variance tracking, and cash flow projections\n\n4. **Primary expense categories?**\n   - Personnel (staff, contractors)?\n   - Programs/projects?\n   - Operations (software, travel, office)?\n   - Other major categories specific to your work?\n\n5. **Multiple funding sources?**\n   - Do you need to track different grants/funders separately?\n\n**In the meantime:** The Resource Portal has a [Financial Tracker Template](https://resourceportal.antientropy.org/financial-tracker-template) with automated ledgers and dashboards that might work for ongoing tracking once you have your budget set.\n\nLet me know these details and I'll create a template that fits your organization!",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "50-250, basic is fine, those categories look fine"
+        }
+      ],
+      "id": "c36Z48MXRyiflWPY",
+      "role": "user"
+    },
+    {
+      "id": "SqIeqCWb4RznLUdv",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user wants a basic budget template for 2026 (I think they meant 2025/26 or just 2026). They have a budget of $50k-$250k and want basic categories: personnel, programs, operations.\n\nThey want me to create it now. Let me make a simple, clean budget template following the Resource Portal style - keeping it concise and action-oriented.\n\nI should create a basic template with:\n- Personnel (staff, contractors)\n- Programs/projects\n- Operations (software, travel, office)\n- Quarterly breakdown\n- Simple totals\n\nI'll make it in a format they can easily copy into a spreadsheet.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EuUFCkYIChgCKkB5ZI1EcUqu4oUVjwam+kSAEEI5k38fI09oU6TTMzGcPrbriiCAVnDLvtwDhXA3uNFTIHWzloveyZf340AWj7V9EgwU8CeEsnDKQcHbMr0aDLUYecTqvnuYz89Y2CIwRSJsbRVoi1LaSxwM2r0ZPGvwlRAvjfCRkBkv0BmtR9ZVYkzrQ/AfWcsoQJqaSLpZKswEnWKb9GnpOKjCaYLuxqwBJGZyJ/enUTPJ0Vj9xDXaYXr18JlmE/dojNnyOhYwaOjmt/QhhGTfjgcTm9444dDQ8jpQujCQQ3KCWE4qXS4Uf5yBKgA/G85uOp444aEUoeJQNo3hpnG3V8Z6zpIH+C1xhwJryY288r5OvPHDga5K2BIn0cAo1ZWeO4KPH2q7GRJnG8bu3EVM2B8rP8X27b29yt1o8EeI8Mghm9ZAGJPbDXL82dUAw6PLhTcpZmv7DWtlUlG678V1BTFPi3rT7edlj/ixkGXGp20Pb4nnjKyI/EypQWr6VCGmPGfT5CtYWTR1dNPpMPBmrqLPRdNukHD01xkgiWr5YCeN01obsajwPusokFHTxC4B5RMndDVHgvsXoYvmpalRx8SLM2Ve5V+FrHdjyfo6/rFsTbTUYeeDWncXzuPMVj8t2xERDUD3uLR+S0xBXXdh5TEzwFdQUfT/b3bz4gqG1kUu5CDHE0PAxERNcz1VxZH8hej2Wlz+5Y0sFoBBarfwRErRHAgeNrLukEuAhAsrcC8Ph0Pf4UDpziL7mqJ5OkE7UGVS4VGYOYnVcx+2qcS9kZgMk9FbHQf1wakHvUwkIdqazXfQrYzxLPYeoJKbMih5cvzTSIhCWnoUqvsapzy7b2QFB21PW9ETHlQuYb/DycxvJiXPoZIk08+fU9R4CjNEpOh4tpxdwejwdXKHu9tmjIxVjPV8d8DlLakZEwswKGB7CrHesopv/6CS2Pz39jk16jcwrT0EvDM4T2DOhpQNTWLtrhQOGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "# **2026 Annual Budget Template**\n\n## **Income**\n\n| **Funding Source** | **Q1** | **Q2** | **Q3** | **Q4** | **Total** |\n|-------------------|--------|--------|--------|--------|-----------|\n| Foundation Grants |        |        |        |        |           |\n| Individual Donations |     |        |        |        |           |\n| Earned Revenue    |        |        |        |        |           |\n| Other Income      |        |        |        |        |           |\n| **TOTAL INCOME**  | **$0** | **$0** | **$0** | **$0** | **$0**   |\n\n---\n\n## **Expenses**\n\n### **Personnel**\n| **Line Item** | **Q1** | **Q2** | **Q3** | **Q4** | **Total** |\n|--------------|--------|--------|--------|--------|-----------|\n| Staff Salaries & Benefits |  |    |        |        |           |\n| Contractors/Consultants |    |        |        |        |           |\n| Payroll Taxes |        |        |        |        |           |\n| **Personnel Subtotal** | **$0** | **$0** | **$0** | **$0** | **$0** |\n\n### **Programs**\n| **Line Item** | **Q1** | **Q2** | **Q3** | **Q4** | **Total** |\n|--------------|--------|--------|--------|--------|-----------|\n| Program Activity 1 |     |        |        |        |           |\n| Program Activity 2 |     |        |        |        |           |\n| Grants to Others |       |        |        |        |           |\n| **Programs Subtotal** | **$0** | **$0** | **$0** | **$0** | **$0** |\n\n### **Operations**\n| **Line Item** | **Q1** | **Q2** | **Q3** | **Q4** | **Total** |\n|--------------|--------|--------|--------|--------|-----------|\n| Software & Technology |   |        |        |        |           |\n| Travel & Meetings |       |        |        |        |           |\n| Office & Equipment |      |        |        |        |           |\n| Professional Services (Legal, Accounting) | | | | |    |\n| Insurance     |        |        |        |        |           |\n| Other Operating |       |        |        |        |           |\n| **Operations Subtotal** | **$0** | **$0** | **$0** | **$0** | **$0** |\n\n---\n\n## **Summary**\n\n| **Category** | **Q1** | **Q2** | **Q3** | **Q4** | **Annual Total** | **% of Budget** |\n|-------------|--------|--------|--------|--------|------------------|-----------------|\n| Personnel   | $0     | $0     | $0     | $0     | $0               | 0%              |\n| Programs    | $0     | $0     | $0     | $0     | $0               | 0%              |\n| Operations  | $0     | $0     | $0     | $0     | $0               | 0%              |\n| **TOTAL EXPENSES** | **$0** | **$0** | **$0** | **$0** | **$0**    | **100%**        |\n| **Net (Income - Expenses)** | **$0** | **$0** | **$0** | **$0** | **$0** | |\n\n---\n\n## **Notes**\n- Adjust quarterly allocations based on when you expect to incur expenses\n- For personnel, divide annual salaries by 4 unless hiring mid-year\n- Include a 10-15% contingency buffer for unexpected costs\n- Review and update quarterly as actuals come in\n\n**Need help filling this out or want to discuss specific line items?** Let me know!",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

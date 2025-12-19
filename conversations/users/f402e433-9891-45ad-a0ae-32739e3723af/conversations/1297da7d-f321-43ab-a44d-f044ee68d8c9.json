@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "1297da7d-f321-43ab-a44d-f044ee68d8c9",
+    "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+    "title": "\"Mercury will request bank info & W-8BEN\"\n\nwill th...",
+    "createdAt": 1765411993735,
+    "updatedAt": 1765411993735,
+    "messageCount": 2,
+    "previewText": "\"Mercury will request bank info & W-8BEN\"\n\nwill this only occur the first time a contractor submits an invoice"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "\"Mercury will request bank info & W-8BEN\"\n\nwill this only occur the first time a contractor submits an invoice"
+        }
+      ],
+      "id": "lRfsLJRM45vXl0Em",
+      "role": "user"
+    },
+    {
+      "id": "0SICAP6BTzF2FOUE",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about Mercury (which is mentioned in the SparkWell context) requesting bank info and W-8BEN forms from contractors, and whether this only happens on the first invoice submission.\n\nLet me check the Resource Portal for relevant information about SparkWell contractors and Mercury.\n\nLooking at the portal articles, I see:\n- \"Key Information for SparkWell Contractors\" (Slug: key-information-for-sparkwell-contractors) - This seems highly relevant!\n\nThe description says: \"A guide for SparkWell contractors on invoicing, payment processing, tax forms, and administrative procedures\"\nKeywords include: \"invoice submission, W-9 and W-8BEN forms, Mercury banking platform, Thursday payment schedule, expense reimbursement approval\"\n\nThis is directly relevant to the user's question. I should search for this article to get more specific information about when Mercury requests bank info and W-8BEN forms.\n\nThe user's question is quite specific and narrow - they want to know if Mercury's request for bank info and W-8BEN only happens the first time. This is a straightforward informational query, so I should provide a direct answer.\n\nLet me search for the SparkWell contractor information to give them an accurate answer.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EvAKCkYIChgCKkB82QnoP8oDoZPkrT/JRsHreb4qS1v6QKH6ODwVrhgd7dfdKlbRtGfBH+yfcy1QAM2mlRcNnBqkAsCPD2ibyV6kEgwDSvfqqtWqFWvorSUaDIuhKDswCQCqaxK2NCIw5N2bHVOwewiWVxf8LhKoXELLaKPKmVrTSVnUkS62mC47xmOS0OAv9Gwp7Nf6Bd/5KtcJ5wea50ODEvHwPe+c1DH3++lGMAIkqwfOU1cxiQ9W5im3f0pM/s4flZt9O6haDPMZYbdSv3kC0IoRjSjZ85FzsslR5WjBJcmC1pR+YYk3A3COlqhtCEw5rn60ECs/j/hRIRNEmvyqYluRTEEojza7vwBtKqHaSZBX3+dHAstNgxE+FsgqVTRAOpTpLV0+SibYrIU3UWzT5cXUW4ODAXnc56xV1wusETEoaDd6lN+RVwlwqKfIViKyU2K9E1hYHn0cX1Sh2/vlTXtphgiCjSmTcsJfLXtxo9ITk1a1BNqmKrWwT/6SFbzj2uQ4io0B2jHm8byZy5DzBzQnxpzXTxAvFhyuVURGYrcJGJKo9Y4wJh+Xw247EQpJYVFE/ArNYHGXSyejH/+Ajr4ABXuBpeJptOVkAsy+eocWHBzoM0ooZpCDb6YJFq8wgmn/YfErrtcKapK45Xyhvdey4jgjR7vWi7lfP+zubkpCBDJ0hyzGEUwso3mXlFulBW4oBwT8ATCnvcfB7gELgtskUfrV7YKYwaYs18oR4kOSDwz5YK0z6ejy6df67ZwK1fEqN3XFVfcsnOGOw5jwxO55svh1RaJLV4cqyRDFzEtedZOMmckJ1084C3mo+IXUMqxxHmifw7J3jrM7xd9HDahqmkHq8wxqhYZ47TfaL7p9JQ78UTZWJzdozpED/w3kXq2WA5PQKt8opIeSoz2PMSTSmvOJGcxogUjrQfVosre/pomK16JS4CoUeabernAq/ZxTMh8IeLXhnWq49gw4iq/GivXpblZQmjQzKBn4S/Bc3sfywdEyLBHOzNetcS4bfMjOwGyi9700FQgcwW5eOqDw+BfzqI9Zvj9bTCGtJFxHK/A6QysgDuKdybZUTcgUtfOzPiciY181OtST1JWIJNk7/uiI1Jaol//RyBG6jloHQaumF/uPT6iDWcs5A8GwEC8HU1yrs7B0BHaoeu1V7Dyh77o+dgsUD3S1rFyWJFWvJKlsD2wLaAjC9Ih5TvHt6MLZZZrAhzOoq0yCJ1SSAm9/Qety/MgaI5OZJ94ZaLSQ+luPy9UrmRSsapj3+RwoaDII72vwSKF4SxDbIKGsWDrINL8c0zM5icx6JXR9/V18wlBfbONFqaxJkgVgvLUrHUEFEedaXRLhH5hLV/98Y604BJYFQmXybkJEIuR9jSn3BcuZgjxqhgKKuIES1Q9CxJx1Jd7ixK6hMLwk0YpPN2a6JGE3YUc2r+clGist4QwOzNMvoXHp0Vo4krJmTmX92pJbK8xyDtlUUWOy3zULg+xtL7zEaL74p/fh6zWQHyFJlNLXZtuNSVyWHIfEL1V1gt+P+t6Z4a8LmKAygqWylzMGkGDL/rP2T6C5kAOnuVbBoWxz0v2OrdEXD3IZ2wkTjWw9jcuui4wMzrxr9eD9d17uCWTnvouyzh5N0CFAw9BXwI4Ypfd7oPUbJFs/WgUy/CJBs7OE7P/BcMHe/Hg90NQvGQRtcJ4ZyrY5+qS4yw0jgzd0MlZu9i/6CFGWawINDKNc0Acw6wBR+xoQJWE5XMHPM6LX//TUd51nhGTh7wRGCMgJI9foPZxfjoWSMDVbwRCWtoB1t5mBB+Z8imTpUVPh5GLj9lGwxLhUp6eD/Lz8iN7GF8mrHly/41qbBZ/QGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Yes, Mercury will only request bank information and the W-8BEN form the first time a contractor submits an invoice. Once this information is on file, subsequent invoices won't require resubmission unless banking details change or the form needs updating.\n\nFor more details on the SparkWell contractor payment process, see the [Key Information for SparkWell Contractors](https://resourceportal.antientropy.org/key-information-for-sparkwell-contractors) guide.\n\n**Note:** The W-8BEN form is specifically for non-US contractors. US-based contractors will need to submit a W-9 form instead during their initial setup.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

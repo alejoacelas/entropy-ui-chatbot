@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "8fbb5dba-2fd6-4d8d-bec8-3872f7132643",
+    "userId": "9e1ec729-8633-4453-a484-bf8835258905",
+    "title": "hey",
+    "createdAt": 1765374856323,
+    "updatedAt": 1765374856323,
+    "messageCount": 2,
+    "previewText": "hey"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "hey"
+        }
+      ],
+      "id": "Mnryha5s24m9ZzxG",
+      "role": "user"
+    },
+    {
+      "id": "Ty5nVYG7jN2786j7",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user just said \"hey\" - this is a very simple greeting with no specific question or request. According to my guidance:\n\n\"In cases where the question or underlying motive is unclear, such as for overly broad questions, unfamiliar terms or highly ambiguous statements, immediately reply only with a short direct request for clarification.\"\n\nHowever, this is just a greeting, not really a question. I should respond warmly and briefly, introduce myself, and invite them to ask me anything about their operational needs. I know they are:\n- US-based\n- 2-5 people\n- A nonprofit, fiscally sponsored project, and SparkWell participant\n\nSo I can tailor my greeting to acknowledge this context and let them know I'm here to help with their operational questions.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EpcHCkYIChgCKkBEtpAaI6w1IYjzsAmJMGKUcWsPL34ooM9nItf3FqC7mbM9ambUMtjysSnSiOz1RDdvz8movJliBM8hg5RZ1pdUEgy5yLXhi3WdFMdZ2L0aDIrcUPemrpn2lezSaCIwf2/NJZsr+dKthLsLtnCAVWDe4HQw1Qq2bk+W93eFP3AlIhL2DXdUAzK3/AUYjQ5UKv4Fw9nXsOkLcN+Uw/5qZj/WFyH0kipzoDx5h+xUbgcJ66FgQremCJIMiaaX6BxKDImXYSHiHO44HiKEKHf1WBzF4GrrTrYsM+NVGSc8qCzgq/Nj+qcaWqrRzeD5a1wNfcN6L3aHElAvIRMX0/3OkP9qsYpgKym/p4hnCG4PbxZfVXEqgk+zge0RRMqSKckz8u9Pzw3GTbIgLJcVdBydAsJmOgHolbJO9EsIDx4VQZ41payONDuoQi2VXY9KycauvGbG6MIHJEkArYY9BI0mcWbT5expYG7pH4/QkWeNv8VqsPzEkWaNYvX5mBMQDGbBcURdIi4EpujkKIYKrtYh1c0Se6GkinJTWBEOcTjcGaDfsSSGp1Uqc/gfCJOLetwBh/A3DrcuV91lPNaa3eeOgqse2OUwLsvTVEz/IS2KQk/J5tIYaYmKPg42EtczgY0cltXrcrKxTFQfMlQQNJiihq4cT262IbXvJBnolLOuunPLrsqJHnJqF3WWl9MdDm5CDE/ieWO6f3FkBp+2XlU4XDjg21sVKx0BU0lU4r2qxbI8ZJG/5NtcvAJJB76GUkKGH9T6q6PnJTV68wMTXZ5rUhDU3VdTPAfEGOMtgE/s0Kg+VGtJiFM9/ulnLSi7MMu46LnSDdzQfmayrYCULGTE8IKbbOHdTileoKgnQq2x6o6s+PukegntoqnBRtq4AoGsCU5sa1DISXw+4pVqW5XDP+XrxBAzISMRQYeh7MmMzAuNgP3BZL/8rA/V6K1vE46TJBBe5T7zduMJrTRJEd329LAHGTS1Sm+6M/tx5IRWbf6hAx2mHdWvdUuV9qwPDf5hhjgnwlFJr7zG3obuZInn+V8tgrgXZ4lk7bwrQXRYeZqu1PyRzKV5+SsRe6bhQkNUoELVqMKikwrp5fVoU2Ot3SzJn72WjjA7fN8rs6exTUwoceI3ovCOxQORvuDZqQNsnOd6+nVNa+5qWQGiAL65GYyvl2flPqvRh39dJcfegDQVCie7XZvxlg8fZXev0vepExgB"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Hi there! I'm here to help you with operational questions for your SparkWell project. \n\nI can assist with things like:\n- HR policies and hiring\n- Financial management and compliance\n- Legal and governance questions\n- Grant-related matters\n- SparkWell-specific questions\n\nWhat can I help you with today?",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

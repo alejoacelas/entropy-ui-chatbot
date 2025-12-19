@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "id": "bcfc882d-7058-4939-af6b-5b78c612290e",
+    "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+    "title": "I lost my reciept what do I do?",
+    "createdAt": 1764346713315,
+    "updatedAt": 1764347270189,
+    "messageCount": 6,
+    "previewText": "I lost my reciept what do I do?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "I lost my reciept what do I do?"
+        }
+      ],
+      "id": "knuTQJopCT5WMtOV",
+      "role": "user"
+    },
+    {
+      "id": "E5tqJ0kYpWnOGUoO",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about what to do when they've lost a receipt. Based on the user context, they:\n- Work at an organization with 2-5 people\n- Are a fiscally sponsored project and SparkWell participant\n\nThis is a straightforward question about lost receipts and expense documentation. I should provide a direct, actionable answer.\n\nLooking at the Resource Portal articles, I can see there are relevant resources:\n1. \"SparkWell Replacement Receipt Template\" (Slug: sw-replacement-receipt-template) - A template for documenting business expenses when original receipts are unavailable or lost\n2. \"Creating A Replacement Receipt Template\" (Slug: generic-receipt-replacement-template) - A template guide for creating organizational replacement receipt processes\n\nSince they're a SparkWell participant, I should point them to the SparkWell-specific replacement receipt template.\n\nI should:\n1. Give a direct answer first (use the replacement receipt template)\n2. Briefly explain what they need to do\n3. Link to the SparkWell replacement receipt template\n4. Mention the SparkWell expense policy if relevant\n\nThis is a simple question with a clear answer from my knowledge - no need for web search.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EsQKCkYIChgCKkA9OUwvYHuirMjWWTcpXrZ4Risd4wXIGfDvT+rxSxPL1tmPLStnPFi4GpQpIhVy+8xfIzY1igIWrClhLMx6Wa8qEgzqmuTF/6JT2UCixx0aDFbb7d1QMLQsZCd6nSIwaaAXjRsMhJIkqoBGu8iXgE0A8xLhW9JMeXjvtV67iKgWbA3gAKloMPx9x8e//pDjKqsJPKqwQ5vbSpDpu1Se6DAPuP+aVG0lkhyzsV6x9FtRH0jwvMhclulN3bfHam9ZETowAOvcUrPq0HjjCtL6lSDLKILYAa7B7psR4orDAzEXcmszFpPkWStwHphLbQfl7Cd1fy0IGn368QsdItXDzKaVDGkqQvbz5LonAfp4yUnm4FN5BA85m/YtK/6k1srFFka3+qRn9WdC0z4NvJjRQS2lPapWXuJGlIQ5d28cVweBNOQI5TbD87ss5TuqHrliismvmeBtHi9aD8PLhh4li2GjhEK/i0Lj69gBZ9tWftuYBXjO71nefin8nM/u4riq32in7Qh/HPTQdeGHDWWoTlwp8/PjIE0NvbOKcPvn5yivRWzNEDtW8xR9RLl0s03cC3flLflH3+4kQNPAjkhUX3TZKS7AYzXVw+GZet7O/yuxpEFKBLOP05OIjN+HB2gtMH3uyw5ioFe+2Um3bUPwFXzFQ3TpoyPbfemFAt6hFJl7E3Rp9xeJzxulpDaRwiuAeG0nycITUdU/jEc11wGWDrXvs/PQSqCZ1mNVzrfACyvyXdYYBoj9MrC1MTh+uaH1ITKG1GwSQDTqTT0hSqRf0Zv+dAxRbyUeHAJ6RXoCU806NZ5KMk3uWdKr6e9xMPe8FCcVUDyQcmb/kVhLIxToOXR4x1Z4RQaanzfdzHwHrFyjz9o/BCBABNyCOBxvpfsQubMdc3s/sNJwCW/lj7sgDedkbG9H5/xBxSBGRpHSIA7NH+k8uuEkLiTwACpelyIAhnz9SJCUUNgnZGnBVZSjT4LksJa61DOj0T69moM3/dkTQbsIRR3t5M0H7EUB+Y7aeHIbgiPUKR6dSlpLC0qtfmmuK8t0M2JzCElhJ5FaQAf+wCmmiQjbyatGJ/zRkhlSvCU5+89Er8QkPF4ayV5/fva9tTqlcbk29disLyxIkMiJ2x/mCrkohgefMaOBsShKCR95SBsUOV+xOPJsJK3tQPtehjDcBLzYq/8cxpYRW1XXvtPptG8Szq+jvjam0YTO89oWySd0X4gZIHhER7gJYDfJ+r41dUn9JAaXIP2CpvFoPsROjsnJTHGS/6G7GER/yj5rrDkUmE15tf95o2Zr9Yx/MOuqYHRhyzKeKv/ZGNZb3f0cd6ui9pbcFYo53yVNWCFfeKFBxwj3++kZ38l8cEptwX2yQT1wjJTy3QfkEcwMzhH4VBnJTrTzaZZP/deC0zOt7rXbbN0NuYJQ3+5Gp7yWTF0yvUFBKQNje2C0Y4BN0QE9b2F504YB4yLVsI7LmQuNlMxrYkbSe1jB3FwiEtDlijbbCKGKLVJ6gxC0ecWnwCMuI/uSRfrcoBIvHySAI6wQjATBoBXb9pM2RLYzpslHE1jTtxjb9vZxHDJFRgUxWkDRryy/UTXsfA2tGpfqOCekiXbbcDIY+FjNeMvYfvYOPSxt+tk/WYRkzIGjsrf/Ofp3oOlPp4eKHdTGQwiICvCtgLH2j10rOAifvSmztJHcHrZQHfhiR4b+VuecXhJGWUKhb/Rl8H0OacO1vd+rEMODYEoqe/Zho13zR5zs/KGq7Zje8ej7Y9tvaQ5CwzJcX6y3302bDryC/fsLFxgB"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Use SparkWell's replacement receipt template to document the expense.** You'll need approval from your supervisor or Anti-Entropy before submitting it for reimbursement.\n\nHere's what to do:\n\n1. **Fill out a replacement receipt** - Download and complete the [SparkWell Replacement Receipt Template](https://resourceportal.antientropy.org/sw-replacement-receipt-template), including:\n   - Date and amount of the expense\n   - Vendor/merchant name\n   - Business purpose\n   - Explanation of why the original receipt is unavailable\n\n2. **Get approval** - Submit the replacement receipt to your supervisor or Anti-Entropy for approval before requesting reimbursement\n\n3. **Submit for reimbursement** - Once approved, submit it through your normal expense reimbursement process\n\n**Note:** Replacement receipts should be used sparingly. If you find yourself needing them frequently, consider:\n- Taking photos of receipts immediately after purchase\n- Using expense tracking apps that capture receipts digitally\n- Requesting email receipts when available\n\nFor full details on SparkWell's expense reimbursement process, including approval thresholds and eligible expenses, see the [SparkWell Expense Policy](https://resourceportal.antientropy.org/sparkwell-expense-policy).",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "How do I get setup on every.org?"
+        }
+      ],
+      "id": "pFVE3h6sCGeBPNkx",
+      "role": "user"
+    },
+    {
+      "id": "9n7Im2sXm7T35xLT",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about setting up on Every.org. This is likely a SparkWell participant wanting to set up their donation platform. I should check the Resource Portal for guidance on this.\n\nLooking at the portal articles, I can see:\n- \"SparkWell Every.org Donation Platform Guide\" (Slug: sparkwell-everyorg-donation-platform-guide)\n- Description: A guide for SparkWell participants on setting up and using Every.org's free donation platform to accept online contributions\n- Keywords: Every.org platform, zero platform fees, payment methods, donation buttons, tax receipts\n\nThis is exactly what they need. I should provide a direct answer about how to get set up, and link to this resource for full details. Since this is likely a straightforward operational task, I should be concise and action-oriented.\n\nI don't need to use web search for this since the Resource Portal has a dedicated guide on this topic.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EqwICkYIChgCKkC44ULNgH4qbRPMG+wJgehYT/6wjU3h7rV+nZNB7GjfANgZ/BUpIfn4p+8nu+83xH8m1yE1ZtlxGXBbKSNZ0CdFEgzIJL+T3hcnuKTOuvgaDCu5UF2WtTMDbPm8iSIw9ZdQTKVDBI2pmxOlN0WXOsKwAdNdvNO1Fm9FdlEQ6+6ecwz0DimGxC1FmgRTQ2tDKpMHcySHqo+pbBk0HcDRb3GmcncLPkqCQX2/KfHKQDqoy8cafw4LO0OfRLnf5AnkL9G+Nam6dAovavvHalQYK1Z9AXe7ajVWidJY4/k8gLX+fjsB/KSv05UiRse3VFKRnGfzi1Rjp3ldkKvIk2GigK5NvtLSv8LD25S989NBPM/zDIrTFWcQQvSxcK0wpC9D09ynaDLxQlargVnbKzf2Vvqq1EjHJIbFlVn1nLklnHWUR0rhEQTvHDMUF6pcZy1uQzlfeVAEHe6PGDlf5W82DTYFTbTs+X1+gHsBgLOLVw5GUB9+9dREa8HbFmlXFk4Me33A8ePXkphEpnp3ChdsCVTVTlK6imvcBq2mRYwkDTQEEVBu7jIFW6ppT4AA6rYiPMHhehk6HVXj7dFXnY7D7NOBQVaVJukV7/TDac4n4RUzwplHyS1CxPVd3G0LYjILQaj9z9wwMHmkbwa59+GyCiDGix4ccl00UvDaD5X7cVRvs5C5YKXf7BPViiSu/N1ShmELdUgBq/shxKDdm+GVfe+o4YPk8vicfhCyPHqSYygepTKmQ4vn7qAFpy+x6FpV/lqacVCXfBag/KxmW4EPFyNPbL0ncEZcA9kkPeHA7B/bSICE8KtbgYDzS5xyUnwz0fs8bqE0UX+/gga0gtdLAlVfefWhP3qMP95PYxy8neKmVQbBytTX0Ov3fxogurvB0924jRnoYNhslHS88BsRRk2j1DvnDxTXRdfxaFunA0KZ85Lm/+MGltU6HIxRn+6Ou1dllVhbd2OUgHwHzMsQSBQkZRkpRLQqcLqwfE/oaaYbxoQFSpfh6KP8CE7qdCQhiRqSY/EuLF3WlDc6lPS/OcvHh+Yz3ttYdSE5Wt0pjBOdwdM/3tQqV7mVquyf8X6NxhUYXNsdi8ZmIxpFmeK3b6ChMKWXpKKjnEJAbtFuZxBFMDEWbgcGGCx60+O+O9SBwLPrQvBTGQuAVqXL7ZpLk5RyoCCG9F8D0u3LJlwT8dDEuKDbMU3Od6PDYF/Ml64fvLswRNwG75akrq6+cQWwik0Mat4+PbEHihEVPczI81nm6g+7iQMNuWD7NU3Jt98kV3K7VtxE1Z7bjKDw1Qhjl12KXIkkfIeNu2ZP5epdaO0brcNkjnvrxtG4Msj10i4gsM/V44hoNUQdLid1OJDULTTwMJRt6K5MhAMrLT+Gnes4OThAYLZR+P2nvvsRDtKOTLd2aKQ0GAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Contact Anti-Entropy to initiate your Every.org setup** - they'll help you get your SparkWell project added to the platform so you can start accepting donations.\n\nEvery.org is a free donation platform (zero platform fees) that SparkWell projects can use to accept online contributions with automatic tax receipts.\n\nHere's the typical setup process:\n\n1. **Reach out to Anti-Entropy** - Let them know you want to set up Every.org for your project\n2. **Provide project information** - You'll need basic details about your project (name, mission, description)\n3. **Get added to the platform** - Anti-Entropy will work with Every.org to add your project under their fiscal sponsorship umbrella\n4. **Customize your page** - Once set up, you can add your logo, project description, and donation options\n\n**Key features you'll have access to:**\n- Accept credit cards, PayPal, crypto, and other payment methods\n- Generate automatic tax receipts for donors\n- Create donation buttons for your website\n- No platform fees (payment processing fees still apply)\n\nFor complete setup instructions and best practices, see the [SparkWell Every.org Donation Platform Guide](https://resourceportal.antientropy.org/sparkwell-everyorg-donation-platform-guide).",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "We want to bring on a new contractor to one of our projects, what do we do? Is there a contract template or does sparkwell take care of that?"
+        }
+      ],
+      "id": "bHMK33YP1AcqIO1T",
+      "role": "user"
+    },
+    {
+      "id": "UgCUGk4us7cDAjGN",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about bringing on a new contractor to their SparkWell project. I need to check what the process is for SparkWell projects hiring contractors.\n\nLet me look at relevant articles:\n- SparkWell & Project Responsibilities - This would clarify the division of responsibilities\n- SparkWell FAQs - May have info about hiring\n- Key Information for SparkWell Contractors - This is about contractor invoicing/payment\n- Independent Contractor Agreement Template - US - This is a template\n- Guidance for your Independent Contractor Contract - explains what should be in a contract\n\nFrom the SparkWell & Project Responsibilities article, it clarifies operational division between SparkWell and Project Leads. Project Leads have autonomy but SparkWell handles certain fiscal sponsorship responsibilities.\n\nFrom SparkWell FAQs, there might be info about how contractors are paid and the process.\n\nThe user is asking:\n1. What's the process to bring on a contractor?\n2. Is there a contract template?\n3. Does SparkWell handle the contract?\n\nI should clarify:\n1. The process for getting approval/onboarding a contractor through SparkWell\n2. Whether SparkWell provides the contract or if the project needs to create one\n3. Point them to contract templates if they need one\n4. Point them to the Key Information for SparkWell Contractors article for payment/invoicing info\n\nI don't have specific knowledge about whether SparkWell provides contractor agreements or handles the contracting process directly. I should direct them to ask Anti-Entropy/SparkWell directly while providing them with helpful resources. Let me also check the SparkWell & Project Responsibilities to see what it says about hiring.\n\nActually, I should provide practical guidance:\n1. Tell them to check with Anti-Entropy about the approval process\n2. Point them to contractor agreement templates they can use\n3. Point them to guidance on what should be in contractor agreements\n4. Mention the Key Information for SparkWell Contractors for payment logistics\n\n\nLet me be action-oriented and concise.\n\nI'll focus on practical steps for the contractor onboarding. Contact Anti-Entropy to confirm the approval process. Use the US Independent Contractor Agreement Template as a starting point. Review the guidance document for contract essentials. Check the Key Information article for payment and invoicing details.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Contact Anti-Entropy to get approval for the contractor hire, then use the independent contractor agreement template provided on the Resource Portal.**\n\nHere's the process:\n\n1. **Get approval from Anti-Entropy** - Before engaging the contractor, confirm the hire with Anti-Entropy, especially if it's a significant expense. Check your project's expenditure approval thresholds in the [SparkWell & Project Responsibilities](https://resourceportal.antientropy.org/sparkwell-project-responsibilities) guide.\n\n2. **Draft the contractor agreement** - Use the [Independent Contractor Agreement Template (US)](https://resourceportal.antientropy.org/independent-contractor-contract-template) and customize it for your needs. See [Guidance for Your Independent Contractor Contract](https://resourceportal.antientropy.org/guidance-for-your-independent-contractor-contract-usa) for what to include in key clauses.\n\n3. **Collect required forms** - Have the contractor complete:\n   - **W-9 form** (for US contractors) or **W-8BEN** (for international contractors)\n   - Signed contractor agreement\n\n4. **Submit to Anti-Entropy** - Send the completed agreement and tax forms to Anti-Entropy for their records\n\n5. **Set up payment process** - Share the [Key Information for SparkWell Contractors](https://resourceportal.antientropy.org/key-information-for-sparkwell-contractors) with your new contractor so they know how to invoice and when to expect payment (Thursdays via Mercury).\n\n**Clarification needed:** Are you hiring a US-based or international contractor? This affects which tax forms and potentially which contract templates you'll need.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "id": "4645d09d-8c9d-40cc-90c0-c1c7d9f5292d",
+    "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+    "title": "What should I know ahead of submitting expenses?",
+    "createdAt": 1764772143597,
+    "updatedAt": 1764801381561,
+    "messageCount": 4,
+    "previewText": "What should I know ahead of submitting expenses?"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "What should I know ahead of submitting expenses?"
+        }
+      ],
+      "id": "sWeuK00zymoWf8q5",
+      "role": "user"
+    },
+    {
+      "id": "vD6rsxbJ7ANfojiz",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about submitting expenses. They are part of SparkWell (Anti Entropy's fiscal sponsorship program) and have 2-5 people. \n\nLet me check what specific guidance exists in the Resource Portal for SparkWell participants regarding expenses.\n\nI can see there's a \"SparkWell Expense Policy\" (slug: sparkwell-expense-policy) which would be directly relevant. There's also a \"SparkWell Replacement Receipt Template\" (slug: sw-replacement-receipt-template) and a general \"Expenses Policy (US)\" (slug: expenses-policy).\n\nSince they're a SparkWell participant, I should direct them to the SparkWell-specific expense policy, which will have the most relevant information for their situation. I should also mention key things they need to know upfront like:\n- Documentation requirements\n- Approval thresholds\n- Pre-approval needs\n- Timing for submission\n- What's reimbursable vs not\n\nLet me provide a concise, actionable answer that focuses on what they need to know BEFORE submitting, and link to the full policy for details.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EqcJCkYIChgCKkCy1hqLlK6b/sAPeZ7+mT4/ChNhctM2NI2ERh55ytpAWNMlu9NjoHYhhDlCVRDBt34R06HlTB5sM0Rj/+W/fPvTEgxNvt7cTrBcm8b5b3caDKwjXb9S6Nvl51M9qiIwtFQQNfY83cEOxsq8f3PKW6pUkbd1S4FunzSBF2MN3OOVDPhxxeHsPK1tpP3d5CWBKo4I0EP50dElmpGwrAML6RT7O9xz46iRFNy7i9m6y6aqEi5fW0qCbSQnbj+Bn+Zv6+2C7oxQNuhyojG8X+KgmD85BoV5o/RPf5dWwoNGlGBhi4ImV62pbKmx3xbTx/O8I8edSIYkPV8iSjMpC++udY1i+anc1kMPNA9tGQ9vFSkk3dxeQb3AOALcqGNK2InQGafgRhUHUNCX1xUWl0bd+2kTveKTUfEjRnfyaFTX3tvE7hR/CrKUqZzZnrt/gPnP6lR9XeR+m3b2Ap2gvLwGBTj7dkFced2vrIVhQUm0ozfj3bChBHGeh6k+19nuW6acHUBH86ZdYphXHwQSH5lJQjzTOwEAtkv9f5mkSEjY0DIgpyE+N0iw4ze8WaVWP0bXYSgFrC0SnJ0tKPWck/T9ojCjvfjI9/PdsIEr5IGLvLb5SjkJUTdrgn1aJhTbpZvCYRCzweGcYE5khPcow9gi5B3klb8fvzl8BbpzedfxPLMZpv6r74OrmcdUznqaga+7vNrWIHvjDqhSJHI7IKeglXQ9uOvwdRWojfzzgN3oQuZWiwE11MqJeHloxpjJPAmiV3M2+D8eYjHYcBWq89ruJb+1PUzm8t2rgLR472l4DfxzhP8JeBwDEqOD6ZDrgT3AxmxJRwTbueSNehGAGRDLafuyqh9fXURs40OnXavENJ2SESd37+pas7EsuevI2uNkWusQpk8mGYO47LtYQQ2gXniyPYURFJEzIIEjxZULhLH5Ds53/kzvLr6e15yd3KKNGpJR4ICOhBRdJJQADZ7QLUbR7q+GmpDiVOJzih4nGz9Mhjq9ykiPgQ+ZHvxXGe22Q0OiA5gh9vTbMMmkxKMIWgvQz2JYJU7wRRDh6SAHGlxpcwrcf0EIx8fl/FByGZ7nc4cULvOZAl91trPhY52O6LOAvJvOn9mzj3SpqCVOACKAR6VJTaDQgiyC5nL4ucEkDrAw+qVY8IpaX3mmUPQy9UpxKl48CVDsfvVLPjInTlPyh+otSMT5FxQePs5ZiO/p2eMpz8MwsNGfRnoUXzRyqHLUQH3a6KYXAsH1A95LRrjeVzV/Tb73ch6B1qHIkpHne+BKZJUvC2QB5liryZqOQtahhcKQeCYL3iUG7I4xwPm33erpGM+bOjT417zpIdkY8fCBQ/zMavtnfXaVzKDHv1EfWvaEREzNn1Fts6looa3rKYd+WhvWgkKuiQXp1xAwOdO45ENzEy4hlAr+Y2FxClU+VdoHW00z0CeExR2XgEWXhVCwzvf3xAzu/xIyKGPkFzXvAM3jYR6F3YXYv3Q73solbMEYpMNDwppEBMmczxZLRWh5mDgM6I6QuhCamymSA3n2skGSJQvBvUOE005cjzUQNOSbkCt344Df+a5u98xSGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** Keep receipts, get pre-approval for expenses over your project's threshold, submit promptly with business purpose documentation, and ensure expenses align with your project's charitable mission.\n\n## Key things to know before submitting:\n\n**Documentation requirements:**\n- Original itemized receipts (not just credit card statements)\n- Business purpose description for each expense\n- If you lose a receipt, you'll need to use a [replacement receipt template](https://resourceportal.antientropy.org/sw-replacement-receipt-template) with appropriate approval\n\n**Approval thresholds:**\n- Check your project's specific pre-approval threshold (varies by project)\n- Expenses above that amount need advance written approval\n- Some expense categories may always require pre-approval\n\n**Timing:**\n- Submit expenses within 28-30 days of incurring them (check your specific policy)\n- Late submissions may not be reimbursed\n\n**What's typically NOT reimbursable:**\n- Personal expenses\n- Alcohol (in most cases)\n- Expenses that don't support your project's charitable purpose\n- Tips exceeding 20%\n\n**Special considerations for SparkWell:**\n- Your expenses must align with your project's approved budget and mission\n- Anti Entropy maintains oversight as your fiscal sponsor\n\nReview the full [SparkWell Expense Policy](https://resourceportal.antientropy.org/sparkwell-expense-policy) for complete details on eligible expenses, mileage rates, and your specific approval process.\n\n**Need a replacement receipt?** Use the [SparkWell template](https://resourceportal.antientropy.org/sw-replacement-receipt-template).",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "tell me about hiring pay﻿ bands"
+        }
+      ],
+      "id": "BxFxZfGGNKGiMDZU",
+      "role": "user"
+    },
+    {
+      "id": "iKbbNYZUNAkRPBcw",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about hiring pay bands. This is a straightforward question about compensation structures. I should provide information about what pay bands are, how they work, and link to the relevant Resource Portal article about location-based compensation and salary bands.\n\nLet me check what I know and what's in the Resource Portal. There's an article titled \"Considerations For Location-Based Compensation And Salary Bands\" (slug: considerations-for-location-based-compensation-and-salary-bands) that covers:\n- Location-agnostic compensation\n- Location-based tiers\n- Cost of living adjustments\n- Salary bands\n- Market benchmarking\n\nThis is general operational knowledge I can provide from my background, enhanced with the Resource Portal resource. I don't need to do a web search for this - this is stable information about compensation structures that I know well.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "Eo4ICkYIChgCKkChptgPyseuiYIm953zFl5SbKJOsTTyVzqfNnSXUHF1e8IhqDhH+Ip+SpGGWdm6ruMfks3anTxf3KLAo+fdqsZ4EgwHOd2yUO9ePSnBjfEaDGKCcHDuKaL+uIiq+SIwyKE6p/vPVHdG9QBF0WIzvyLIATN/2zNB6XUk0SHuYFGwxEzgKc0XB0FRf+EpKnZDKvUGtLKCQmHGbjoYwS2TimkqCEDcsP5FoFYuoH5PPf4cNwq0QuLvlHtyJv9VWRzKqTGuGIEA8o2Bji2I+vwzO6g4f/+gSHFjDaaoMvg43FpUpUMrEx+lfKHKErz7OfBtGChEDstL4dJdy1BO9aEINzeaZWMSI+fnjlNwWPvhq+HED3SjwfcafRnv+gTu8vRiS2oTnQS2lpn73Evlm/taFHMPf9XrX8NUeMnjNYRdxjffjnuj148Ea+QJIReEWaTbF7mPrzVXwD6f8e01AXRISxIKRPfxnSVHFCUXKCmAX5yhkg3gNjCl1Jv4Gwks/ZlzbTimNgGdjTiMIy2It+CVO4SdtsRzJvtISxwveR9OuXkzycLH96OBmH1qtDrAFKaGU+XX9SSYmCWQTwQvxFUPXvjIMCfKH5jb086WA+uelSiCWdkpSZtYipyHYXVxeyW9bjowrQ5PJ8GTEvpPRfbSJnspTfycRiNcHt/VquCAojXA8AEl9mnhroz6xCUY103mL6hmTuv690o4IMhNWJ1IMwo5GsNhVjX7QiZLn2tDFKE1SIZvM1Gs8TMJ6UNCEEBmJPS2xbuxGFUfNUKZJCAjYJYFcNbgPNp1hMGZMuvfdG2J0Y6ID9SkXcoy1r9JVUIYBZmM0Abu543Nc+9JwRSkauA2GKxRpZow0VSqijMsKR8dqLX7PVpAPvE9DlQ5Cq5UIwYG3mxe5+tgI/IM/ltkbSzxaH25SipHTHr/gT9BTWqHiLcSNZ3yuQGlUrankfoqwg1T3qYc6ebUrg3CbtxAcgX7iGYopdFHwFHN/3AZ1B65ABIr45SeaovlF8OSRySVlygDxnFc3wmVQGcpk9o4jVqYF41pI3+Dny/ABafxyvNBSgplatLdMF5nDWUkzQcmOOwLLfgdjuUuzKEZ03NpxgAnpQ2EZSzdFGWKHzMs2zq6o5wdNMjet+Z9EnnmCybqxDgljEsUqIEHYKXuXWLOmVw0h/w8IjkJcS2yRokgUgnUBVF/i1PpZjX1/PDoIP0KsYdAHkCuGkDM8kYr+WK8WKZ3PyHn2t0whK2yV7LsmgzZL6kp8dn+XfQJVjFg2bnvkWJmoNb2NbM+vJ503mgZeraxy188mzFCbDj6vUq/hQG6nzlz+wZuAjPogIsB+u28Hl/rE5MoHIEr47UIfvowRhaOJ1jmCS8FGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** Pay bands are salary ranges for each role or level in your organization that set minimum and maximum compensation, helping ensure consistency, fairness, and budget predictability in hiring and promotions.\n\n## How pay bands work:\n\n**Structure:**\n- Define a salary range (min-max) for each position or job level\n- Typically divided into quartiles or zones for progression\n- Allow flexibility while maintaining equity across similar roles\n\n**Benefits:**\n- **Transparency:** Employees understand potential earning trajectory\n- **Budget control:** You can forecast compensation costs\n- **Equity:** Reduces arbitrary or biased salary decisions\n- **Recruitment:** Speeds up offer negotiations with pre-set ranges\n\n## Key decisions you'll need to make:\n\n**1. Location-based vs. location-agnostic**\n- **Location-agnostic:** Same pay regardless of where someone lives\n- **Location-based tiers:** Adjust bands by cost of living (e.g., SF vs. rural areas)\n- **Hybrid:** Base salary plus location adjustment\n\n**2. Band width**\n- Narrow bands (e.g., $60K-$75K): More levels, frequent promotions\n- Wide bands (e.g., $60K-$90K): Fewer levels, growth within role\n\n**3. Market positioning**\n- Where do you want to sit relative to market rates? (25th, 50th, 75th percentile)\n- Consider your funding stage and talent competition\n\nFor detailed guidance on these approaches and how to implement them, see [Considerations for Location-Based Compensation and Salary Bands](https://resourceportal.antientropy.org/considerations-for-location-based-compensation-and-salary-bands).\n\n**Need to set actual bands?** I can help you create a compensation structure—just share your location, organization size, and whether you want basic or comprehensive guidance.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

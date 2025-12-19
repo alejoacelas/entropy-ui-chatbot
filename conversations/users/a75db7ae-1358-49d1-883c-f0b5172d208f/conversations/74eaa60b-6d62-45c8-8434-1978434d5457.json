@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "id": "74eaa60b-6d62-45c8-8434-1978434d5457",
+    "userId": "a75db7ae-1358-49d1-883c-f0b5172d208f",
+    "title": "Help me think about the type of board I should set...",
+    "createdAt": 1764801571856,
+    "updatedAt": 1764801963366,
+    "messageCount": 4,
+    "previewText": "Help me think about the type of board I should set up? "
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Help me think about the type of board I should set up? "
+        }
+      ],
+      "id": "7KKRfz2Lopd4ZqMQ",
+      "role": "user"
+    },
+    {
+      "id": "tnWzj0uNOucr1Nv6",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about what type of board they should set up for their organization. Let me gather some context:\n\n- They have 2-5 people in their organization\n- They're not yet registered/incorporated\n- They're planning to be a US 501(c)(3) charity/nonprofit\n\nThis is a good question about board structure. From the Resource Portal, I can see there's an article about \"Board Member Responsibilities\" (slug: board-member-responsibilities) that discusses board types (Governance, Advisory, Execution).\n\nLet me provide a direct, actionable answer that helps them think through their options. I should:\n\n1. Lead with a bottom-line answer\n2. Present the different board types\n3. Give a recommendation based on their stage and size\n4. Link to the relevant Resource Portal article\n5. Ask any clarifying questions if needed\n\nSince they're early stage (not yet incorporated, 2-5 people), this is a critical decision. I should help them understand:\n- The three main board types\n- What makes sense for their stage\n- What they legally need vs what's strategically useful\n- Next steps\n\nI don't need to use web search for this - this is fundamental nonprofit governance knowledge that's stable over time, and I have the Resource Portal article to reference.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EvgKCkYIChgCKkCsu31P1K7dyIurLgbp9FYL4JXFnUWeftpKVF86cq+cyCLSUmpXq51s3ADVCdHjduLt0s9kT/of3gWaasKh2qgdEgxOrwbT/K5yoIG3juEaDM0kOOEeTecVJ63w4SIw+ZbMH5LBpEmKrJ6OkMBHqZSA8G24SVrhsXzBNv58f1YtPP3759GF5vZzAa5j4OuoKt8JAMtPnsXr5SSVLxy84JOCcJ2jeTUwg/AOXib7qAH5uM8zCysoB32NFbrOjyTm3a0f6gG48M3QdZll8I9vTeSxPLjBHxNmbs/iPlQ3jDEvwbLFZp7VDvT4J0dLTVk/mnMdT/vePvhIWRBBBz4SsJM7Bxa705X75gz8ECqUd6WmJkhaDmqP0TDKKDefyJfskSpbVKfhep4JIwLrQ8WPQFwmsCiSnkRr1Y2NNIzC18FidbQ4/YvOApANY5wCmwr328uYDoEghVltKZELCkLSuT1ps4g01QJhuwbYzPUhpABzXn8V0uPe/9wEC5C3/+zYSAiq2Nr4dapmsflj/9EqkAIoilYwsCKBRoR6xSDJwUGV0H66+bfZXn0ukBW31vJ8yAP8d05pK9y8GKhs91pUMu1fPZR8/ezUmLz/mPSvKTo6PneaechcUy/lrbA2MRzX4W53kTaFDtbqe8IoaX7iG98nM8Ch69JGhWp1jIpoVMndhtGOVoR9OS99RhaSTuRRZHm4bsgCgzacjrgD2uSYUMpTg+w79/ohSDFB8S2pDv81g6xrr39RYemQ13Ox9vDVa8miQG5FUi9y84l70Gqe2KOwMaSBJjjTF5r8gjorb0fwhQbUvcSspdTKHj/1pxTzSVVB6EAodFkgYrsIsR2plVMFXG9dycOW56yKyHaibgRAFmm3kBMxNN3LBqPxU+dOHGWJOIiCvfkmfdgVEHePfZcU5cUhFGXf9wPOj7ma0mz+zuWkDvimESz4Rt5jgZrq/GbUM+mItoLGjufDXqKRg9dyzEBL4tAKElqVWL8D+GSNh4fmzySf0S1A98o3G/qM8QmDv/S339WG8xu7TjpZd8p9bQQgLCKSBn8Ii4n6aX6nHh/IwX2cwp/nhqHtQ1v5bDwZJqfiGvhAiq7/URrHLuIIHbKNES43sl/7klI67181agKxKWyFfNe8l2kYG0oCNiyDwnwhS74rCvyRvniY8hPYuTz3yUA3ZO6lvy2hQITvDyhHy0BXRIvCwL5ydgULnIcjfmP57UNFWgwKq+SvUDq3Xg9J6wHOZd4mq0k/7molZ9dScd8tswQh8RYJL0wDzefZpKkDZgaQMLv1ATYy/y3Liba3Bmh31HE1ax2dnrCpSMT+suWW89012zrLLni6Dx4GVR+Z+t54y8NcFuumpZJz+hJ/XiW8AMC5JOXNhr5yB1ZE33ltzp4ZMNHf8FtpcDN8Elafma+CHCHbrNYwYb5UxcGhjTFv7tZXb3ZgWkojmdSdKtqwlgC71iTdlr2kf69IpDKnxNTKw41Prs7vaNLymnORw1HvKSzW9up7339PL7fVpv9HKan9CClOXDdkEQTAYYa9r9E/04XuceNMlsKYWZz3iSQ8bOJ5+t+DUg9O/rpYO29FxGfwX+4+cFNSDyIxvsK6CD4I1W9x+QIoR9zI/TdfDWRZYhCVBK4VYMZpb53X55Wi3ckSGi7Z2du/4AyxE5o1wF186n5xXK72bOVjYDSdV4pZECD54XL02a/MFY5XQHDetEt317khHLxY2CjEGnfBYY366sm7l82FzrmlTJaBsjXLKdwPs2fCsmXzQG8Ec6DWGHpC99IF4LSFWjZ0GsssUYSTxScpnRBUzzsUlpVg7cp4I1tJW0+Absoj7whS8GjP8dglDDpPJ6IUk5UYAQ=="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** At your early stage with 2-5 people, you'll likely want to start with a **Governance Board** to meet legal requirements, but keep it small and engaged—consider 3-5 members who can actively support your mission, not just fill seats.\n\n## Three Board Types to Consider\n\nThere are three main board structures, each serving different purposes:\n\n**1. Governance Board** (Most common for 501(c)(3)s)\n- Provides fiduciary oversight and legal compliance\n- Makes high-level strategic decisions\n- Required for incorporation and IRS tax-exempt status\n- Members have legal duties of care, loyalty, and obedience\n- *Best for: Meeting legal requirements while building strategic guidance*\n\n**2. Advisory Board**\n- Offers expertise and connections without legal authority\n- No fiduciary responsibilities or voting power\n- Can exist alongside a Governance Board\n- *Best for: Accessing specialized knowledge or networks without formal commitment*\n\n**3. Execution Board** (Less common)\n- Members directly perform operational work\n- Blurs lines between board and staff roles\n- Can create conflicts as organization grows\n- *Best for: Very early-stage projects, but usually transitioned away from*\n\n## My Recommendation for Your Stage\n\nSince you need to incorporate as a 501(c)(3), you'll need a **Governance Board**. Here's how to approach it:\n\n- **Start with 3-5 members** who genuinely care about your mission and can contribute time\n- Consider including 1-2 people from your current 2-5 person team if appropriate, but ensure you have independent voices\n- Look for complementary skills: fundraising, finance, legal, or domain expertise\n- You can add an Advisory Board later for additional support without governance complexity\n\n**Key considerations:**\n- Will any of your current 2-5 people serve on the board, or do you want full separation between staff and board?\n- Do you have potential board members identified, or do you need to recruit?\n\nFor detailed guidance on board member duties and requirements, see the [Board Member Responsibilities](https://resourceportal.antientropy.org/board-member-responsibilities) article on the Resource Portal.",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "tell me about considerations for salary bands for people in different regions"
+        }
+      ],
+      "id": "Mod2XmJukYum2NWD",
+      "role": "user"
+    },
+    {
+      "id": "Cl6zjzq5uNjl9l9T",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about salary bands for people in different regions. This is directly addressed in the Resource Portal article \"Considerations For Location-Based Compensation And Salary Bands\" (slug: considerations-for-location-based-compensation-and-salary-bands).\n\nAccording to the description: \"A guide explaining three compensation philosophies and salary band structures for small nonprofits hiring across multiple locations\"\n\nKeywords include: Location-agnostic compensation, location-based tiers, cost of living adjustments, salary bands, market benchmarking\n\nI should provide a concise answer about the three main compensation philosophies and help them think through which might be right for their organization. I should link to the Resource Portal article for more detail.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "ErUHCkYIChgCKkCGkqVqGU0VwAhY0XsGIDy3LLManaSWPHTmrHMjwsuhs3VCRZLjRDj10zbkSYZRmc7P9fg1yMBVSnnQvodUtvrPEgwcxivOyuXGOA7zFfoaDD37+VfHWn0S2gEV7SIwB9fKtVZLuMRTzeLfgWAJcLNdU0JfKbRj/uTpPelimkeymGQtKmloum6QscLXScXuKpwGfHSxYcHp/c1D8+w06CEWrk4BOkYI8+LvRmy0vBWFQNW2e0CtU21NqJiqUqvcZHKH/jK0h17QAmlJA5XknoOba43NEFFNR/odsmlLckKurhwy4jO1Vyv3zILHeXFh+KxDrQQ30m9XCv1+aE6ZOZudTwy8cgc9yd7pPRzrbXweLp4zdyTVzjGCHuncw7yw4fqdjz+BYd+d3eUxUAEtq3PndNHDXsRgVqYCwYboicKbHaPHAPoT6vP5+OWEWPClQrP65Fg+NEXNXQREUSkIOU8rELK1eiAZCq2Yze0xeN8YbsTosCFRNmgWeqLFf/yh0qNl7g3hC9EE+vtSKzxlW0DgEZhJ6xWuWYqzU8xwH4a6elfND4C/GIie5mVlLEwLIrB0KdCiWNWr44/p4t64g0uXT94ubaUrTw7f6TAI29Ce6QC0Faj7YINHpl0yNIx+3zYyoHmvPpIbihZg9tPEqNlho1o/ZeKuMx021TzEIoTbaCfDPuYWr4tCmditm2QuK40a6S8TEjRDDt4jkmqxVELEQ4nQXVpVzW6k/NOCjDiJZ0rqtYv9jN+vfuoEUI/AWWeYAqaoIXM/1LY+QzIOtUN5bdVeImTb9onVUbHa/TrGbuGH7HFK2hi34Ybq7kX/GDKexpVwpcsqkgi59sPeF03gO3LCMQmNPuPCr07aCeZ5Q6e2Dsm+IDJmZHDBYCASJ3iCgffFQKIICg2tvhTpgKCZG4DPBK0hhSz8V55kwY1kYbIIijrUkkRg1SPDOJTexHDuxRsUdNx4eZMqmPtkUPL5W2FBY1+Zb/GKrytKLheQEDJWKYo34C7q3Uq5uu2gsjLVoSPbgOY9OWbTRj9fYB91YproWH4NIvNDx9dI/0K+fkDivcXC4bxGUhgEffrFH07CyPvuiTXTCtJpZk56yrTgsXm8hZHK4QRO85gR2DiH31aQseiFSIZOsC8CS/0vrLaFLvzBWOGQnxhoH0indUcFevhLaq5hhSi9uGjR28rRKf9hYw4jPhSO0hX1Pb69lwbVyrBBSTd+zA6h1Qm7QSEr5dXDor+diA/UVFXJWhgB"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** You have three main approaches—pay everyone the same regardless of location (location-agnostic), use location-based tiers, or adjust individually by cost of living. Each has tradeoffs between simplicity, fairness perceptions, and budget management.\n\n## Three Compensation Philosophies\n\n**1. Location-Agnostic Compensation**\n- Pay the same salary for the same role, regardless of where someone lives\n- *Pros:* Simple to administer, seen as equitable, attractive to talent in lower-cost areas\n- *Cons:* More expensive, may overpay relative to local markets, can feel unfair to those in high-cost areas who chose to stay\n\n**2. Location-Based Tiers**\n- Group locations into 2-4 tiers (e.g., \"High cost,\" \"Medium cost,\" \"Low cost\")\n- Set different salary ranges for each tier\n- *Pros:* Balances budget control with some geographic fairness, easier than individual adjustments\n- *Cons:* Can feel arbitrary at tier boundaries, requires updating as people move\n\n**3. Individual Cost of Living Adjustments**\n- Adjust each salary based on specific location's cost of living using indices\n- *Pros:* Most precisely tailored to local markets\n- *Cons:* Complex to administer, can create perceived inequities between similar locations, requires policy for people who relocate\n\n## Key Questions to Guide Your Decision\n\n- **What's your budget constraint?** If funds are tight, location-based approaches help control costs\n- **Where is your team now?** If mostly in similar-cost areas, location-agnostic is simpler\n- **How do you want to compete for talent?** Location-agnostic can be a recruiting advantage\n- **What are your values around equity?** Consider what \"fair\" means for your organization\n\n## Practical Implementation\n\nWhichever approach you choose, you'll also want to:\n- Define **salary bands** (min-mid-max ranges) for each role to allow for experience/performance differences\n- Use **market benchmarking** data to set competitive ranges\n- Document your philosophy clearly to set expectations with candidates and current staff\n- Have a policy for what happens when people relocate\n\nFor detailed guidance on implementing each approach with examples, see [Considerations For Location-Based Compensation And Salary Bands](https://resourceportal.antientropy.org/considerations-for-location-based-compensation-and-salary-bands) on the Resource Portal.\n\n**What's your current situation?** How many people do you have, and how geographically distributed are they? That would help me give more specific guidance.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

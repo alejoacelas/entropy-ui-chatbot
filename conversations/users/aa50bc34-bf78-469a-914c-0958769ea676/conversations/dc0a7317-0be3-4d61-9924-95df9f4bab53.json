@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "id": "dc0a7317-0be3-4d61-9924-95df9f4bab53",
+    "userId": "aa50bc34-bf78-469a-914c-0958769ea676",
+    "title": "Nonprofit discounts as SparkWell participant",
+    "createdAt": 1764852555079,
+    "updatedAt": 1764852652817,
+    "messageCount": 6,
+    "previewText": "Nonprofit discounts as SparkWell participant"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Nonprofit discounts as SparkWell participant"
+        }
+      ],
+      "id": "hYdP3nTqg9Wmgyz9",
+      "role": "user"
+    },
+    {
+      "id": "OQNwHnACwoaNNwaX",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about nonprofit discounts as a SparkWell participant. They're a fiscally sponsored project under Anti-Entropy, with 2-5 people, and are a SparkWell participant.\n\nLooking at the Resource Portal articles, there are two directly relevant articles:\n1. \"Applying for Nonprofit Discounts as a SparkWell Project\" (Slug: what-can-sparkwell-projects-expect-with-nonprofit-discounts-and-memberships)\n2. \"Nonprofit Software Discounts\" (Slug: nonprofit-discounts)\n\nThe user's question is fairly clear - they want to know about accessing nonprofit discounts as a SparkWell participant. I should provide a direct answer about how they can access nonprofit discounts, what documentation they'll need, and any limitations they might face as a fiscally sponsored project.\n\nI should be concise and action-oriented, leading with the answer and then providing supporting details. I'll want to link to the relevant Resource Portal articles.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EtAICkYIChgCKkDCDIbgA2qqaAEv7EYTTF96ItCyJEvQiIIP6UcQRTJgG5oGrwsYlW5K6iOmG7bSad8bsf6r/onvWa+MkRdA2JlUEgxMEM4Ww7I3XjdpbXMaDJdBXrFUrhcaPCR3VyIw1DX6lYLDYo+3kzm1z9t3c/eHn+1WhVrVEOAyZTKLviiL+IC9l4rcPKqSSpoBVv4zKrcHVJe2138QDW2HccrLB6vXNZPuKjpiUDB8pved87v7T5ZUktbchPlFtTrpeNyaOh1BdgJEdxlGxlMfC37qyACR7pWVofYuaS1OSOiecGl+NA6aKqKBoJRmxl/Qcws4ilYIXU5f8vL/VKoefartE3aUc7GPhz7vVErStb4XVRm6XO5BHMtjGUWrdQIWC0zqwrNnENL8WnyU2RHN6J5MWbKt5xXD5GnN8P2B3bJuhMsjj2TAvYeQ0JZH+x6b4i+mP1BHfsnVUuLZSnjg2NFrKDnPFOxRa1gvGHwHnzzik+vfimbgEaw7zVnnBhMTLRs0sW1lP69nT7KKKQKhuqxBHJ4QGB284KbePTP8sBOXaaCiyjkAuQFN2/i0X1ifpMWjmV991tcgbnVtWwkionPRpdznOV635Hlog+bjmSM0ERaCgsJCc4HIEyvLqi40Cl5ggq6YXar1CbjaOXt5upejPTBwJvULOsL97UTFQVxhbj+o0o/QZe93QdRbOY/UzRrF15O4ZpSuOOdXy0QV8uoNFsN8nTlUTAcieGrmzimf3VqdX65rO4AYalp0RkqviDOdVWOnUTFWvImeUoxbnsZ8+H/RKOPOhfAzU8C8XgsAWUk9sYEeixQCU2Af39Byfr+dfqcUNZMy14JtBvnsOKnNK5NJSUJOLVNiPMCBREOOu/zBHNBxblMW/fXMWuNuZn/J25Z5KfdL6QO6FO2VWTP7AAyAdzJfmLQXv8C+px1qTDr7aKDV3ksAKPU/6nwPH1zCJJzOY9tFZsYOFKD/bQk5RJAgDeUKqizlr3BqpDDu3sTWn02GBk3Vs1ZymG2VP4Yz4vl3vDU5Tsg+wAEj/uraISE88PX9uF96fDzIfpciXn/2JVTzXHwPVX8ohHP+X+VlyrO1KV4OrHwID9fyO033f4w9Z30OJhV7452N6Ny8mDmPjj5vexljmNWU5zlbSGzGU8aH2ooen4+7wsl/IjpISKlhqXRmSbOxJoRj3VBC8F8zmLGNMJbTPxZ6qrhX1SxwhVYjVUewaa4Zj8If0GDe+655wotpc1Fy41gtj/9WBQ/hqaQduZTzZ8dOradwtYU6M9ly5RRRkvtvkLKpPFQ4OzAIYC7Bd3tBo5VUQtNqj+TZfyzJfrPmyj+8OPUH6LKX6fHhJaxyiv77Hl1w9LWgV5exdsYm323rWKwycpyCeZq2qDB6FLZUlg9eMjTHHIjaUQbmVRt1U0rqC7kyoXZlkSx3B1CNTa5bhEzfx+1o3I7ZMYe80Xa3gGAiGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** As a SparkWell participant, you can access most nonprofit software discounts using Anti-Entropy's 501(c)(3) status, though some vendors require additional documentation like a determination letter or may not accept fiscally sponsored projects.\n\n## How to Apply\n\nMost nonprofit discount programs accept fiscally sponsored projects. Here's what you'll typically need:\n\n**Standard documentation:**\n- Anti-Entropy's EIN: 88-0967420\n- Explanation that you're a fiscally sponsored project under Anti-Entropy's 501(c)(3) umbrella\n- Your project name and basic information\n\n**For vendors requiring more:**\n- Some platforms require IRS determination letters or Form 990s - Anti-Entropy can provide these\n- A few vendors may need written confirmation from Anti-Entropy that you're an active SparkWell project (contact your Anti-Entropy liaison for this)\n\n## Common Platforms\n\nCheck the [Nonprofit Software Discounts](https://resourceportal.antientropy.org/nonprofit-discounts) article for a full list of available discounts, including:\n- Google Workspace for Nonprofits\n- Microsoft 365 Nonprofit\n- Slack for Nonprofits\n- GitHub Sponsors\n- TechSoup marketplace\n\n## Limitations\n\nA small number of vendors don't accept fiscally sponsored projects or require you to have your own EIN and determination letter. If you encounter this, look for alternative tools or reach out to Anti-Entropy to discuss options.\n\nFor detailed guidance on the application process and required documentation, see [Applying for Nonprofit Discounts as a SparkWell Project](https://resourceportal.antientropy.org/what-can-sparkwell-projects-expect-with-nonprofit-discounts-and-memberships).\n\n**Need help with a specific platform?** Let me know which discount you're applying for and I can provide more targeted guidance.",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "Could we get a discount for Google Workspace? Does it allow fiscally sponsored organizations to apply?"
+        }
+      ],
+      "id": "z6qkLHBlHOVYMY49",
+      "role": "user"
+    },
+    {
+      "id": "Ax35oTeaa2QSoaQe",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking specifically about Google Workspace for Nonprofits discount and whether fiscally sponsored organizations like SparkWell participants can apply. Let me search for current information about Google Workspace for Nonprofits eligibility requirements, particularly regarding fiscal sponsorship.\n\nI should search for:\n1. Google Workspace for Nonprofits eligibility requirements\n2. Whether they accept fiscally sponsored organizations\n\nThis is specific technical information about a particular vendor's program that may have changed since my knowledge cutoff, so I should do a web search.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EvwFCkYIChgCKkBZtW/4PdRLGDHa9DAXiBAOLn8kmqDQbNxEjxFKrgldp5BVh4KpO7rXbxxcOJnzav1/NtXhaE4m3eKorYaYt/CcEgzWk/1kz4kKjQItXf8aDNrwRZPvTod+cxRKsSIwqY0ahqf9jjXIcv0b892lI3UWHPQtQcMYbQmiEqCQl1OiscxoniWGMgV5F4/4BzqtKuMEOEEZxiaBrsx36J86F7YY8TISrviGs/uCyWn5Wm7EH56STJ2MGJbM+jdtIywSt78TKT3viAN//ZqvTG6RwNWkOIW2srnF3HUuGvvq2NMrSuNSC/HdYTs9HQ4veNo8reXt09v2Nb+VizPYqA41yw5cnqA8jaN+wsK37gowbSWJm2xlWs/8gXEWoDtUYcrSVw+DSO44bXLWvZ57ZP7HkfjE+p73rty3g1N4wsQBQKVerdCNl4EMLIvIx5r6aFa2fQTClncjK3EobR3zTMAXBy9KpplFYmI5k+blI2ZUra23kfKCHsycOAtli7mMi6GbvfIl2ON6kkXw3uXleAejm/b34BtcT68pSpJ9ZxHTpF/AwnZcFaAYgaoXhHE5Hn3m7z0uuI4FK+AozUplW2RoIohEFMJ4WkXWHZ5DXOtKA+SU9hRnKV6OVQG4Yy3CMAEN9NqrW2VQAoghTTvy6fwXrY17sJDOE/ncefQmnFot8IP1d/pmoRk332tb1YsRwSzqEfq5+sx9Jo07e+xkcm6mzdMeWdap6EXGdce8I6yf7VP2evnedVghzZjA4iXRvUovPz3OJ3P1Dudtd2L01D5A8Bzg/FYxH755Ek2i95H6fdCVkeOpkCMX3OLS/LrlXRrxis73tnxu8hZ5BIgBamvIi5GaSEwyUxXont9vhXgePq7iOKmut7sktuxleFvD5BxkUy/VGxD/fHajr2xlb8SKo/GfLAPIO3zljB5MLwi4VaQNCm+Lav2lCYy79fQ8R7/XtKR0psZX1O3vOw4V/soNUjnd5rAfb3uo7NPDOi9ebzTFebOcse8YAQ=="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "tool-web_search",
+          "toolCallId": "srvtoolu_011eDTe69mrDPAZexX7xGfmX",
+          "state": "output-available",
+          "input": {
+            "query": "Google Workspace Nonprofits fiscally sponsored eligibility"
+          },
+          "output": [
+            {
+              "url": "https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DUS",
+              "title": "Eligibility guidelines - United States - Google for Nonprofits Help",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.google.com/nonprofits/offerings/workspace/",
+              "title": "Google Workspace for Nonprofits: Collaboration Tools - Google for Nonprofits",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://support.google.com/nonprofits/answer/2594933?hl=en",
+              "title": "Group exempt, local chapter, & fiscally sponsored organizations (United States) - Google for Nonprofits Help",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://thedigitalnonprofit.com/google-nonprofits/",
+              "title": "What Is Google For Nonprofits? The Complete Run-Down",
+              "pageAge": "December 12, 2022",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://support.google.com/nonprofits/answer/7341389?hl=en",
+              "title": "If your organization has charity status through group exemption.. - Google for Nonprofits Help",
+              "pageAge": null,
+              "encryptedContent": "ErkDCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDF/AhlWuTmMS+ZPx/hoM2S7g1QjEOELxdvE0IjDyx6F5KvS4jCx+Ry8OP7wbPFCKy9EyhuXSGv1M9TIR6rpkKWa0VB6RFtQ09hLFC+sqvAKRT0vB0E5b7H+IBSGtDMwmXyfTK9zzJWJ053eUqZcLHWeHmARrZguOEuIJmIPA+8h9BpNSXFkDjOuv1J44nxMnUIBfDNsmhvU8fJ7AhL/XTqHNyGupr31c5ibYGTbZkh4qyELym76Ks6y7uabPdogqrQqN0RIuHYhe8ZV7tHQEh8LMm28GWowILDAsoswJWIk7D9Uqs5uuOCv0B7iSfcwdYWKHLna49y7qO041f6y5GnePmDr7DNF1LBRxAo7Zq1FIMid/aNBpAnxA1qsk/r6oVmBK+3FuoncQvsAJScqNTaYzaKGV9GSQH455YPEFdKhmUVzZltqpLziXbNq+zlwyKOKGw36PpgqkFpia/MsbrhV4vDQ4/tA9BMR+dh9uaDh3NvVIA+cKmtcVHpEZt5uJDyOoQABLV3I7D1loGAM=",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.google.com/nonprofits/resources/faq/",
+              "title": "Nonprofit Help - Google for Nonprofits",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://support.google.com/nonprofits/answer/2594933?hl=en-IN&ref_topic=3367750",
+              "title": "Group exempt, local chapter and fiscally sponsored organisations (United States) - Non-Profits Help",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.acmeticketing.com/blog/guide-to-using-google-for-nonprofits-for-your-organization",
+              "title": "Guide to Using Google For Nonprofits For Your Organization | ACME Ticketing",
+              "pageAge": "January 9, 2023",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://support.google.com/nonprofits/answer/3215869?hl=",
+              "title": "Eligibility guidelines - Google for Nonprofits Help",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://nira.com/g-suite-for-nonprofits/",
+              "title": "How to Get G Suite for Free As a Nonprofit",
+              "pageAge": "April 14, 2020",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            }
+          ],
+          "providerExecuted": true
+        },
+        {
+          "type": "source-url",
+          "sourceId": "Op9rrtpl6RQfRfNa",
+          "url": "https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DUS",
+          "title": "Eligibility guidelines - United States - Google for Nonprofits Help",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "mluP9kEwX3EYyIDo",
+          "url": "https://www.google.com/nonprofits/offerings/workspace/",
+          "title": "Google Workspace for Nonprofits: Collaboration Tools - Google for Nonprofits",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "TmuqMNguWiVXHoBY",
+          "url": "https://support.google.com/nonprofits/answer/2594933?hl=en",
+          "title": "Group exempt, local chapter, & fiscally sponsored organizations (United States) - Google for Nonprofits Help",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "Vi7YiImx4zjyj1e2",
+          "url": "https://thedigitalnonprofit.com/google-nonprofits/",
+          "title": "What Is Google For Nonprofits? The Complete Run-Down",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "December 12, 2022"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "msnqpchbbMoUc3NY",
+          "url": "https://support.google.com/nonprofits/answer/7341389?hl=en",
+          "title": "If your organization has charity status through group exemption.. - Google for Nonprofits Help",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "1Cff0NcOwYJbLx8E",
+          "url": "https://www.google.com/nonprofits/resources/faq/",
+          "title": "Nonprofit Help - Google for Nonprofits",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "2ySaJeUiyzEcKraW",
+          "url": "https://support.google.com/nonprofits/answer/2594933?hl=en-IN&ref_topic=3367750",
+          "title": "Group exempt, local chapter and fiscally sponsored organisations (United States) - Non-Profits Help",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "3k2OV686j4syqGnQ",
+          "url": "https://www.acmeticketing.com/blog/guide-to-using-google-for-nonprofits-for-your-organization",
+          "title": "Guide to Using Google For Nonprofits For Your Organization | ACME Ticketing",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "January 9, 2023"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "CmM5qzfhGVm7Nw1V",
+          "url": "https://support.google.com/nonprofits/answer/3215869?hl=",
+          "title": "Eligibility guidelines - Google for Nonprofits Help",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "5XaB2VRFt5ZXlG0S",
+          "url": "https://nira.com/g-suite-for-nonprofits/",
+          "title": "How to Get G Suite for Free As a Nonprofit",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "April 14, 2020"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "**Unfortunately, no.** ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Fiscally sponsored organizations (FSOs) that do not have their own 501(c)(3) status and are not covered by group exemption are not eligible for Google for Nonprofits.",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "26ctPZzeJWP8H1Kr",
+          "citedText": "Fiscally sponsored organizations (FSOs) that do not have their own 501(c)(3) status and are not covered by group exemption are not eligible for Google...",
+          "title": "Group exempt, local chapter, & fiscally sponsored organizations (United States) - Google for Nonprofits Help",
+          "url": "https://support.google.com/nonprofits/answer/2594933?hl=en",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "Eo8BCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDBG/KUiYhpjbpI4RohoMf8FwiPuvTNg40wSUIjCU/KSzFx8PYgTX/YogUTHuJtPEL1w848Duv17Jrntek81wYQnafLKvRxj6QczNMpoqE4d+mRGiP8VFknk3bX1xPRKhhIAYBA=="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": " This means SparkWell participants cannot access Google Workspace for Nonprofits.\n\n## Alternative Options\n\nSince you can't get the nonprofit discount, here are your options:\n\n**1. Standard Google Workspace (paid)**\n- Google Workspace Business Starter: $6/user/month\n- Includes custom email, Drive, Meet, Docs, etc.\n- Most affordable paid option\n\n**2. Free Google accounts with custom domain (workaround)**\n- Use free Gmail accounts for collaboration tools\n- Set up email forwarding from your custom domain\n- Not ideal for professional use, but zero cost\n\n**3. Alternative nonprofit-friendly platforms**\n- **Microsoft 365 Nonprofit** - Accepts fiscally sponsored projects and offers significant discounts or free plans\n- **Zoho Workplace** - Affordable at $1/user/month for the basic plan\n- Check the [Nonprofit Software Discounts](https://resourceportal.antientropy.org/nonprofit-discounts) list for other email/collaboration options\n\n## Recommendation\n\nI'd suggest exploring **Microsoft 365 Nonprofit** first, as they're more flexible with fiscal sponsorship arrangements and may offer free or heavily discounted plans. If you need help with that application, let me know.",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "We are thinking about what are the best options for us to register after we finish the SparkWell fiscal sponsorship program. What are some things to think about when choosing a country to register? "
+        }
+      ],
+      "id": "gOLprYwNEH7jwE5C",
+      "role": "user"
+    },
+    {
+      "id": "ltPdPCBWbem93LPp",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about considerations for choosing a country/jurisdiction to register their organization after they exit the SparkWell fiscal sponsorship program. This is a strategic question about entity setup and jurisdiction selection.\n\nLet me think about the key factors they should consider:\n\n1. Where their team/operations are located\n2. Where their funding sources are\n3. Tax implications and benefits\n4. Regulatory burden and compliance requirements\n5. Costs of incorporation and maintenance\n6. Mission alignment and credibility\n7. Banking and financial infrastructure\n8. Employment and hiring considerations\n\nThis is a substantive strategic question that I should answer from my knowledge base. I don't need to search for this - the considerations are fairly standard and stable over time.\n\nI should also point them to relevant Resource Portal articles about:\n- How to start a nonprofit in various countries (US, UK, France)\n- SparkWell graduation information\n- State-specific guidance if they're staying in US\n\nLet me provide a concise, action-oriented answer that helps them think through the key decision factors.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EoQKCkYIChgCKkDC9iV5M8rfo5xekJBGMbV0+O9QVXC4yceSmU8T62iF5A3eP5JJTQBGLy5EQbGMaBJCQWaco5LlmOxIYP2iYrIBEgxEaMpo4nnlYj00nQAaDAsQw0GXBdZyBvlOiSIwL7OOJObNKLpOj6n/PRIjGQUS94XZwur6bCq17/7eHltH7XMY8o81KeuTJTTWB9xOKusIeHtGtsDxHA5cRhi4xfFqn1Q8TFuXEbh89NC12vbbTfnDnT7ztoVorKfrKx6J2oX1B6rcNediikvXeI5t6NUWRgHUy9PH/4aGwRynoOwDLjgszR1r5K3ITTaP+lO+7pwvEfmXWBdakxExVQdrXMWk9yYPqrahVbmmZsVqST4W8KxRmo/3ZXpwK1LpFnH5eHKz15SUqrcJom6pgFTPBWfTO0glJzPsmB3smOoNT6+7Cs9YKTokeSey0k51qmlUT7FaPKqVrrgmcWQA4WV18ACSYIk6uz33HPE17179RlAwxMBsrV+V2ggw/xrzkWLJnM8nYcS6D4vPiEX71VEnxfiDOfm+dujhHcBN9B3GQR7Tm+lRGRxFUfBf+sgSy3HZMmYawjHU6Tb8ibNduXDlnUcZ4sdWqiumYi0G4i9hTGkrOT0s4wjW+oY0wSwONH/g38f8MAYWh8lpLww+if9QMP62Ttjekj/0tNlnfqmIw5Rya+81OEphgo/H0acnGyT7fE0cUEtNp/UpkDnqm9lRlK2BwpeoDv7Ll49ceMKssu1bGlRwQ5gcZvWrqEOURalKMaFP25Zz0VmE+T2OLF7TviH+jom9qt0rMbhF9nPmsMZvxGK38/GwHIBlcHaJcq2F3X8RzU6oCV/Nh0qqe/ioXA45VGLfajNWTLxBrCe4WfgYkyHYDa3SmAobSkyjp8trQ2Hrj3o2ga6WmlkgtjkF3+mmmO4yH5vlZPReQ/WLa7fPW8UKlyjbzaSA8sao+z2ov9su7bQtU28mGwRRib7u0cpJyJ72HhCkkUqq47ssjjNnOb/EAUf+LYdWiVq2NEGguhivMCc2th6NOtq/TYHFVqUhy8zCb2pdsVP1NT28HhV5VtB5Tlg0MvTVvurW3phYSQqSbjVLkczCJgfJoWBhMQlwWfoqkPulXghOSzICTVYxsrE40MlWP4EL1f9Kw/OTJjrv3N3N68w+G7Ft4Qq/u1RmFl65C7bhQ6SxQ5DTwbKv9Tycifir2aLO6TOu7Uac++xJ2on/mMKGe4LE9RqKp60PgAjgwytR7xQNV2LITYs56ny9znWTg2AGzruhQA11VR2Enzhfp/CoBKaZOgcVxGOkS81s2CLEAMl0ox9vGCtV3m0hCi1+XyHevLvxSXy9to+QRfDb3nM2Mag+Suej8X4tpsb1CEgLydW2a1eeKT8l5/GBGgNCZfMn3I5GDRsDkt0ZCyK9YLd4ozJnutm0p4meOHhGqw1IHXQvufyY/QudjXSa/r1OCsMOnexUYeCy/G3sgITBxyGIHL4sdq4o22ehtLQ2FMLuTKZnAnh/pA8vhru1g5AA5cLeVhcR95ySY2y32V1eA5QQlSzKofSNhu1mn1wPEXVndkxupMl3NMPOJB4k7kyDh7CO+286aRyCAOqvOQrAb83DDy/RF/OPFDPuFBTLtlhFG+vajymrm5bcYJCz3DQh7WTvgk3F2jYw9JB9H6saZoogRLc5+mgbI4/in0LdmqyW2p4J7imWGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** Choose where your primary operations, team members, and funding sources are located, as this typically minimizes compliance complexity and maximizes credibility with stakeholders.\n\n## Key Factors to Consider\n\n**1. Operations & Team Location**\n- Where are your staff/contractors based?\n- Where do you conduct most program activities?\n- Where do you hold in-person meetings or events?\n- **Why it matters:** Local registration simplifies employment law compliance, tax obligations, and operational logistics\n\n**2. Funding Sources**\n- Where are your major donors/funders located?\n- Do funders require grantees to have specific legal status (e.g., US 501(c)(3))?\n- Are there tax deduction benefits for donors based on your location?\n- **Why it matters:** Some funders only grant to organizations in their own country, or require complex equivalency determinations for foreign entities\n\n**3. Regulatory Burden & Costs**\n- **US:** State-by-state variation; annual compliance ranges from simple to complex depending on state\n- **UK:** Charity Commission oversight; generally straightforward for small charities\n- **EU countries:** Varies significantly by country\n- **Consider:** Annual filing requirements, audit thresholds, registration fees, ongoing compliance costs\n\n**4. Tax Benefits & Incentives**\n- **US 501(c)(3):** Tax-exempt status + donor tax deductions\n- **UK registered charity:** Gift Aid (25% boost on donations), business rate relief, VAT exemptions\n- **Other jurisdictions:** Research specific tax benefits available\n\n**5. Mission & Beneficiary Location**\n- Where do you serve your target population?\n- Does local registration enhance credibility with beneficiaries or partners?\n\n**6. Banking & Financial Infrastructure**\n- Can you easily open bank accounts in that jurisdiction?\n- Are there restrictions on international wire transfers or currency exchange?\n- What are the banking costs and requirements?\n\n## Common Scenarios\n\n**Scenario A: US-based team, US funders**\n→ Register as US 501(c)(3) nonprofit in a founder-friendly state (Delaware, California, New York)\n\n**Scenario B: International team, mixed funding**\n→ Consider where majority of funding comes from OR where you can most easily manage compliance\n\n**Scenario C: UK/EU operations**\n→ Register in country of primary operations; UK Charitable Incorporated Organisation (CIO) is popular for simplicity\n\n## Important Considerations\n\n**Multiple registrations:** Some organizations register in multiple jurisdictions, but this significantly increases compliance burden and costs. Only do this if absolutely necessary for funding or operations.\n\n**Timing:** Start planning 6-9 months before your SparkWell exit to allow time for registration and IRS processing.\n\n## Resources\n\n- [SparkWell Monthly Check-in 12: Graduation](https://resourceportal.antientropy.org/monthly-check-in-12-graduation) - Exit timeline and requirements\n- [Starting a Nonprofit or Charity in the US](https://resourceportal.antientropy.org/how-to-start-a-nonprofit-us)\n- [How to Start a Nonprofit in the UK](https://resourceportal.antientropy.org/how-to-start-a-non-profit-in-the-uk)\n- [How to Start a Nonprofit in France](https://resourceportal.antientropy.org/how-to-start-a-nonprofit-in-france)\n\n**Want to discuss your specific situation?** Share details about where your team is based, your major funders, and where you operate—I can provide more tailored guidance.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "metadata": {
+    "id": "6eb5f1e0-28b1-4c97-a64a-43ab3da23dfc",
+    "userId": "f402e433-9891-45ad-a0ae-32739e3723af",
+    "title": "I'm going to register with the ODPC in Kenya - doe...",
+    "createdAt": 1765502431060,
+    "updatedAt": 1765502470716,
+    "messageCount": 4,
+    "previewText": "I'm going to register with the ODPC in Kenya - does SparkWell have any resources on data policies I can use as a template? For things like data storage, data retention, systems"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "I'm going to register with the ODPC in Kenya - does SparkWell have any resources on data policies I can use as a template? For things like data storage, data retention, systems"
+        }
+      ],
+      "id": "WgyNiDEWVXeVc64t",
+      "role": "user"
+    },
+    {
+      "id": "n6gVZs0WvuHzTNnt",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking about registering with the ODPC (Office of Data Protection Commissioner) in Kenya and wants to know if SparkWell has resources on data policies covering data storage, retention, and systems.\n\nLet me check the Resource Portal articles for relevant data protection policies:\n\n1. **SparkWell Data Protection Policy** (Slug: sparkwell-data-protection-policy) - \"A policy template governing how Anti Entropy collects, uses, stores, and protects personal data in compliance with applicable data protection laws. Keywords: UK GDPR compliance, Data Protection Officer, lawful basis for processing, data retention periods, individual rights requests\"\n\n2. **GDPR Compliance Guide** (Slug: gdpr-compliance-guide) - \"A guide for organizations in the EU and UK explaining GDPR compliance requirements, lawful basis for data processing, and privacy notice obligations.\"\n\n3. **UK GDPR** (Slug: gdpr-uk) and **EU GDPR** (Slug: gdpr-eu) - GDPR-related resources\n\n4. **Switzerland FADP** (Slug: switzerland-fadp) - Swiss data protection\n\n5. **GDPR Data Protection Policy (UK)** (Slug: template-privacy-notice-1) - \"A template GDPR data protection policy for UK-based organizations and those conducting business in the UK or EU\"\n\n6. **Privacy Notice Template** (Slug: template-privacy-notice) - \"A template privacy notice for EU/UK organizations to disclose personal data practices and comply with GDPR requirements\"\n\nThe most relevant one appears to be the **SparkWell Data Protection Policy** which covers data storage, retention, and protection measures. However, this is designed for UK GDPR compliance, not specifically for Kenya's Data Protection Act.\n\nKenya has its own Data Protection Act (2019) and the ODPC has specific requirements that may differ from GDPR, though Kenya's law was influenced by GDPR.\n\nI should:\n1. Confirm that SparkWell has the Data Protection Policy template\n\n\n2. Recognize the UK GDPR template as a foundational framework\n3. Advise careful review and adaptation to meet Kenyan legal specifics\n4. Recommend consulting local legal experts to ensure full compliance with ODPC requirements\n\nThe policy can serve as a robust starting point, but will need tailored modifications to align with Kenya's unique data protection landscape. Consulting with a local legal professional who understands the nuances of the Kenyan Data Protection Act would be crucial for comprehensive compliance.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "**Bottom line:** SparkWell has a [Data Protection Policy template](https://resourceportal.antientropy.org/sparkwell-data-protection-policy) that covers data storage, retention periods, and systems, though it's designed for UK GDPR compliance rather than Kenya's specific requirements.\n\n**Clarification:** Are you a SparkWell participant, or are you looking for general data protection policy guidance for your Kenyan registration?\n\n## Available Resource\n\nThe **[SparkWell Data Protection Policy](https://resourceportal.antientropy.org/sparkwell-data-protection-policy)** template includes sections on:\n- Data collection and lawful basis for processing\n- Data retention periods\n- Storage and security measures\n- Individual rights requests\n- Data breach procedures\n\n## Important Caveats\n\n1. **Jurisdiction mismatch**: This template is written for UK GDPR compliance, not Kenya's Data Protection Act (2019). While Kenya's law was influenced by GDPR, there are specific ODPC requirements you'll need to verify.\n\n2. **ODPC registration requirements**: Kenya's ODPC has specific documentation and policy requirements for registration that may differ from GDPR standards, particularly around cross-border data transfers and local data storage requirements.\n\n## Recommendation\n\nUse the SparkWell template as a structural starting point, then:\n- Review ODPC's specific policy requirements for registration\n- Consult with a Kenyan data protection professional to ensure compliance with local law\n- Modify sections on international data transfers, as Kenya has specific rules about data leaving the country\n\nWould you like me to search for specific ODPC registration requirements to help you understand what modifications you'll need to make?",
+          "state": "done"
+        }
+      ]
+    },
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "do you know if Kenya's requirements are modelled of GDPR? Think I read that somewhere"
+        }
+      ],
+      "id": "JE9dw6WJGm7RaTdQ",
+      "role": "user"
+    },
+    {
+      "id": "rBxALjvrh7wlneSH",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user is asking if Kenya's data protection requirements are modeled on GDPR. They think they read that somewhere. Let me search for information about Kenya's Data Protection Act and its relationship to GDPR.\n\nThis is a factual question about Kenya's data protection law that I should verify with web search to give them accurate information, especially since they're trying to register with the ODPC and need reliable information.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EtgECkYIChgCKkD+3fK7MtF8bG6XG3iMiTGw/925FoEG1RP5mOoEC6pLXNakiiZQCj4kkUUM2bPgx+ZlwYeFte1Meniqg38dkQxaEgxyLmPU68R0c6TwO4UaDCxYUr/A3gm/AmtTdCIwYC6uvfYu1FaXQHDMlIK7gHu0cJvabi3T00NVoW7l6GPSC1fzuGe7NLBrfUj0uLliKr8Dw5ui6V5jVr1W0yhlOrFT1Y97pnPGU7xvEwdsu3zy+/9BGv4J/GG4etmTNt3WI0LlLe6hl4fMg6BD2x3oglQC2QRamDoa5Yxp6jLrkIjsksZ5S8a6kRnLtDvqphIwBM6Wjm1Wcig7pVF6wy01mIudtAguBHiUrs+YmhCzBPUzhLtieX3lslXFCwNf0fLy5inHy580dLj/UNl7+Ol6x/zS+X4xulsPz/UZlN6Ztsfg+Hq7NIRa+uoCsUXI9x+j94H01yjYya71dPKruVj6mdCHJoxRWzOWnSm35F9VWN8zmRC5SKSPuJxApbhFKAJANsujfDo84xxEJyFbXXIauCZWm6aGkeZ6X3Y0qFv+ICxIQ5DKcphqiKMdZW6I1MYXS8Ykwv+kEDiucvo1giiLTFYRsEJySteuyWBe1pnuhryoH6EKPD9583p8XIfyyAxEE4emD2uqPkHJxJAXLh2t38dBxWq0WRI45z75dX6VeZip6uGe+V9jlNAqjwdhaM2HY0OltxeXXGP2mYKr8vsvXYOnJdSMo0vXQ41Tos8UhJpSuW+CcSc2lxhKeKfySB4ZSYUn4Lo32CdCj562Q6gR7MM3GAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "tool-web_search",
+          "toolCallId": "srvtoolu_01UuFzA5WbGzR8ig13mpvdFm",
+          "state": "output-available",
+          "input": {
+            "query": "Kenya Data Protection Act GDPR modeled"
+          },
+          "output": [
+            {
+              "url": "https://www.dlapiperdataprotection.com/index.html?t=law&c=KE",
+              "title": "Data protection laws in Kenya - Data Protection Laws of the World",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://securiti.ai/kenya-data-protection-act-dpa/",
+              "title": "Kenya Data Protection Act 2019 (DPA) Compliance Guide - Securiti",
+              "pageAge": "September 2, 2025",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.dataguidance.com/sites/default/files/gdpr_v._kenya.pdf",
+              "title": "Comparing privacy laws: GDPR v. Kenya Data Protection Act",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.ardentprivacy.ai/data-protection-act-kenya/",
+              "title": "Data Protection Act (DPA) - Kenya",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.cookiebot.com/en/kenya-dpa/",
+              "title": "Kenya Data Protection Compliance - Kenya DPA - Cookiebot™",
+              "pageAge": "January 16, 2024",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://securiti.ai/solutions/kenya-dpa/",
+              "title": "Kenya Data Protection Act Compliance Solution - Securiti",
+              "pageAge": "March 14, 2025",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://securiti.ai/infographics/kenya-dpa-mapping-compliance-roadmap/",
+              "title": "Kenya DPA Mapping: A Step-by-Step Compliance Roadmap - Securiti",
+              "pageAge": "March 12, 2025",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.datahubconsulting.co.uk/articles/kenya-data-protection-act-2019-compared-to-eu-gdpr/",
+              "title": "Comparing Kenya Data Protection Act 2019 to EU GDPR | DataHub Consulting",
+              "pageAge": "June 12, 2024",
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://auth0.com/blog/kenya-passes-data-protection-law-inspired-by-gdpr/",
+              "title": "Kenya Passes Data Protection Law Inspired by GDPR",
+              "pageAge": null,
+              "encryptedContent": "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",
+              "type": "web_search_result"
+            },
+            {
+              "url": "https://www.kentrade.go.ke/wp-content/uploads/2022/09/Data-Protection-Act-1.pdf",
+              "title": "LAWS OF KENYA THE DATA PROTECTION ACT NO. 24 OF 2019 2019",
+              "pageAge": null,
+              "encryptedContent": "EqwGCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDOynFyhBElzaS+K2hxoMp+/MXRbvnZbeaJFRIjC7tJbFtJaE54Neo3eJ4VuTkHqaPpYA0ldyvc2k0LIRterMQVIebyCgTpHWh72ixvsqrwWK1qXYJZgKAHGXIOS/ZjnVDzCHd96DxemZi7sNuqqh0BCSXteqKYGP1ZaWMRnR9fNUaTm4pNqbr3C0XvSBUpc3snzN3V6i4gY+JHlnCR5Q/x6qWI4qsL/5Oi78YoERhFNCPv6+2RfzuMjIUr3xQrqK8XWmFQBLMBcydjuaQjNmkhK+UGBQD6MNpT88VB78JhTEPio8r6rasKCP/YbZwzoTS573ZMlzjFIXN/vMWw1o3oYYvLXJhycdj+TrFyGGf8K0GlfseV7tltlSWPJp6Lb4DR4zkl+0iffSaWBnwuvjDsoz1mbVbdhv7WRGXeCHLOcQtNHtOZeABiZkpq9EIeOinyycmLs1+A/S/+X/P0rt6uV1vb078TwcuVHHj6AxtT+0x/o3PpfCpGkxywZfdpp2iwMVa0EY+LSeGee5k0lKUz5BeD/Rwr1KuizBICh8YcA+gIqLE8yDMfod1fpgRX10Nhs4q6vAW1Ms5xKr0yA/D1mqFioPk0+XO7S6PEmYPNp2MNoO5jBhcM5qp6UcYC4OZhB9CepFxgCqJ4SH2bn5aJ1PzX9AcwomKicAp+yLU3GKOPc6XbUvIIgi8ea+zhjCMAmQ9mfo+4sZ2bTe7Y5emPVqFOJ1t4dAml4X2jKWY4yv2giyJ3CtCYDKhP74eGG3OdXz0O5XmA7Pudh0KKt2Sst1Jl56rtsqb1hkWDM+R4TjJKfcgMA2JkYiQQKxs+luvunlSpZqbqDuDyDf9Y1U7fU1a5jgzG1bbGw1mtGjmaRqUzFi1ZsnQ9DogCMSKmZ1Od6o0yQd9m4gd+CLvAFL0uEgcSmyy7LReMNtqElogIeiwSPFdhm/dEpGEPp7iJwgRBRc0w/YxEbg5XsjsjGgtOQM91buiprDrmpzTAcvcD4nz4Y92OwcA1+ODtjhD14YAw==",
+              "type": "web_search_result"
+            }
+          ],
+          "providerExecuted": true
+        },
+        {
+          "type": "source-url",
+          "sourceId": "8rJTSSGNAhTMeWPX",
+          "url": "https://www.dlapiperdataprotection.com/index.html?t=law&c=KE",
+          "title": "Data protection laws in Kenya - Data Protection Laws of the World",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "T5bytrw8Z7Zb1sgo",
+          "url": "https://securiti.ai/kenya-data-protection-act-dpa/",
+          "title": "Kenya Data Protection Act 2019 (DPA) Compliance Guide - Securiti",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "September 2, 2025"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "US3DDrccnTKmD4Jl",
+          "url": "https://www.dataguidance.com/sites/default/files/gdpr_v._kenya.pdf",
+          "title": "Comparing privacy laws: GDPR v. Kenya Data Protection Act",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "NTk3Ymb44RL4t6u2",
+          "url": "https://www.ardentprivacy.ai/data-protection-act-kenya/",
+          "title": "Data Protection Act (DPA) - Kenya",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "mJR2JSvAXeXHmMcx",
+          "url": "https://www.cookiebot.com/en/kenya-dpa/",
+          "title": "Kenya Data Protection Compliance - Kenya DPA - Cookiebot™",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "January 16, 2024"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "fqFFW6CUPX23bZpE",
+          "url": "https://securiti.ai/solutions/kenya-dpa/",
+          "title": "Kenya Data Protection Act Compliance Solution - Securiti",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "March 14, 2025"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "Ri35niGgu8hfqHJ2",
+          "url": "https://securiti.ai/infographics/kenya-dpa-mapping-compliance-roadmap/",
+          "title": "Kenya DPA Mapping: A Step-by-Step Compliance Roadmap - Securiti",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "March 12, 2025"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "gEQ19DDRy89YrR9F",
+          "url": "https://www.datahubconsulting.co.uk/articles/kenya-data-protection-act-2019-compared-to-eu-gdpr/",
+          "title": "Comparing Kenya Data Protection Act 2019 to EU GDPR | DataHub Consulting",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": "June 12, 2024"
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "6G8h3P7wkap9ycUh",
+          "url": "https://auth0.com/blog/kenya-passes-data-protection-law-inspired-by-gdpr/",
+          "title": "Kenya Passes Data Protection Law Inspired by GDPR",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "source-url",
+          "sourceId": "XYxwgBu3QEMVqWZg",
+          "url": "https://www.kentrade.go.ke/wp-content/uploads/2022/09/Data-Protection-Act-1.pdf",
+          "title": "LAWS OF KENYA THE DATA PROTECTION ACT NO. 24 OF 2019 2019",
+          "providerMetadata": {
+            "anthropic": {
+              "pageAge": null
+            }
+          }
+        },
+        {
+          "type": "reasoning",
+          "text": "Perfect! The search confirms what the user thought. Multiple sources clearly state that Kenya's Data Protection Act 2019 is closely modeled after the EU GDPR. Let me synthesize this information for them.\n\nKey points:\n1. Kenya's DPA is closely modeled after GDPR\n2. Uses many of the same provisions, definitions, and requirements\n3. But there are some key differences, particularly around data localization, registration requirements, and some penalty structures\n\nI should mention the similarities but also highlight the important differences that would affect using the SparkWell template.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EvEFCkYIChgCKkC+KS3nvI7y+j15sKBf8uQAYNupW26uRZKCKU2exRcXl/2qy/ZOeo9b+vpu+r3ndgfKL8PppfbQ5wdF+ULUSSeTEgyBqhSOU25FSSLvSPcaDP6B+u14gqeiom2VoSIwbrCu/zT52+sfISuLXYVTKXxShHCaIwvSdiamuSmeAY59rw/EAWGHu8U6Ka+VSPecKtgEUPYmS7ni2B5qgruW3ZtEYXQuRMdVDK7f1dAdZJ4kenDP3KZlWl9bo/KAQUISWPF14Gn9YpHljZxUCqUET1uDBxFhQhSIp91TOCZpEZVYxucnVRRdnF7OQnROZdIaD8Sh+uWz/IGNt9tZa1JAbaeEzg/ixqRB8s1wRrjN8FeHG5TOL3FkA1L1SNXKaIhHmPlw6/IxTDCjpHSrkYffMpZdMl/nBywF3yk/pNosAJlocUL9KkJUGPD+rZ9/vYdifM0rOX2wnpI6XCfSnVt5d9w4vIxhenIH5tV63qeAPsani1fDi7IGc8kXBq71apo9l3iUxT0nb28O+tS6bcwAm2v27xpXoQTI9EHAzHKB4CgEhYaiuXgeDV41z3BtrACSSCs2obUAGYTTzJ4vTKdsdisUg+4cusilxft3NVq/FBGXMtUPsPlfX0HMHTlnE21jXrwXVk0zMvSumf+TAkm36Sazi8Lc3GSsvlAIKcFG9DwgN0t9efsNa9hyZJgp5Y2CTANmEecpgt+55WuSH/AgrbY2tRCbY0cj+KjRTQ9NsSQbTVvo4CGv4ovgkHamx5uGuSg4SoiBIkquuokQhmzURdq++5eyy4CZBKbigldnFvV+PAVyPbDrYhL3+vaed2NaDsoGHRuI6DzKj4XO9LKnhwHuXtFdprDBrnuxBO0a6U+O2oMxbmfeS6kqk58D8KRUmAjQox445XpBeEHI4URbE+9yDWBR5hS2K4/p8gZMZlVeNk4kzfOv4oD8jPjlbHuZBLK28dJrXg/hyJMp2vQno7Mb8aq5FaOygnRXGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Yes, you're absolutely right! ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Kenya's Data Protection Act 2019 is closely modeled after the EU's GDPR, using many of the same provisions, requirements, and definitions",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "VrWhmPWwnMZ4Odcm",
+          "citedText": "The Data Protection Act in Kenya is closely modeled after the EU’s GDPR, using many of the same provisions, requirements, and definitions as its Europ...",
+          "title": "Kenya Data Protection Compliance - Kenya DPA - Cookiebot™",
+          "url": "https://www.cookiebot.com/en/kenya-dpa/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "Eo8BCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDAu1iwMfI/aXWo4RZhoMYP4bz4cKCG0QTezOIjCpy2K3nCR+gb4Bi9vLnaidqrFP3dFcmMcBO+3oJwOZzFCFbliAgNlMfus8KydgUm8qE/B+sYyXcXofHF5P1rrWzRpQBEYYBA=="
+            }
+          }
+        },
+        {
+          "type": "citation",
+          "citationId": "M3PwQpZ05aY5xDwh",
+          "citedText": "Kenya’s Data Protection Act (DPA), 2019, modeled after the EU GDPR, sets a strong foundation for data privacy and security. ",
+          "title": "Kenya DPA Mapping: A Step-by-Step Compliance Roadmap - Securiti",
+          "url": "https://securiti.ai/infographics/kenya-dpa-mapping-compliance-roadmap/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "Eo8BCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDHl8jrKPp9YkDqj57RoMZn9W04HpNd1DSvBTIjCuCQeRbSYRMvUH+XJH5NY0C32HQ1iYQuAmX2nuaiFQVoTzfY/xYU8NZHG4XkKRGpYqE0jXKbw61wD4mpPctFBJHqcLrB0YBA=="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": ". ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "It was enacted on November 25, 2019, making Kenya one of the first countries in Africa to have comprehensive data privacy law",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "CHcjzXhZyRBTm4cs",
+          "citedText": "Kenya’s Data Protection Act was enacted and came into effect right away on November 25, 2019, making the country one of the first ones in Africa to ha...",
+          "title": "Kenya Data Protection Compliance - Kenya DPA - Cookiebot™",
+          "url": "https://www.cookiebot.com/en/kenya-dpa/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "Eo8BCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDMcdj/G7NR2Rw0jQohoMs7qLX8Q5ip6E/lzgIjCCyhOUO/J7BGcekkelaD9trSl8FPC8dKTr9VHv6nn97fOqp2ezOa/YvAKuij9/0fsqE8PJroKWWO66UWuvRKplHQ+HBzMYBA=="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": ".\n\n## Key Similarities with GDPR\n\n",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Both laws explicitly consider anonymized and pseudonymized data, apply to automated processing, and have comparable concepts of personal data and sensitive data",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "JArChFJQTnmCFoiA",
+          "citedText": "There are several general similarities between the GDPR and the Act, including that they both explicitly consider anonymised · and pseudonymised data,...",
+          "title": "Comparing privacy laws: GDPR v. Kenya Data Protection Act",
+          "url": "https://www.dataguidance.com/sites/default/files/gdpr_v._kenya.pdf",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "EpABCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDJzx/agycWgR3BQCSxoMDkCiHJ5CMN1X2ZU4IjCqwbOZkQDWq/yHYYq8PHq4pCgzpUo2KQZKYRsmXBUKRtFwKzSkoUUbRnRPvlYwVLcqFMqKCyHrziaglO8IrD1GQ8SOMBmYGAQ="
+            }
+          }
+        },
+        {
+          "type": "citation",
+          "citationId": "wRp9W8mtdllbkKvN",
+          "citedText": "There are several general similarities between the GDPR and the Act, including that they both explicitly consider anonymised · and pseudonymised data,...",
+          "title": "Comparing privacy laws: GDPR v. Kenya Data Protection Act",
+          "url": "https://www.dataguidance.com/sites/default/files/gdpr_v._kenya.pdf",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "EpABCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDEI+m1sp4h1ysUKx/hoMKLTpWyMNu3VcvAsaIjCcuB7U3d2YbW7n3R5hJG4iAUJZ1ZJMbJkMWQ121BrXDfHOMqLRk29pHtXLCGJvYC4qFMHQdBFGEVyJMVidhuHPn051qTazGAQ="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": ". ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Requirements include \"express, explicit, unequivocal, free, specific, and informed consent\" before processing personal data",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "fDRru0824VlbIpro",
+          "citedText": "These include data subjects, processors, controllers and the requirement for \"express, explicit, unequivocal, free, specific, and informed consent\" be...",
+          "title": "Kenya Data Protection Compliance - Kenya DPA - Cookiebot™",
+          "url": "https://www.cookiebot.com/en/kenya-dpa/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "EpABCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDFyokUMPtzY7ELn3UhoMUIUgTRIz28K5gYVVIjDL/WKpfyJroNvJEcqCA8UlVsNKYV4hqLQhuoEvUa0imbZchuG6CeUa1ofuX1Zod0AqFPW7HPMFaF2pBGKnAtyR936mw6XoGAQ="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": ".\n\n## Important Differences for Your Registration\n\nHowever, there are some Kenya-specific requirements you'll need to address:\n\n1. **Data localization**: ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Every data controller or processor must ensure storage of at least one serving copy of personal data on a server or data centre located in Kenya",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "ieTWNstGFSuhKlaJ",
+          "citedText": "Every data controller or data processor is required to ensure the storage, on a server or data centre located in Kenya, of at least one serving copy o...",
+          "title": "Data Protection Act (DPA) - Kenya",
+          "url": "https://www.ardentprivacy.ai/data-protection-act-kenya/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "EpABCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDG5cegETl4HWz2sHCRoMoHd2NLZgvq5fI3R0IjBfNCA01ivwpcRg334ZGz7reLCa+j6Ej2FgVGGGbMpkEq+ClleILEuICzHp5RR2AXkqFDAyCqkeZ81iZiG2jl5ghMXgEiG+GAQ="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "\n\n2. **Registration requirement**: ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Anyone acting as a data controller or processor must register with the Data Commissioner and renew registration every 3 years",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "qswZafYymFNjFOa7",
+          "citedText": "The Act requires that any person who acts as a data controller or data processor must be registered with the Data Commissioner. Therefore, once the of...",
+          "title": "Data Protection Act (DPA) - Kenya",
+          "url": "https://www.ardentprivacy.ai/data-protection-act-kenya/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "EpMBCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDNspjwWuLsSmAgZgOxoMBYBtcwUildw5ovmSIjC3g0NWUrSCLbQxn13nI6fVWvjRBpPkuhEmtA5suEpCn9zrUOUSE9Ncio3m7Q4aWD0qF3bFmNt+KRcJG2gH1Yu5f+Gzt1LKtyGFGAQ="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "\n\n3. **Breach notification timing**: ",
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Data controllers must notify the Data Commissioner within 72 hours of becoming aware of a personal data breach where there's real risk of harm",
+          "state": "done"
+        },
+        {
+          "type": "citation",
+          "citationId": "sxOlULo31YdHlqoq",
+          "citedText": "... Where personal data has been accessed or acquired by an unauthorized person and where there is a real risk of harm to the data subject, data contr...",
+          "title": "Kenya Data Protection Act Compliance Solution - Securiti",
+          "url": "https://securiti.ai/solutions/kenya-dpa/",
+          "providerMetadata": {
+            "anthropic": {
+              "encryptedIndex": "EpABCioIChgCIiQzMzJlMjg1ZS0zNTUwLTRmMWUtYmE1ZS02NjM2M2I3ZmY0MGESDI43r+rNmRxnmFkc1RoMr8N6cQcaiX0Nzoq5IjBsQpWt6bxrQoPOLV3fVb/9hSFiGSj+YuztI+rq+m3Kk+CF28ejzojPI3XDxtTt+oQqFIAz58s20Uvx7GNsTXd5WYABeiR3GAQ="
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "\n\n## Using the SparkWell Template\n\nGiven these similarities, the **[SparkWell Data Protection Policy](https://resourceportal.antientropy.org/sparkwell-data-protection-policy)** is a solid starting point. You'll just need to modify sections to address Kenya-specific requirements around data localization and ODPC registration obligations.",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

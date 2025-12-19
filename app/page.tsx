@@ -27,7 +27,7 @@ import { Suggestion, Suggestions } from '@/components/ai-elements/suggestion';
 import { Fragment, useState, useEffect, useRef, useMemo } from 'react';
 import { useChat } from '@ai-sdk/react';
 import { Response } from '@/components/ai-elements/response';
-import { CopyIcon, GlobeIcon, RefreshCcwIcon, ClipboardListIcon, ThumbsUpIcon, ThumbsDownIcon, SettingsIcon } from 'lucide-react';
+import { CopyIcon, GlobeIcon, RefreshCcwIcon, ThumbsUpIcon, ThumbsDownIcon, SettingsIcon } from 'lucide-react';
 import {
   Dialog,
   DialogContent,
@@ -65,6 +65,7 @@ import {
 import { Loader } from '@/components/ai-elements/loader';
 import { Questionnaire, type QuestionnaireAnswers, type QuestionnaireAnswer } from '@/components/questionnaire';
 import { LandingMessage } from '@/components/landing-message';
+import { OrganizationContextBar } from '@/components/organization-context-bar';
 import {
   InlineCitation,
   InlineCitationCard,
@@ -146,6 +147,29 @@ const ChatBotDemo = () => {
 
   // Load and randomize suggestions
   const [randomizedSuggestions, setRandomizedSuggestions] = useState<string[]>([]);
+
+  // Parse questionnaire answers for context bar display
+  const parsedContext = useMemo(() => {
+    const result: {
+      location?: string;
+      teamSize?: string;
+      organizationType?: string[];
+    } = {};
+
+    if (questionnaireAnswers?.answers) {
+      questionnaireAnswers.answers.forEach((answer) => {
+        if (answer.question.includes(QUESTION_TEXTS.question1.main)) {
+          result.location = answer.answer;
+        } else if (answer.question.includes(QUESTION_TEXTS.question2.main)) {
+          result.teamSize = answer.answer;
+        } else if (answer.question.includes(QUESTION_TEXTS.question3.main)) {
+          result.organizationType = answer.answer.split(', ').filter(Boolean);
+        }
+      });
+    }
+
+    return result;
+  }, [questionnaireAnswers]);
 
   useEffect(() => {
     fetch('/api/suggestions')
@@ -327,6 +351,14 @@ const ChatBotDemo = () => {
     setShowEditModal(false);
   };
 
+  const handleClearAll = () => {
+    // Clear all context data
+    localStorage.removeItem(QUESTIONNAIRE_ANSWERS_KEY);
+    setQuestionnaireAnswers(null);
+    setEditAnswers({});
+    setShowEditModal(false);
+  };
+
   // Conversation management functions
   async function loadConversation(id: string) {
     setIsLoadingConversation(true);
@@ -485,6 +517,12 @@ const ChatBotDemo = () => {
           <SidebarTrigger />
           <h1 className="text-lg font-semibold">Aerin AI Assistant</h1>
         </div>
+        <OrganizationContextBar
+          location={parsedContext.location}
+          teamSize={parsedContext.teamSize}
+          organizationType={parsedContext.organizationType}
+          onEdit={handleOpenEditModal}
+        />
         <div className="max-w-4xl mx-auto p-6 relative size-full h-full flex-1 overflow-hidden">
           <div className="flex flex-col h-full">
         <Conversation className="h-full">
@@ -706,20 +744,13 @@ const ChatBotDemo = () => {
                 onClick={() => setWebSearch(!webSearch)}
               >
                 <GlobeIcon size={16} />
-                <span>Search</span>
-              </PromptInputButton>
-              <PromptInputButton
-                variant="ghost"
-                onClick={handleOpenEditModal}
-              >
-                <ClipboardListIcon size={16} />
-                <span>Context</span>
+                <span className="hidden sm:inline">Search</span>
               </PromptInputButton>
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <PromptInputButton variant="ghost">
                     <SettingsIcon size={16} />
-                    <span>Config</span>
+                    <span className="hidden sm:inline">Config</span>
                   </PromptInputButton>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent className="w-56">
@@ -873,13 +904,18 @@ const ChatBotDemo = () => {
             </div>
           </div>
 
-          <DialogFooter className="pt-4 border-t">
-            <Button variant="ghost" onClick={() => setShowEditModal(false)}>
-              Cancel
+          <DialogFooter className="pt-4 border-t flex justify-between sm:justify-between">
+            <Button variant="ghost" onClick={handleClearAll} className="text-destructive hover:text-destructive">
+              Clear All
             </Button>
-            <Button onClick={handleSaveAnswers}>
-              Save Changes
-            </Button>
+            <div className="flex gap-2">
+              <Button variant="ghost" onClick={() => setShowEditModal(false)}>
+                Cancel
+              </Button>
+              <Button onClick={handleSaveAnswers}>
+                Save Changes
+              </Button>
+            </div>
           </DialogFooter>
         </DialogContent>
       </Dialog>

@@ -1,0 +1,15 @@
+{
+  "userId": "417c95ad-04eb-486f-a96d-5e7edb65896a",
+  "conversations": [
+    {
+      "id": "7e71e9e4-b244-4aaa-9da1-b3a1f7e3d938",
+      "userId": "417c95ad-04eb-486f-a96d-5e7edb65896a",
+      "title": "Hola",
+      "createdAt": 1764723399898,
+      "updatedAt": 1764723399898,
+      "messageCount": 2,
+      "previewText": "Hola"
+    }
+  ],
+  "lastModified": 1764723400088
+}
