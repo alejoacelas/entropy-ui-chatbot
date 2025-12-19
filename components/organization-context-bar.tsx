@@ -61,84 +61,76 @@ export function OrganizationContextBar({
   return (
     <div
       onClick={onEdit}
-      className="w-full px-3 py-2 border-b bg-[#FAFAFA] hover:bg-[#F0F0F0] cursor-pointer transition-colors flex items-center justify-between"
+      className="w-full border-b bg-[#FAFAFA] hover:bg-[#F0F0F0] cursor-pointer transition-colors"
       style={{
         height: '40px',
         borderColor: '#E5E5E5',
       }}
     >
-      {hasContext ? (
-        <>
-          <div
-            className="flex items-center gap-1 text-[13px] overflow-hidden"
-            style={{ color: '#374151' }}
-          >
-            {/* Location */}
-            {location ? (
-              <span className="flex items-center gap-1">
-                <MapPinIcon size={14} className="flex-shrink-0" />
-                <span>{truncateLocation(location)}</span>
-              </span>
-            ) : (
-              <span className="flex items-center gap-1 text-[#6B7280]">
-                <MapPinIcon size={14} className="flex-shrink-0" />
-                <span>Jurisdiction not set</span>
-              </span>
-            )}
+      <div className="max-w-4xl mx-auto px-3 sm:px-6 py-2 flex items-center justify-between h-full">
+        {hasContext ? (
+          <>
+            <div
+              className="flex items-center gap-1 text-[13px] overflow-hidden"
+              style={{ color: '#374151' }}
+            >
+              {/* Location */}
+              {location ? (
+                <span className="flex items-center gap-1">
+                  <MapPinIcon size={14} className="flex-shrink-0" />
+                  <span>{truncateLocation(location)}</span>
+                </span>
+              ) : (
+                <span className="flex items-center gap-1 text-[#6B7280]">
+                  <MapPinIcon size={14} className="flex-shrink-0" />
+                  <span>Jurisdiction not set</span>
+                </span>
+              )}
 
-            <span className="text-[#9CA3AF] mx-1">·</span>
+              <span className="text-[#9CA3AF] mx-1">·</span>
 
-            {/* Team Size */}
-            {teamSize ? (
-              <span className="flex items-center gap-1">
-                <UsersIcon size={14} className="flex-shrink-0" />
-                <span>{teamSize}</span>
-              </span>
-            ) : (
-              <span className="flex items-center gap-1 text-[#6B7280]">
-                <UsersIcon size={14} className="flex-shrink-0" />
-                <span>Org size not set</span>
-              </span>
-            )}
+              {/* Team Size */}
+              {teamSize ? (
+                <span className="flex items-center gap-1">
+                  <UsersIcon size={14} className="flex-shrink-0" />
+                  <span>{teamSize}</span>
+                </span>
+              ) : (
+                <span className="flex items-center gap-1 text-[#6B7280]">
+                  <UsersIcon size={14} className="flex-shrink-0" />
+                  <span>Org size not set</span>
+                </span>
+              )}
 
-            <span className="text-[#9CA3AF] mx-1">·</span>
+              <span className="text-[#9CA3AF] mx-1">·</span>
 
-            {/* Organization Type */}
-            {organizationType && organizationType.length > 0 ? (
-              formatOrgTypes()
-            ) : (
-              <span className="text-[#6B7280]">Type not set</span>
-            )}
-          </div>
+              {/* Organization Type */}
+              {organizationType && organizationType.length > 0 ? (
+                formatOrgTypes()
+              ) : (
+                <span className="text-[#6B7280]">Type not set</span>
+              )}
+            </div>
 
-          <button
-            onClick={(e) => {
-              e.stopPropagation();
-              onEdit();
-            }}
-            className="text-[13px] font-medium hover:underline flex-shrink-0 ml-4"
-            style={{ color: '#2563EB' }}
-          >
-            Edit
-          </button>
-        </>
-      ) : (
-        <>
-          <span className="text-[13px]" style={{ color: '#6B7280' }}>
-            Set up your organization context to get personalized guidance
-          </span>
-          <button
-            onClick={(e) => {
-              e.stopPropagation();
-              onEdit();
-            }}
-            className="text-[13px] font-medium hover:underline flex-shrink-0 ml-4"
-            style={{ color: '#2563EB' }}
-          >
-            Set up
-          </button>
-        </>
-      )}
+            <button
+              onClick={(e) => {
+                e.stopPropagation();
+                onEdit();
+              }}
+              className="text-[13px] font-medium hover:underline flex-shrink-0 ml-4"
+              style={{ color: '#2563EB' }}
+            >
+              Edit
+            </button>
+          </>
+        ) : (
+          <>
+            <span className="text-[13px]" style={{ color: '#6B7280' }}>
+              Fill in your organization's context to get personalized guidance
+            </span>
+          </>
+        )}
+      </div>
     </div>
   );
 }

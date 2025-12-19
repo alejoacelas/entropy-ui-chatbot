@@ -1,0 +1,60 @@
+{
+  "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+  "conversations": [
+    {
+      "id": "99c402c7-cae5-4458-a201-cab5a5a96500",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "what's in here?",
+      "createdAt": 1766164404028,
+      "updatedAt": 1766164404029,
+      "messageCount": 1,
+      "previewText": "what's in here?"
+    },
+    {
+      "id": "178321eb-128b-48ef-b19c-f28d5237e8ce",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "what's on this csv?",
+      "createdAt": 1766164233194,
+      "updatedAt": 1766164331778,
+      "messageCount": 4,
+      "previewText": "what's on this csv?"
+    },
+    {
+      "id": "ed2b4aeb-9d9a-49ca-b7dc-4201846516b6",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "is there any important info missing in this invoic...",
+      "createdAt": 1766164028684,
+      "updatedAt": 1766164054172,
+      "messageCount": 3,
+      "previewText": "is there any important info missing in this invoice?"
+    },
+    {
+      "id": "0cddec89-a5ce-4520-a16a-540fecf39ab8",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "what's this form about?",
+      "createdAt": 1766163948779,
+      "updatedAt": 1766163948779,
+      "messageCount": 2,
+      "previewText": "what's this form about?"
+    },
+    {
+      "id": "1ad9e497-47a3-4946-9430-ca4f14ae8a15",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "hi",
+      "createdAt": 1766163348006,
+      "updatedAt": 1766163445554,
+      "messageCount": 2,
+      "previewText": "hi"
+    },
+    {
+      "id": "e15a58f3-e784-4415-838e-601d3cb5d2e1",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "can you read the file I just attached?",
+      "createdAt": 1766163303921,
+      "updatedAt": 1766163303921,
+      "messageCount": 1,
+      "previewText": "can you read the file I just attached?"
+    }
+  ],
+  "lastModified": 1766164404044
+}

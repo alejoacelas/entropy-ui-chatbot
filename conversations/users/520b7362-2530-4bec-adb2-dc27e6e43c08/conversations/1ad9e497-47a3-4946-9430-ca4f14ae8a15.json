@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "id": "1ad9e497-47a3-4946-9430-ca4f14ae8a15",
+    "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+    "title": "hi",
+    "createdAt": 1766163348006,
+    "updatedAt": 1766163445554,
+    "messageCount": 2,
+    "previewText": "hi"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "hi"
+        }
+      ],
+      "id": "1AR82jlyVpr2abpk",
+      "role": "user"
+    },
+    {
+      "id": "DqmXd9utxJly52FE",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "reasoning",
+          "text": "The user has simply said \"hi\". This is a greeting and doesn't contain a specific question or request. I should respond warmly and briefly introduce myself and my purpose, then invite them to ask a question or share what they need help with.\n\nGiven the guidance, I should be concise and action-oriented. I should not be overly verbose in my greeting.",
+          "providerMetadata": {
+            "anthropic": {
+              "signature": "EoQECkYIChgCKkBLBge8HWsXCZViMhQPJvihiTM/UWHH3VvJY4sLTOI0MRGTj4EEUjaVVNIL1Wp6kdhvKEgIhbCUNJdhj9jYNNvNEgx83cluFDk74U6skB0aDFWmiE49GEgSVoz9niIwrVRENv7gKjPUTZimAIoYQvi5BCoqv94a8TbgM3T9wN7GiK9zgvhd8i1uRSkBUhr2KusCuspu+u/RvdyxI5w7TJyjJkSdR+5X+KvmuZXKZeQw9iUPoPPgjJNrvApbHdz7+S8vFwjEVWm3VlGUHoRoGWvd0odpAf6x+z6mDv5N2xBSnMOehpMxthZMOwNxjawMgkwqYHAmW2YINvZm/cXGlnOm5Q1nhDlTjjJmgqNyxIbXwUHrNaKIf8PWGfH6BUUgURorbCRB5Nui0r+2+K47f1zQv+0Nnjsox5XXzKkrrIuf86VZ54gBPdM83vX0Eq+VNycmX0SHkHyDSzwHmfGDCBymF1ZJ7pQ9OafqHT0wcS4AQSUyjpzAeQOulyhQ8/r5rRZNv4S5eavzZzibNj/evik3yomqWPnrI7j2uemIJjz2wizjgEHWpOptwBQ/5ePgy1SVOQlr6wt+uOUlAY+d5ehDcdiv/PV6mIvP7jp/sk13kbKz35Y6yQKfIxgtoNw5Nnf0Ylp6gPD+ZcMxm76lUCT+o/xCWNRbym7AYA3aGAE="
+            }
+          },
+          "state": "done"
+        },
+        {
+          "type": "text",
+          "text": "Hi! I'm here to help you with operational questions related to running your organization—everything from compliance and HR to fundraising, legal structures, and more.\n\nWhat can I help you with today?",
+          "state": "done"
+        }
+      ]
+    }
+  ]
+}

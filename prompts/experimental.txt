@@ -142,8 +142,8 @@ Keywords: zero-tolerance approach, gifts and hospitality, integrity standards, s
 
 Title: Anti Entropy Company Information
 Slug: anti-entropy-company-information
-Description: A reference guide providing Anti Entropy's official entity details, contact information, and template language for SparkWell fiscal sponsorship participants
-Keywords: EIN 88-0967420, SparkWell program, 501(c)(3) exemption, fiscal sponsorship template, tax-deductible donation language
+Description: A reference guide providing Anti Entropy's official entity details, contact information, links to Anti Entropy’s filed form 990, and template language for SparkWell fiscal sponsorship participants
+Keywords: EIN 88-0967420, SparkWell program, 501(c)(3) exemption, fiscal sponsorship template, tax-deductible donation language, Anti Entropy IRS Determination Letter, Anti Entropy Form 990
 
 
 Title: Anti Entropy Playbook:  How to Create an Employee Handbook
@@ -938,6 +938,18 @@ Description: A template reasonable accommodations policy for organizations cover
 Keywords: Americans with Disabilities Act, Pregnant Workers Fairness Act, interactive process, undue hardship, medical documentation
 
 
+Title: SparkWell Holiday Dates 
+Slug: sparkwell-holiday-dates 
+Description: Anti Entropy operational closures and US federal holidays that affect SparkWell check-ins, response times, and payment schedules 
+Keywords: SparkWell holidays, SparkWell contractor payment disruptions, Anti Entropy closures, US federal holidays
+
+
+Title: SparkWell Guidance for Setting Up a New Contractor 
+Slug: sparkwell-guidance-for-setting-up-a-new-contractor 
+Description: A guide for SparkWell Project Leads on requesting contractor agreements, including required information, contract duration, scope of work formats, payment structures, and amendment procedures 
+Keywords: SparkWell contractor agreement, scope of work, contract duration, expense reimbursement, contract extension, payment structure, Project Lead, contract extension email template
+
+
 Title: SparkWell Unpaid Leave Policy
 Slug: sparkwell-unpaid-leave-policy
 Description: A template unpaid leave policy for SparkWell fiscal sponsorship participants defining eligibility, request procedures, and benefit continuation
@@ -1188,5 +1200,16 @@ Title: Who is an Independent Contractor? (UK)
 Slug: who-is-an-independent-contractor-uk
 Description: A reference guide defining independent contractor status in the UK and explaining the key factors that determine self-employment classification.
 Keywords: PAYE system, sole trader, self-employed classification, contract for services, National Insurance responsibility
+
+
+Title: Completing the W-8BEN Form 
+Slug: completing-a-w-8ben-form
+Description: A guide for international contractors completing the W-8BEN form to certify non-US tax status when receiving payments from US organizations 
+Keywords: W-8BEN, international contractor, foreign contractor tax form, IRS tax documentation, non-US person certification
+
+Title: Completing A W-8BENE Form (for organizations, not individuals)
+Slug: completing-a-w-8bene-form
+Description: A guide for international entities completing the W-8BEN-E form to certify non-US tax status when receiving payments from US organizations 
+Keywords: W-8BEN-E, international entity tax form, foreign company tax documentation, FATCA status, Active NFFE, Chapter 3 status
 </portal_articles>
 </guidance>

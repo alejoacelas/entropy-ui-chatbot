@@ -27,7 +27,7 @@ import { Suggestion, Suggestions } from '@/components/ai-elements/suggestion';
 import { Fragment, useState, useEffect, useRef, useMemo } from 'react';
 import { useChat } from '@ai-sdk/react';
 import { Response } from '@/components/ai-elements/response';
-import { CopyIcon, GlobeIcon, RefreshCcwIcon, ThumbsUpIcon, ThumbsDownIcon, SettingsIcon } from 'lucide-react';
+import { CopyIcon, RefreshCcwIcon, ThumbsUpIcon, ThumbsDownIcon, SettingsIcon } from 'lucide-react';
 import {
   Dialog,
   DialogContent,
@@ -39,10 +39,11 @@ import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
+import { Switch } from '@/components/ui/switch';
+import { Label } from '@/components/ui/label';
 import { Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/tooltip';
 import {
   DropdownMenu,
-  DropdownMenuCheckboxItem,
   DropdownMenuContent,
   DropdownMenuLabel,
   DropdownMenuRadioGroup,
@@ -93,6 +94,7 @@ const models = [
 const PRIVACY_NOTICE_STORAGE_KEY = 'privacy_notice_accepted_v2';
 const QUESTIONNAIRE_STORAGE_KEY = 'questionnaire_completed';
 const QUESTIONNAIRE_ANSWERS_KEY = 'questionnaire_answers';
+const LOG_CONVERSATIONS_STORAGE_KEY = 'log_conversations';
 
 const teamSizeOptions = ['1 - Just me', '2-5', '6-15', '15+'];
 
@@ -130,7 +132,7 @@ const ChatBotDemo = () => {
   const [model, setModel] = useState<string>(models[0].value);
   const [webSearch, setWebSearch] = useState(true);
   const [logConversations, setLogConversations] = useState(true);
-  const [prompt, setPrompt] = useState<'default' | 'experimental'>('experimental');
+  const [prompt, setPrompt] = useState<'default' | 'experimental'>('default');
   const [showEditModal, setShowEditModal] = useState(false);
   const [editAnswers, setEditAnswers] = useState<{
     location?: string;
@@ -186,7 +188,7 @@ const ChatBotDemo = () => {
       .catch(console.error);
   }, []);
 
-  const { messages, sendMessage, status, regenerate, setMessages } = useChat({
+  const { messages, sendMessage, status, setMessages } = useChat({
     onFinish: async (event) => {
       // Auto-save after assistant responds
       if (logConversations) {
@@ -240,6 +242,7 @@ const ChatBotDemo = () => {
       const privacyAccepted = localStorage.getItem(PRIVACY_NOTICE_STORAGE_KEY);
       const questionnaireCompleted = localStorage.getItem(QUESTIONNAIRE_STORAGE_KEY);
       const answers = localStorage.getItem(QUESTIONNAIRE_ANSWERS_KEY);
+      const savedLogConversations = localStorage.getItem(LOG_CONVERSATIONS_STORAGE_KEY);
 
       setShowPrivacyNotice(privacyAccepted !== 'true');
       setShowQuestionnaire(questionnaireCompleted !== 'true');
@@ -250,6 +253,11 @@ const ChatBotDemo = () => {
         } catch {
           // Ignore parse errors
         }
+      }
+
+      // Load log conversations setting (default to true if not set)
+      if (savedLogConversations !== null) {
+        setLogConversations(savedLogConversations === 'true');
       }
     }
   }, []);
@@ -299,6 +307,36 @@ const ChatBotDemo = () => {
       },
     );
     setInput('');
+  };
+
+  const handleRegenerate = () => {
+    // Find the last user message
+    const lastUserMessageIndex = messages.findLastIndex(m => m.role === 'user');
+    if (lastUserMessageIndex === -1) return;
+
+    const lastUserMessage = messages[lastUserMessageIndex];
+
+    // Extract text from the user message
+    const userText = lastUserMessage.parts
+      .filter((p: any) => p.type === 'text')
+      .map((p: any) => p.text)
+      .join('');
+
+    // Remove messages from the last user message onwards (we'll re-send it)
+    const previousMessages = messages.slice(0, lastUserMessageIndex);
+    setMessages(previousMessages);
+
+    // Re-send the user message with proper config
+    sendMessage(
+      { text: userText || 'Retry' },
+      {
+        body: {
+          model: model,
+          webSearch: webSearch,
+          prompt: prompt,
+        },
+      },
+    );
   };
 
   const handleOpenEditModal = () => {
@@ -357,6 +395,11 @@ const ChatBotDemo = () => {
     setQuestionnaireAnswers(null);
     setEditAnswers({});
     setShowEditModal(false);
+  };
+
+  const handleLogConversationsChange = (checked: boolean) => {
+    setLogConversations(checked);
+    localStorage.setItem(LOG_CONVERSATIONS_STORAGE_KEY, String(checked));
   };
 
   // Conversation management functions
@@ -512,10 +555,22 @@ const ChatBotDemo = () => {
         onClearAll={clearAllConversations}
         refreshKey={sidebarRefreshKey}
       />
-      <div className="flex-1 flex flex-col h-screen">
-        <div className="flex items-center gap-3 px-4 py-3 border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-          <SidebarTrigger />
-          <h1 className="text-lg font-semibold">Aerin AI Assistant</h1>
+      <div className="flex-1 flex flex-col h-screen min-w-0">
+        <div className="border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+          <div className="flex items-center justify-between gap-3 px-4 py-3 max-w-4xl mx-auto">
+            <div className="flex items-center gap-3">
+              <SidebarTrigger />
+              <h1 className="text-lg font-semibold">Aerin AI Assistant</h1>
+            </div>
+            <a
+              href="https://claude.ai/new?q=Follow%20this%20guidance%20in%20answering%20the%20request%20below.%20https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1oF6Ipg9egWorURCFTpb2HT7k4_OYbH9broj4ww_I-8w%2Fedit%3Fusp%3Dsharing%0A%0AREQUEST"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+            >
+              Try Aerin in Claude.ai
+            </a>
+          </div>
         </div>
         <OrganizationContextBar
           location={parsedContext.location}
@@ -523,7 +578,7 @@ const ChatBotDemo = () => {
           organizationType={parsedContext.organizationType}
           onEdit={handleOpenEditModal}
         />
-        <div className="max-w-4xl mx-auto p-6 relative size-full h-full flex-1 overflow-hidden">
+        <div className="max-w-4xl mx-auto px-3 py-6 sm:px-6 relative size-full h-full flex-1 overflow-hidden">
           <div className="flex flex-col h-full">
         <Conversation className="h-full">
           <ConversationContent>
@@ -650,7 +705,7 @@ const ChatBotDemo = () => {
                             {message.role === 'assistant' && isLastMessage && blockIdx === messageBlocks.length - 1 && (
                               <Actions className="mt-2">
                                 <Action
-                                  onClick={() => regenerate()}
+                                  onClick={() => handleRegenerate()}
                                   label="Retry"
                                 >
                                   <RefreshCcwIcon className="size-3" />
@@ -721,7 +776,7 @@ const ChatBotDemo = () => {
           </Suggestions>
         )}
 
-        <PromptInput onSubmit={handleSubmit} className="mt-4" globalDrop multiple>
+        <PromptInput onSubmit={handleSubmit} className="mt-4 min-w-0" globalDrop multiple>
           <PromptInputBody>
             <PromptInputAttachments>
               {(attachment) => <PromptInputAttachment data={attachment} />}
@@ -739,13 +794,6 @@ const ChatBotDemo = () => {
                   <PromptInputActionAddAttachments />
                 </PromptInputActionMenuContent>
               </PromptInputActionMenu>
-              <PromptInputButton
-                variant={webSearch ? 'default' : 'ghost'}
-                onClick={() => setWebSearch(!webSearch)}
-              >
-                <GlobeIcon size={16} />
-                <span className="hidden sm:inline">Search</span>
-              </PromptInputButton>
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                   <PromptInputButton variant="ghost">
@@ -788,28 +836,30 @@ const ChatBotDemo = () => {
                       </TooltipContent>
                     </Tooltip>
                   </DropdownMenuRadioGroup>
-                  <DropdownMenuSeparator />
-                  <Tooltip>
-                    <TooltipTrigger asChild>
-                      <div>
-                        <DropdownMenuCheckboxItem
-                          checked={logConversations}
-                          onCheckedChange={setLogConversations}
-                        >
-                          Log conversations
-                        </DropdownMenuCheckboxItem>
-                      </div>
-                    </TooltipTrigger>
-                    <TooltipContent side="right">
-                      <p>
-                        Logged conversations will be manually reviewed
-                        <br />
-                        to improve Aerin. Disable by clicking here.
-                      </p>
-                    </TooltipContent>
-                  </Tooltip>
                 </DropdownMenuContent>
               </DropdownMenu>
+              <Tooltip>
+                <TooltipTrigger asChild>
+                  <div className="flex items-center space-x-2">
+                    <Switch
+                      id="log-conversations"
+                      checked={logConversations}
+                      onCheckedChange={handleLogConversationsChange}
+                      className="data-[state=checked]:bg-gray-400"
+                    />
+                    <Label htmlFor="log-conversations" className="text-sm text-muted-foreground cursor-pointer">
+                      Log conversations
+                    </Label>
+                  </div>
+                </TooltipTrigger>
+                <TooltipContent>
+                  <p>
+                    Logged conversations will be manually reviewed
+                    <br />
+                    to improve Aerin.
+                  </p>
+                </TooltipContent>
+              </Tooltip>
             </PromptInputTools>
             <PromptInputSubmit disabled={!input && !status} status={status} />
           </PromptInputFooter>

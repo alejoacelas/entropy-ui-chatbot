@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "d086ad32-f1d5-4a93-ab23-f200a953cfad",
+    "userId": "c852e8bf-92ff-4f75-9e88-95370f8452d7",
+    "title": "say hi",
+    "createdAt": 1766162929444,
+    "updatedAt": 1766162931662,
+    "messageCount": 1,
+    "previewText": "say hi"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "say hi"
+        }
+      ],
+      "id": "8TlsOOqb8ocSgX1f",
+      "role": "user"
+    }
+  ]
+}
