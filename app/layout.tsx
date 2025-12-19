@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { cookies } from "next/headers";
 import "./globals.css";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -19,18 +20,24 @@ export const metadata: Metadata = {
   description: "Created by Anti Entropy",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Read sidebar state from cookie, default to open (true) if not set
+  const cookieStore = await cookies();
+  const sidebarCookie = cookieStore.get("sidebar_state");
+  // Default to true (open) for new users; respect saved preference for returning users
+  const defaultOpen = sidebarCookie ? sidebarCookie.value === "true" : true;
+
   return (
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <TooltipProvider>
-          <SidebarProvider defaultOpen={false}>
+          <SidebarProvider defaultOpen={defaultOpen}>
             {children}
           </SidebarProvider>
         </TooltipProvider>

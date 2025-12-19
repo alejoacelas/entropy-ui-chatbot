@@ -6,15 +6,16 @@ import { join } from 'path';
 // Allow streaming responses up to 120 seconds for longer reasoning and outputs
 export const maxDuration = 300;
 
-// Cache the system prompt
-let systemPrompt: string | null = null;
+// Cache the system prompts
+const promptCache: Record<string, string> = {};
 
-async function getSystemPrompt(): Promise<string> {
-  if (!systemPrompt) {
-    const promptPath = join(process.cwd(), 'prompts', 'system.txt');
-    systemPrompt = await readFile(promptPath, 'utf-8');
+async function getSystemPrompt(promptType: string = 'default'): Promise<string> {
+  if (!promptCache[promptType]) {
+    const promptFileName = promptType === 'experimental' ? 'experimental.txt' : 'default.txt';
+    const promptPath = join(process.cwd(), 'prompts', promptFileName);
+    promptCache[promptType] = await readFile(promptPath, 'utf-8');
   }
-  return systemPrompt;
+  return promptCache[promptType];
 }
 
 export async function POST(req: Request) {
@@ -22,15 +23,17 @@ export async function POST(req: Request) {
     messages,
     model,
     webSearch,
+    prompt,
     contextMessages,
   }: { 
     messages: UIMessage[]; 
     model: string; 
     webSearch: boolean;
+    prompt?: string;
     contextMessages?: Array<{ question: string; answer: string }>;
   } = await req.json();
 
-  const systemPrompt = await getSystemPrompt();
+  const systemPrompt = await getSystemPrompt(prompt || 'default');
 
   // Wrap user messages with <user_message> tags
   const wrapUserMessage = (text: string): string => {
