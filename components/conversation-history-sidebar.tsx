@@ -168,6 +168,17 @@ export function ConversationHistorySidebar({
       </SidebarContent>
 
       <SidebarFooter className="border-t">
+        <p className="text-xs text-muted-foreground text-center py-2">
+          Something wrong?{' '}
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSe7NSofGvaiPz2SXvfnDRZXdVJv-Uy8QQUy0ly5JaUlqDmwSg/viewform?usp=publish-editor"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-foreground"
+          >
+            Let us know
+          </a>
+        </p>
         <Button
           variant="ghost"
           onClick={handleClearAll}
