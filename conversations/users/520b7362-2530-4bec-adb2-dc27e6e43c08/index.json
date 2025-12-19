@@ -2,6 +2,15 @@
   "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
   "conversations": [
     {
+      "id": "4cbce384-ff42-4ad2-aec0-f88218d08535",
+      "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+      "title": "hi",
+      "createdAt": 1766185257964,
+      "updatedAt": 1766185257965,
+      "messageCount": 1,
+      "previewText": "hi"
+    },
+    {
       "id": "99c402c7-cae5-4458-a201-cab5a5a96500",
       "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
       "title": "what's in here?",
@@ -56,5 +65,5 @@
       "previewText": "can you read the file I just attached?"
     }
   ],
-  "lastModified": 1766164404044
+  "lastModified": 1766185257980
 }
