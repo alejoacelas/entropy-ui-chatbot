@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "id": "8464c1c0-a28a-4a72-b67e-057053c58dca",
+    "userId": "520b7362-2530-4bec-adb2-dc27e6e43c08",
+    "title": "hi",
+    "createdAt": 1766185572457,
+    "updatedAt": 1766185572457,
+    "messageCount": 1,
+    "previewText": "hi"
+  },
+  "messages": [
+    {
+      "parts": [
+        {
+          "type": "text",
+          "text": "hi"
+        }
+      ],
+      "id": "sgrJlI0HVtVdqwnG",
+      "role": "user"
+    }
+  ]
+}
