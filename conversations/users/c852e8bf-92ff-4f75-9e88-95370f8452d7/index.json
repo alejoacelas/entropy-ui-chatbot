@@ -2,6 +2,15 @@
   "userId": "c852e8bf-92ff-4f75-9e88-95370f8452d7",
   "conversations": [
     {
+      "id": "782b8e5b-06e2-470e-994a-03edfe7943f6",
+      "userId": "c852e8bf-92ff-4f75-9e88-95370f8452d7",
+      "title": "hi",
+      "createdAt": 1766185556349,
+      "updatedAt": 1766185556349,
+      "messageCount": 1,
+      "previewText": "hi"
+    },
+    {
       "id": "e9f94200-7fc2-45ac-86aa-4e819616012b",
       "userId": "c852e8bf-92ff-4f75-9e88-95370f8452d7",
       "title": "hi",
@@ -38,5 +47,5 @@
       "previewText": "GDPR requirements for nonprofits?"
     }
   ],
-  "lastModified": 1766185071664
+  "lastModified": 1766185556373
 }
