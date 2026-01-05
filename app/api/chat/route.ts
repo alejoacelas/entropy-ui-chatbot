@@ -6,16 +6,31 @@ import { join } from 'path';
 // Allow streaming responses up to 120 seconds for longer reasoning and outputs
 export const maxDuration = 300;
 
-// Cache the system prompts
+// Pre-load prompts at module initialization (not lazily on first request)
 const promptCache: Record<string, string> = {};
+const promptsDir = join(process.cwd(), 'prompts');
+
+// Eagerly load prompts at startup
+const preloadPrompts = async () => {
+  const defaultPath = join(promptsDir, 'default.txt');
+  const experimentalPath = join(promptsDir, 'experimental.txt');
+
+  const [defaultPrompt, experimentalPrompt] = await Promise.all([
+    readFile(defaultPath, 'utf-8').catch(() => ''),
+    readFile(experimentalPath, 'utf-8').catch(() => ''),
+  ]);
+
+  promptCache['default'] = defaultPrompt;
+  promptCache['experimental'] = experimentalPrompt;
+};
+
+// Start loading immediately when module is imported
+const promptsReady = preloadPrompts();
 
 async function getSystemPrompt(promptType: string = 'default'): Promise<string> {
-  if (!promptCache[promptType]) {
-    const promptFileName = promptType === 'experimental' ? 'experimental.txt' : 'default.txt';
-    const promptPath = join(process.cwd(), 'prompts', promptFileName);
-    promptCache[promptType] = await readFile(promptPath, 'utf-8');
-  }
-  return promptCache[promptType];
+  // Ensure prompts are loaded before returning
+  await promptsReady;
+  return promptCache[promptType] || promptCache['default'];
 }
 
 export async function POST(req: Request) {

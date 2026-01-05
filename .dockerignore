@@ -35,3 +35,8 @@ Thumbs.db
 .replit
 replit.nix
 .cache
+
+# Unrelated directories
+ai-elements
+conversations
+.github

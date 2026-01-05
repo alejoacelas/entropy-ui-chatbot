@@ -57,3 +57,9 @@ export class StorageFactory {
     this.instance = null;
   }
 }
+
+// Eagerly initialize storage at module load time (not lazily on first request)
+// This moves the S3 client setup cost to server startup instead of first request
+if (process.env.STORAGE_TYPE === 's3') {
+  StorageFactory.getStorage();
+}

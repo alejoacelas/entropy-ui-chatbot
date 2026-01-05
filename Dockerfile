@@ -1,5 +1,6 @@
 # Stage 1: Dependencies
-FROM node:20-alpine AS deps
+# Pin digest for consistent caching (update periodically for security patches)
+FROM node:20-alpine@sha256:fcbb8f7d018707c656a4da2eea8a15f2893d2258093fea9ff2ea5ea1cba82112 AS deps
 WORKDIR /app
 
 # Copy package files
@@ -10,7 +11,7 @@ COPY patches ./patches
 RUN npm ci
 
 # Stage 2: Builder
-FROM node:20-alpine AS builder
+FROM node:20-alpine@sha256:fcbb8f7d018707c656a4da2eea8a15f2893d2258093fea9ff2ea5ea1cba82112 AS builder
 WORKDIR /app
 
 # Copy dependencies from deps stage
@@ -25,7 +26,7 @@ ENV NODE_ENV=production
 RUN npm run build
 
 # Stage 3: Runner
-FROM node:20-alpine AS runner
+FROM node:20-alpine@sha256:fcbb8f7d018707c656a4da2eea8a15f2893d2258093fea9ff2ea5ea1cba82112 AS runner
 WORKDIR /app
 
 ENV NODE_ENV=production
