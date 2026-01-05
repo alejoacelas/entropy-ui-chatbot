@@ -7,6 +7,11 @@ import { Input } from '@/components/ui/input';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import { Checkbox } from '@/components/ui/checkbox';
 import { cn } from '@/lib/utils';
+import {
+  TEAM_SIZE_OPTIONS,
+  ORGANIZATION_TYPE_OPTIONS,
+  QUESTION_TEXTS,
+} from '@/lib/constants';
 
 export interface QuestionnaireAnswer {
   question: string;
@@ -23,34 +28,6 @@ interface QuestionnaireProps {
 }
 
 type Screen = 'landing' | 'question1' | 'question2' | 'question3' | 'complete';
-
-const teamSizeOptions = ['1 - Just me', '2-5', '6-15', '15+'];
-
-const organizationTypeOptions = [
-  'Individual/sole proprietor',
-  'Fiscally sponsored project',
-  'SparkWell participant',
-  'Nonprofit (US)',
-  'Nonprofit (UK)',
-  'Nonprofit (other)',
-  'US 501(c)(3) charity',
-  'For-profit entity',
-  'Not yet registered/incorporated',
-];
-
-const QUESTION_TEXTS = {
-  question1: {
-    main: 'Where is your organization registered?',
-    subtitle: 'Optional: Do you have staff, funding, or operations elsewhere?',
-  },
-  question2: {
-    main: 'How many people work at your organization?',
-  },
-  question3: {
-    main: 'Which of these apply to you?',
-    subtitle: '(check all that apply)',
-  },
-};
 
 export function Questionnaire({ onComplete, onSkip }: QuestionnaireProps) {
   const [screen, setScreen] = useState<Screen>('landing');
@@ -238,7 +215,7 @@ export function Questionnaire({ onComplete, onSkip }: QuestionnaireProps) {
                   onValueChange={(value) => setAnswers({ ...answers, teamSize: value })}
                   className="space-y-3"
                 >
-                  {teamSizeOptions.map((option) => (
+                  {TEAM_SIZE_OPTIONS.map((option) => (
                     <label
                       key={option}
                       className={cn(
@@ -257,7 +234,7 @@ export function Questionnaire({ onComplete, onSkip }: QuestionnaireProps) {
               {/* Question 3: Organization Type */}
               {screen === 'question3' && (
                 <div className="space-y-3">
-                  {organizationTypeOptions.map((option) => (
+                  {ORGANIZATION_TYPE_OPTIONS.map((option) => (
                     <label
                       key={option}
                       className={cn(

@@ -1,4 +1,5 @@
-const USER_ID_KEY = 'aerin_user_id';
+import { STORAGE_KEYS } from './constants';
+import { getString, setString, removeItem } from './local-storage';
 
 /**
  * Gets or creates a unique user ID stored in localStorage.
@@ -8,18 +9,18 @@ const USER_ID_KEY = 'aerin_user_id';
  * @returns User ID string (UUID v4), or empty string if running on server
  */
 export function getUserId(): string {
-  // Check if we're in a browser environment
-  if (typeof window === 'undefined') {
-    return '';
-  }
-
   // Try to get existing user ID from localStorage
-  let userId = localStorage.getItem(USER_ID_KEY);
+  let userId = getString(STORAGE_KEYS.USER_ID);
 
   if (!userId) {
+    // Check if we're in a browser environment
+    if (typeof window === 'undefined') {
+      return '';
+    }
+
     // Generate new UUID v4 using native crypto API
     userId = crypto.randomUUID();
-    localStorage.setItem(USER_ID_KEY, userId);
+    setString(STORAGE_KEYS.USER_ID, userId);
   }
 
   return userId;
@@ -31,7 +32,5 @@ export function getUserId(): string {
  * Useful for testing or if user wants to reset their identity.
  */
 export function clearUserId(): void {
-  if (typeof window !== 'undefined') {
-    localStorage.removeItem(USER_ID_KEY);
-  }
+  removeItem(STORAGE_KEYS.USER_ID);
 }

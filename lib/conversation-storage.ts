@@ -1,3 +1,16 @@
+/**
+ * Conversation Storage Module
+ *
+ * Handles persistent storage of chat conversations. Uses the configured storage
+ * backend (S3-compatible or filesystem) via StorageFactory.
+ *
+ * Storage structure:
+ * - conversations/users/{userId}/index.json - List of conversation metadata
+ * - conversations/users/{userId}/conversations/{conversationId}.json - Full conversation
+ *
+ * @module conversation-storage
+ */
+
 import { UIMessage } from 'ai';
 import { StorageFactory } from '@/storage';
 import {
@@ -36,7 +49,10 @@ function getIndexPath(userId: string): string {
 }
 
 /**
- * Loads the user's conversation index
+ * Loads the user's conversation index containing metadata for all their conversations.
+ *
+ * @param userId - The user's UUID
+ * @returns The user's conversation index, or null if not found
  */
 export async function loadUserIndex(userId: string): Promise<UserConversationIndex | null> {
   try {
@@ -116,7 +132,15 @@ export async function removeFromIndex(userId: string, conversationId: string): P
 }
 
 /**
- * Saves a conversation to storage
+ * Saves a conversation to storage. Creates a new conversation if conversationId is null,
+ * otherwise updates the existing one.
+ *
+ * @param userId - The user's UUID
+ * @param conversationId - Existing conversation ID, or null to create new
+ * @param messages - The chat messages to save
+ * @param contextMessages - Optional questionnaire context answers
+ * @returns The conversation ID (new or existing)
+ * @throws If storage operation fails
  */
 export async function saveConversation(
   userId: string,
@@ -173,7 +197,12 @@ export async function saveConversation(
 }
 
 /**
- * Loads a conversation from storage
+ * Loads a conversation from storage. Validates that the requesting user owns
+ * the conversation before returning.
+ *
+ * @param userId - The user's UUID (must match conversation owner)
+ * @param conversationId - The conversation to load
+ * @returns The full conversation, or null if not found/unauthorized
  */
 export async function loadConversation(
   userId: string,
@@ -198,7 +227,12 @@ export async function loadConversation(
 }
 
 /**
- * Deletes a conversation from storage
+ * Deletes a conversation from storage. Validates ownership before deletion.
+ * Removes both the conversation file and updates the user's index.
+ *
+ * @param userId - The user's UUID (must match conversation owner)
+ * @param conversationId - The conversation to delete
+ * @throws If conversation not found, unauthorized, or storage operation fails
  */
 export async function deleteConversation(userId: string, conversationId: string): Promise<void> {
   try {
@@ -221,7 +255,11 @@ export async function deleteConversation(userId: string, conversationId: string)
 }
 
 /**
- * Deletes all conversations for a user
+ * Deletes all conversations for a user. Continues even if individual deletions fail.
+ *
+ * @param userId - The user's UUID
+ * @returns The number of conversations that were in the index
+ * @throws If index operations fail (individual conversation deletions are logged and continued)
  */
 export async function clearAllConversations(userId: string): Promise<number> {
   try {

@@ -34,8 +34,22 @@ localPort = 5000
 externalPort = 80
 
 [[ports]]
+localPort = 5001
+externalPort = 3003
+
+[[ports]]
+localPort = 18498
+externalPort = 3002
+exposeLocalhost = true
+
+[[ports]]
 localPort = 22793
 externalPort = 3000
+exposeLocalhost = true
+
+[[ports]]
+localPort = 23390
+externalPort = 5000
 exposeLocalhost = true
 
 [[ports]]

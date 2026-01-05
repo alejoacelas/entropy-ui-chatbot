@@ -83,53 +83,20 @@ import {
 import { ConversationHistorySidebar } from '@/components/conversation-history-sidebar';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { getUserId } from '@/lib/user-id';
-
-const models = [
-  {
-    name: 'Claude 4.5 Sonnet',
-    value: 'claude-sonnet-4-5-20250929',
-  },
-];
-
-const PRIVACY_NOTICE_STORAGE_KEY = 'privacy_notice_accepted_v2';
-const QUESTIONNAIRE_STORAGE_KEY = 'questionnaire_completed';
-const QUESTIONNAIRE_ANSWERS_KEY = 'questionnaire_answers';
-const LOG_CONVERSATIONS_STORAGE_KEY = 'log_conversations';
-
-const teamSizeOptions = ['1 - Just me', '2-5', '6-15', '15+'];
-
-const organizationTypeOptions = [
-  'Individual/sole proprietor',
-  'Fiscally sponsored project',
-  'SparkWell participant',
-  'Nonprofit (US)',
-  'Nonprofit (UK)',
-  'Nonprofit (other)',
-  'US 501(c)(3) charity',
-  'For-profit entity',
-  'Not yet registered/incorporated',
-];
-
-const QUESTION_TEXTS = {
-  question1: {
-    main: 'Where is your organization registered?',
-    subtitle: 'Optional: Do you have staff, funding, or operations elsewhere?',
-  },
-  question2: {
-    main: 'How many people work at your organization?',
-  },
-  question3: {
-    main: 'Which of these apply to you?',
-    subtitle: '(check all that apply)',
-  },
-};
+import {
+  STORAGE_KEYS,
+  TEAM_SIZE_OPTIONS,
+  ORGANIZATION_TYPE_OPTIONS,
+  QUESTION_TEXTS,
+  CLAUDE_MODELS,
+} from '@/lib/constants';
 
 const ChatBotDemo = () => {
   const [showPrivacyNotice, setShowPrivacyNotice] = useState<boolean | null>(null);
   const [showQuestionnaire, setShowQuestionnaire] = useState<boolean | null>(null);
   const [questionnaireAnswers, setQuestionnaireAnswers] = useState<QuestionnaireAnswers | null>(null);
   const [input, setInput] = useState('');
-  const [model, setModel] = useState<string>(models[0].value);
+  const [model, setModel] = useState<string>(CLAUDE_MODELS[0].value);
   const [webSearch, setWebSearch] = useState(true);
   const [logConversations, setLogConversations] = useState(true);
   const [prompt, setPrompt] = useState<'default' | 'experimental'>('default');
@@ -239,10 +206,10 @@ const ChatBotDemo = () => {
   // Check if privacy notice and questionnaire have been completed
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      const privacyAccepted = localStorage.getItem(PRIVACY_NOTICE_STORAGE_KEY);
-      const questionnaireCompleted = localStorage.getItem(QUESTIONNAIRE_STORAGE_KEY);
-      const answers = localStorage.getItem(QUESTIONNAIRE_ANSWERS_KEY);
-      const savedLogConversations = localStorage.getItem(LOG_CONVERSATIONS_STORAGE_KEY);
+      const privacyAccepted = localStorage.getItem(STORAGE_KEYS.PRIVACY_NOTICE);
+      const questionnaireCompleted = localStorage.getItem(STORAGE_KEYS.QUESTIONNAIRE_COMPLETED);
+      const answers = localStorage.getItem(STORAGE_KEYS.QUESTIONNAIRE_ANSWERS);
+      const savedLogConversations = localStorage.getItem(STORAGE_KEYS.LOG_CONVERSATIONS);
 
       setShowPrivacyNotice(privacyAccepted !== 'true');
       setShowQuestionnaire(questionnaireCompleted !== 'true');
@@ -263,19 +230,19 @@ const ChatBotDemo = () => {
   }, []);
 
   const handlePrivacyNoticeAccept = () => {
-    localStorage.setItem(PRIVACY_NOTICE_STORAGE_KEY, 'true');
+    localStorage.setItem(STORAGE_KEYS.PRIVACY_NOTICE, 'true');
     setShowPrivacyNotice(false);
   };
 
   const handleQuestionnaireComplete = (answers: QuestionnaireAnswers) => {
-    localStorage.setItem(QUESTIONNAIRE_STORAGE_KEY, 'true');
-    localStorage.setItem(QUESTIONNAIRE_ANSWERS_KEY, JSON.stringify(answers));
+    localStorage.setItem(STORAGE_KEYS.QUESTIONNAIRE_COMPLETED, 'true');
+    localStorage.setItem(STORAGE_KEYS.QUESTIONNAIRE_ANSWERS, JSON.stringify(answers));
     setQuestionnaireAnswers(answers);
     setShowQuestionnaire(false);
   };
 
   const handleQuestionnaireSkip = () => {
-    localStorage.setItem(QUESTIONNAIRE_STORAGE_KEY, 'true');
+    localStorage.setItem(STORAGE_KEYS.QUESTIONNAIRE_COMPLETED, 'true');
     setShowQuestionnaire(false);
   };
 
@@ -383,15 +350,15 @@ const ChatBotDemo = () => {
 
     // Save to localStorage and state
     const answersObj = { answers: newAnswers };
-    localStorage.setItem(QUESTIONNAIRE_ANSWERS_KEY, JSON.stringify(answersObj));
-    localStorage.setItem(QUESTIONNAIRE_STORAGE_KEY, 'true');
+    localStorage.setItem(STORAGE_KEYS.QUESTIONNAIRE_ANSWERS, JSON.stringify(answersObj));
+    localStorage.setItem(STORAGE_KEYS.QUESTIONNAIRE_COMPLETED, 'true');
     setQuestionnaireAnswers(answersObj);
     setShowEditModal(false);
   };
 
   const handleClearAll = () => {
     // Clear all context data
-    localStorage.removeItem(QUESTIONNAIRE_ANSWERS_KEY);
+    localStorage.removeItem(STORAGE_KEYS.QUESTIONNAIRE_ANSWERS);
     setQuestionnaireAnswers(null);
     setEditAnswers({});
     setShowEditModal(false);
@@ -399,7 +366,7 @@ const ChatBotDemo = () => {
 
   const handleLogConversationsChange = (checked: boolean) => {
     setLogConversations(checked);
-    localStorage.setItem(LOG_CONVERSATIONS_STORAGE_KEY, String(checked));
+    localStorage.setItem(STORAGE_KEYS.LOG_CONVERSATIONS, String(checked));
   };
 
   // Conversation management functions
@@ -805,7 +772,7 @@ const ChatBotDemo = () => {
                   <DropdownMenuLabel>Model</DropdownMenuLabel>
                   <DropdownMenuSeparator />
                   <DropdownMenuRadioGroup value={model} onValueChange={setModel}>
-                    {models.map((modelOption) => (
+                    {CLAUDE_MODELS.map((modelOption) => (
                       <DropdownMenuRadioItem key={modelOption.value} value={modelOption.value}>
                         {modelOption.name}
                       </DropdownMenuRadioItem>
@@ -899,7 +866,7 @@ const ChatBotDemo = () => {
                 onValueChange={(value) => setEditAnswers({ ...editAnswers, teamSize: value })}
                 className="space-y-3"
               >
-                {teamSizeOptions.map((option) => (
+                {TEAM_SIZE_OPTIONS.map((option) => (
                   <label
                     key={option}
                     className={cn(
@@ -920,7 +887,7 @@ const ChatBotDemo = () => {
               <div className="text-base font-semibold leading-relaxed">{QUESTION_TEXTS.question3.main}</div>
               <p className="text-sm text-muted-foreground leading-relaxed">{QUESTION_TEXTS.question3.subtitle}</p>
               <div className="space-y-3">
-                {organizationTypeOptions.map((option) => (
+                {ORGANIZATION_TYPE_OPTIONS.map((option) => (
                   <label
                     key={option}
                     className={cn(
