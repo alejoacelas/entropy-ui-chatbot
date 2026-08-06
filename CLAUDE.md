@@ -1,3 +1,8 @@
+---
+human_edit_tracking:
+  enabled: true
+  history: []
+---
 # Aerin AI Assistant
 
 ## Local Development Setup (Replit SSH)
